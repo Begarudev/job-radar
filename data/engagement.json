@@ -1,39 +1,28 @@
 {
-  "updatedAt": "2026-11-28T11:23:55.248Z",
-  "count": 8,
+  "updatedAt": "2026-11-28T21:29:35.927Z",
+  "count": 11,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6557,
-      "title": "fix(telemetry): drop $process_person_profile from scrubbed cli_event",
-      "url": "https://github.com/browser-use/browser-use/pull/6557",
-      "author": "saifullah-ai-engineer",
-      "at": "2026-11-28T04:58:52Z"
+      "number": 6560,
+      "title": "feat(repl): add browser state checkpoint and backtrack search helpers",
+      "url": "https://github.com/browser-use/browser-use/pull/6560",
+      "author": "EyobelG",
+      "at": "2026-11-28T18:57:10Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6556,
-      "title": "docs: use the CDP URL unchanged, it holds a secret token",
-      "url": "https://github.com/browser-use/browser-use/pull/6556",
-      "author": "reformedot",
-      "at": "2026-11-28T04:36:23Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5601,
-      "title": "[Bug]: redact_sensitive_text / redactSensitiveText leave credentials unredacted (non-Bearer Authorization schemes, secret_key names, token=,",
-      "url": "https://github.com/ComposioHQ/composio/issues/5601",
-      "author": "MaddipatlaChetan24",
-      "at": "2026-11-28T04:28:50Z"
+      "number": 6559,
+      "title": "test(browser): synchronize slow download start before finishing run",
+      "url": "https://github.com/browser-use/browser-use/pull/6559",
+      "author": "EyobelG",
+      "at": "2026-11-28T18:31:20Z"
     },
     {
       "founder": "Jason Liu",
@@ -51,44 +40,88 @@
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42144,
-      "title": "OpenAI message conversion drops the audio ID from an assistant turn",
-      "url": "https://github.com/langchain-ai/langchain/issues/42144",
-      "author": "WeiLiuu",
-      "at": "2026-11-28T03:23:37Z"
+      "number": 42155,
+      "title": "ChatOpenAI Responses API drops reasoning_text content (empty reasoning blocks with vLLM)",
+      "url": "https://github.com/langchain-ai/langchain/issues/42155",
+      "author": "davidallada",
+      "at": "2026-11-28T20:27:35Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42152,
+      "title": "ollama: `stop` is silently dropped when `options` is passed to `ChatOllama` / `OllamaLLM`",
+      "url": "https://github.com/langchain-ai/langchain/issues/42152",
+      "author": "Ilakiancs",
+      "at": "2026-11-28T17:17:26Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102530,
-      "title": "docs: explain running standalone output in the Playwright guide and output reference",
-      "url": "https://github.com/vercel/next.js/pull/102530",
-      "author": "aurorascharff",
-      "at": "2026-11-28T10:34:32Z"
+      "number": 102538,
+      "title": "[16.5] test: skip @next/mcp e2e in deploy mode",
+      "url": "https://github.com/vercel/next.js/pull/102538",
+      "author": "sokra",
+      "at": "2026-11-28T18:13:43Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 102537,
+      "title": "Turbopack: Fix missing font preloads on the App Router 404 page",
+      "url": "https://github.com/vercel/next.js/pull/102537",
+      "author": "Arv1nt3",
+      "at": "2026-11-28T16:43:38Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "issue",
+      "number": 54254,
+      "title": "Docs Ask AI answers without the question when the question is long",
+      "url": "https://github.com/supabase/supabase/issues/54254",
+      "author": "PavleProd",
+      "at": "2026-11-28T19:18:18Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54234,
-      "title": "docs(self-hosting): pass --update-env to key generation scripts",
-      "url": "https://github.com/supabase/supabase/pull/54234",
+      "number": 54251,
+      "title": "fix(docs):  sidebar section",
+      "url": "https://github.com/supabase/supabase/pull/54251",
       "author": "antlio",
-      "at": "2026-11-28T10:51:03Z"
+      "at": "2026-11-28T16:44:18Z"
     },
     {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 54233,
-      "title": "fix(docs): layout v2 reference fixtures",
-      "url": "https://github.com/supabase/supabase/pull/54233",
-      "author": "antlio",
-      "at": "2026-11-28T10:43:57Z"
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4158,
+      "title": "Multipart blob upload copies the whole payload once per part, so large Function arguments can OOM the client",
+      "url": "https://github.com/modal-labs/modal-client/issues/4158",
+      "author": "ergs0204",
+      "at": "2026-11-28T13:42:50Z"
+    },
+    {
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4157,
+      "title": "`modal volume get` still writes zero-filled blocks on 1.6.4 when a block response ends early without `Repr-Digest` (follow-up to #4131)",
+      "url": "https://github.com/modal-labs/modal-client/issues/4157",
+      "author": "aimanmalib",
+      "at": "2026-11-22T22:41:55Z"
     }
   ]
 }
