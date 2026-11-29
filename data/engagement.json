@@ -1,127 +1,138 @@
 {
-  "updatedAt": "2026-11-29T11:33:13.752Z",
-  "count": 11,
+  "updatedAt": "2026-11-29T21:32:26.664Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6563,
-      "title": "fix(mcp): pass headless from config.json to --mcp's browser",
-      "url": "https://github.com/browser-use/browser-use/pull/6563",
-      "author": "bit0620",
-      "at": "2026-11-29T07:13:48Z"
+      "number": 6566,
+      "title": "fix(mcp): forward headless setting from config browser_profile",
+      "url": "https://github.com/browser-use/browser-use/pull/6566",
+      "author": "Aadithya-kl",
+      "at": "2026-11-29T19:32:16Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6562,
-      "title": "`--mcp` ignores `headless` from config.json's browser_profile, so an MCP client on a desktop always gets a visible Chrome",
-      "url": "https://github.com/browser-use/browser-use/issues/6562",
-      "author": "HengYangDS",
-      "at": "2026-11-29T06:28:59Z"
+      "kind": "pr",
+      "number": 6564,
+      "title": "fix(search): treat unrepresentable USD charges as invalid",
+      "url": "https://github.com/browser-use/browser-use/pull/6564",
+      "author": "adityajai119",
+      "at": "2026-11-29T16:26:16Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5614,
+      "title": "docs(core): document connected account updates",
+      "url": "https://github.com/ComposioHQ/composio/pull/5614",
+      "author": "jkomyno",
+      "at": "2026-11-29T20:14:36Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5613,
+      "title": "fix(core): restore PATCH in `connectedAccounts.update()`",
+      "url": "https://github.com/ComposioHQ/composio/pull/5613",
+      "author": "jkomyno",
+      "at": "2026-11-29T19:28:57Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3149,
+      "title": "fix(multimodal): accept .opus, .pcm and .webm paths in Audio.from_path",
+      "url": "https://github.com/567-labs/instructor/pull/3149",
+      "author": "Caezarr",
+      "at": "2026-11-29T12:59:00Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3148,
+      "title": "fix(genai): raise ResponseParsingError instead of AssertionError in parse_genai_tools",
+      "url": "https://github.com/567-labs/instructor/pull/3148",
+      "author": "m3lonxd",
+      "at": "2026-11-29T12:26:50Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 5610,
-      "title": "[Bug]: dereferenceJsonSchema resolves $ref keys inside const/default/enum/examples values",
-      "url": "https://github.com/ComposioHQ/composio/issues/5610",
-      "author": "Abhishek-B-R",
-      "at": "2026-11-29T06:34:01Z"
+      "number": 42168,
+      "title": "core: convert_to_openai_tool removes a \"title\" key from a field's default value",
+      "url": "https://github.com/langchain-ai/langchain/issues/42168",
+      "author": "tanvir-ux",
+      "at": "2026-11-29T20:51:23Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3146,
-      "title": "fix(xai): reject token-limited completions",
-      "url": "https://github.com/567-labs/instructor/pull/3146",
-      "author": "feiiiiii5",
-      "at": "2026-11-29T03:45:14Z"
-    },
-    {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3118,
-      "title": "fix: raise retryable error for malformed VertexAI tool responses",
-      "url": "https://github.com/567-labs/instructor/pull/3118",
-      "author": "feiiiiii5",
-      "at": "2026-11-25T12:08:19Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42164,
+      "title": "MarkdownHeaderTextSplitter treats a # line inside an indented code block as a header",
+      "url": "https://github.com/langchain-ai/langchain/issues/42164",
+      "author": "visy-ani",
+      "at": "2026-11-29T13:28:30Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102553,
-      "title": "test: don't assume a canary CLI version in the agent upgrade reuse test",
-      "url": "https://github.com/vercel/next.js/pull/102553",
+      "number": 102562,
+      "title": "[16.5] test: mock the canary lookup in the agent upgrade reuse test",
+      "url": "https://github.com/vercel/next.js/pull/102562",
       "author": "sokra",
-      "at": "2026-11-29T11:32:10Z"
+      "at": "2026-11-29T20:02:59Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102552,
-      "title": "Size static generation workers by prerendered path count",
-      "url": "https://github.com/vercel/next.js/pull/102552",
-      "author": "SandeepDirishala",
-      "at": "2026-11-29T10:19:06Z"
+      "number": 102561,
+      "title": "fix(turbopack): apply pending server HMR updates for shared modules on new route request",
+      "url": "https://github.com/vercel/next.js/pull/102561",
+      "author": "pranjal2410719",
+      "at": "2026-11-29T19:35:34Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54262,
-      "title": "fix(docs): make the RUM guide examples runnable",
-      "url": "https://github.com/supabase/supabase/pull/54262",
-      "author": "anh-nguyenn",
-      "at": "2026-11-29T07:45:58Z"
+      "number": 54272,
+      "title": "fix(studio): show alert when deleting database roles ",
+      "url": "https://github.com/supabase/supabase/pull/54272",
+      "author": "Hallidayo",
+      "at": "2026-11-29T18:19:21Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 54261,
-      "title": "RUM guide examples fail to run as written",
-      "url": "https://github.com/supabase/supabase/issues/54261",
-      "author": "anh-nguyenn",
-      "at": "2026-11-29T07:45:21Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4158,
-      "title": "Multipart blob upload copies the whole payload once per part, so large Function arguments can OOM the client",
-      "url": "https://github.com/modal-labs/modal-client/issues/4158",
-      "author": "ergs0204",
-      "at": "2026-11-28T13:42:50Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4157,
-      "title": "`modal volume get` still writes zero-filled blocks on 1.6.4 when a block response ends early without `Repr-Digest` (follow-up to #4131)",
-      "url": "https://github.com/modal-labs/modal-client/issues/4157",
-      "author": "aimanmalib",
-      "at": "2026-11-22T22:41:55Z"
+      "kind": "pr",
+      "number": 54271,
+      "title": "docs: fix RLS policy examples that break with non-UUID or text owner columns",
+      "url": "https://github.com/supabase/supabase/pull/54271",
+      "author": "xyonx-bot",
+      "at": "2026-11-29T17:55:48Z"
     }
   ]
 }
