@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-30T12:58:52.294Z",
-  "count": 12,
+  "updatedAt": "2026-12-01T04:23:16.090Z",
+  "count": 14,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6587,
+      "title": "fix: escape lone surrogates in printable() to prevent UnicodeEncodeError",
+      "url": "https://github.com/browser-use/browser-use/pull/6587",
+      "author": "Mansi2221",
+      "at": "2026-11-30T21:03:15Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -12,17 +23,6 @@
       "url": "https://github.com/browser-use/browser-use/pull/6586",
       "author": "Lanqiao-Luca",
       "at": "2026-11-30T11:20:40Z"
-    },
-    {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6585,
-      "title": "Keep the active task when a follow-up is added during a run",
-      "url": "https://github.com/browser-use/browser-use/pull/6585",
-      "author": "666666999999666",
-      "at": "2026-11-30T10:08:01Z"
     },
     {
       "founder": "Magnus Müller",
@@ -40,99 +40,121 @@
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5619,
-      "title": "feat(sdk): report client-side latency and local failures to the API",
-      "url": "https://github.com/ComposioHQ/composio/pull/5619",
+      "number": 5633,
+      "title": "feat(schema)!: adopt JSON Schema contract v1 in both SDKs",
+      "url": "https://github.com/ComposioHQ/composio/pull/5633",
       "author": "jkomyno",
-      "at": "2026-11-30T12:37:27Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5617,
-      "title": "feat(eve): ship the eve provider as `@composio/eve`",
-      "url": "https://github.com/ComposioHQ/composio/pull/5617",
-      "author": "jkomyno",
-      "at": "2026-11-30T11:06:38Z"
+      "at": "2026-12-01T01:06:13Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3151,
-      "title": "docs: correct Poetry command in provider installation guide",
-      "url": "https://github.com/567-labs/instructor/pull/3151",
-      "author": "weyoong",
-      "at": "2026-11-30T06:40:05Z"
+      "number": 3155,
+      "title": "fix(genai): merge system= with history system messages",
+      "url": "https://github.com/567-labs/instructor/pull/3155",
+      "author": "kabishou11",
+      "at": "2026-12-01T02:33:55Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3150,
-      "title": "docs(sqlmodel): fix model and settings examples",
-      "url": "https://github.com/567-labs/instructor/pull/3150",
-      "author": "shuaiyafei",
-      "at": "2026-11-30T03:28:11Z"
+      "kind": "issue",
+      "number": 3154,
+      "title": "`from_genai`: system messages in `messages` are dropped when `system=` is passed",
+      "url": "https://github.com/567-labs/instructor/issues/3154",
+      "author": "DouweM",
+      "at": "2026-11-30T23:21:45Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42177,
-      "title": "ExperimentalMarkdownSyntaxTextSplitter changes chunk boundaries and metadata on CRLF input",
-      "url": "https://github.com/langchain-ai/langchain/issues/42177",
-      "author": "hanyueqiang",
-      "at": "2026-11-30T09:18:59Z"
+      "kind": "pr",
+      "number": 42192,
+      "title": "release(langchain): 1.5.3",
+      "url": "https://github.com/langchain-ai/langchain/pull/42192",
+      "author": "hntrl",
+      "at": "2026-12-01T04:01:14Z"
     },
     {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "issue",
-      "number": 102582,
-      "title": "App Router route announcer announces first h1 (site header) instead of the new page title on non-prefetched navigations (16.4.6 → canary)",
-      "url": "https://github.com/vercel/next.js/issues/102582",
-      "author": "ASGPIPO",
-      "at": "2026-11-30T12:28:14Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42191,
+      "title": "release(anthropic): 1.7.14",
+      "url": "https://github.com/langchain-ai/langchain/pull/42191",
+      "author": "hntrl",
+      "at": "2026-12-01T03:59:52Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102581,
-      "title": "docs(skills): fix remaining stale paths in update-docs references",
-      "url": "https://github.com/vercel/next.js/pull/102581",
-      "author": "MicroMilo",
-      "at": "2026-11-30T12:08:24Z"
+      "number": 102622,
+      "title": "[16.5] [image-optimizer] Update @next/safe-image-optimization to 0.0.5 (#102616)",
+      "url": "https://github.com/vercel/next.js/pull/102622",
+      "author": "bgw",
+      "at": "2026-12-01T03:04:41Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 102621,
+      "title": "Split slowest e2e and dev test files to reduce sharding tail",
+      "url": "https://github.com/vercel/next.js/pull/102621",
+      "author": "schrockn",
+      "at": "2026-12-01T03:01:38Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54299,
-      "title": "fix(ai-commands): keep the question when Ask AI trims a long request",
-      "url": "https://github.com/supabase/supabase/pull/54299",
-      "author": "swamiabhishek45",
-      "at": "2026-11-30T12:42:08Z"
+      "number": 54352,
+      "title": "feat(studio): offer a password backup in the recovery interstitial",
+      "url": "https://github.com/supabase/supabase/pull/54352",
+      "author": "dnywh",
+      "at": "2026-12-01T04:20:49Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54296,
-      "title": "chore(self-hosted): update 2026-11-30 - 0.8.6",
-      "url": "https://github.com/supabase/supabase/pull/54296",
-      "author": "aantti",
-      "at": "2026-11-30T12:02:08Z"
+      "number": 54351,
+      "title": "feat: revised invoice section",
+      "url": "https://github.com/supabase/supabase/pull/54351",
+      "author": "kevcodez",
+      "at": "2026-12-01T04:01:18Z"
+    },
+    {
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4158,
+      "title": "Multipart blob upload copies the whole payload once per part, so large Function arguments can OOM the client",
+      "url": "https://github.com/modal-labs/modal-client/issues/4158",
+      "author": "ergs0204",
+      "at": "2026-11-28T13:42:50Z"
+    },
+    {
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4154,
+      "title": "Python: Model's SSL context should declare HTTP2 support",
+      "url": "https://github.com/modal-labs/modal-client/issues/4154",
+      "author": "jamesh1999",
+      "at": "2026-11-16T06:02:10Z"
     }
   ]
 }
