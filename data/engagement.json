@@ -1,138 +1,127 @@
 {
-  "updatedAt": "2026-12-01T04:23:16.090Z",
-  "count": 14,
+  "updatedAt": "2026-12-01T20:28:40.459Z",
+  "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6587,
-      "title": "fix: escape lone surrogates in printable() to prevent UnicodeEncodeError",
-      "url": "https://github.com/browser-use/browser-use/pull/6587",
-      "author": "Mansi2221",
-      "at": "2026-11-30T21:03:15Z"
+      "number": 6593,
+      "title": "fix(mcp): browser_login gives a device code over SSH/headless and shows the link at once",
+      "url": "https://github.com/browser-use/browser-use/pull/6593",
+      "author": "gregpr07",
+      "at": "2026-12-01T20:26:29Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6586,
-      "title": "Accept symbol-only results without a delivery retry",
-      "url": "https://github.com/browser-use/browser-use/pull/6586",
-      "author": "Lanqiao-Luca",
-      "at": "2026-11-30T11:20:40Z"
-    },
-    {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
-      "kind": "release",
-      "number": 0,
-      "title": "browser-use 1.0.10 released",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10",
-      "author": "reformedot",
-      "at": "2026-11-30T07:21:54Z"
+      "number": 6592,
+      "title": "cli: run the top 0.x commands (open/state/screenshot/eval/connect/close) instead of exiting 2",
+      "url": "https://github.com/browser-use/browser-use/pull/6592",
+      "author": "gregpr07",
+      "at": "2026-12-01T20:17:47Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5633,
-      "title": "feat(schema)!: adopt JSON Schema contract v1 in both SDKs",
-      "url": "https://github.com/ComposioHQ/composio/pull/5633",
+      "number": 5654,
+      "title": "fix(ci): stop opening Plain tickets from issue triage",
+      "url": "https://github.com/ComposioHQ/composio/pull/5654",
+      "author": "akram-composio",
+      "at": "2026-12-01T20:13:15Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5653,
+      "title": "fix(json-schema-to-zod): accept a leading `(?i)`/`(?s)` flag group",
+      "url": "https://github.com/ComposioHQ/composio/pull/5653",
       "author": "jkomyno",
-      "at": "2026-12-01T01:06:13Z"
+      "at": "2026-12-01T16:35:08Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3155,
-      "title": "fix(genai): merge system= with history system messages",
-      "url": "https://github.com/567-labs/instructor/pull/3155",
-      "author": "kabishou11",
-      "at": "2026-12-01T02:33:55Z"
+      "number": 3162,
+      "title": "fix(retry): emit error hooks on IncompleteOutputException",
+      "url": "https://github.com/567-labs/instructor/pull/3162",
+      "author": "NightAI707",
+      "at": "2026-12-01T18:11:10Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "issue",
-      "number": 3154,
-      "title": "`from_genai`: system messages in `messages` are dropped when `system=` is passed",
-      "url": "https://github.com/567-labs/instructor/issues/3154",
-      "author": "DouweM",
-      "at": "2026-11-30T23:21:45Z"
+      "kind": "pr",
+      "number": 3161,
+      "title": "fix(batch): skip non-JSON Anthropic text blocks",
+      "url": "https://github.com/567-labs/instructor/pull/3161",
+      "author": "1828703450qqcom-ux",
+      "at": "2026-12-01T17:51:24Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42192,
-      "title": "release(langchain): 1.5.3",
-      "url": "https://github.com/langchain-ai/langchain/pull/42192",
-      "author": "hntrl",
-      "at": "2026-12-01T04:01:14Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42191,
-      "title": "release(anthropic): 1.7.14",
-      "url": "https://github.com/langchain-ai/langchain/pull/42191",
-      "author": "hntrl",
-      "at": "2026-12-01T03:59:52Z"
+      "number": 42205,
+      "title": "fix(core): standardize more content block shapes in content_blocks",
+      "url": "https://github.com/langchain-ai/langchain/pull/42205",
+      "author": "sera-wi",
+      "at": "2026-12-01T16:21:16Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102622,
-      "title": "[16.5] [image-optimizer] Update @next/safe-image-optimization to 0.0.5 (#102616)",
-      "url": "https://github.com/vercel/next.js/pull/102622",
-      "author": "bgw",
-      "at": "2026-12-01T03:04:41Z"
+      "number": 102666,
+      "title": "[16.5] Handle npm's 409 'previously staged' error in publish-release retries",
+      "url": "https://github.com/vercel/next.js/pull/102666",
+      "author": "sokra",
+      "at": "2026-12-01T19:11:35Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102621,
-      "title": "Split slowest e2e and dev test files to reduce sharding tail",
-      "url": "https://github.com/vercel/next.js/pull/102621",
-      "author": "schrockn",
-      "at": "2026-12-01T03:01:38Z"
+      "number": 102665,
+      "title": "fix: report the merged query in x-nextjs-rewritten-query for config rewrites",
+      "url": "https://github.com/vercel/next.js/pull/102665",
+      "author": "deveshasawa28",
+      "at": "2026-12-01T19:07:15Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54352,
-      "title": "feat(studio): offer a password backup in the recovery interstitial",
-      "url": "https://github.com/supabase/supabase/pull/54352",
-      "author": "dnywh",
-      "at": "2026-12-01T04:20:49Z"
+      "number": 54434,
+      "title": "Add Topher Fox to humans.txt",
+      "url": "https://github.com/supabase/supabase/pull/54434",
+      "author": "t4rf1x",
+      "at": "2026-12-01T18:57:10Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54351,
-      "title": "feat: revised invoice section",
-      "url": "https://github.com/supabase/supabase/pull/54351",
-      "author": "kevcodez",
-      "at": "2026-12-01T04:01:18Z"
+      "number": 54433,
+      "title": "docs(ref): fix Swift, C# and Kotlin examples that do not compile",
+      "url": "https://github.com/supabase/supabase/pull/54433",
+      "author": "AyhamJo7",
+      "at": "2026-12-01T18:55:12Z"
     },
     {
       "founder": "Erik Bernhardsson",
