@@ -1,149 +1,116 @@
 {
-  "updatedAt": "2026-12-01T20:28:40.459Z",
-  "count": 13,
+  "updatedAt": "2026-12-02T12:12:20.907Z",
+  "count": 10,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6593,
-      "title": "fix(mcp): browser_login gives a device code over SSH/headless and shows the link at once",
-      "url": "https://github.com/browser-use/browser-use/pull/6593",
-      "author": "gregpr07",
-      "at": "2026-12-01T20:26:29Z"
-    },
-    {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6592,
-      "title": "cli: run the top 0.x commands (open/state/screenshot/eval/connect/close) instead of exiting 2",
-      "url": "https://github.com/browser-use/browser-use/pull/6592",
-      "author": "gregpr07",
-      "at": "2026-12-01T20:17:47Z"
+      "number": 6596,
+      "title": "docs(examples): add Smolny Firecracker microVM CDP sandbox example",
+      "url": "https://github.com/browser-use/browser-use/pull/6596",
+      "author": "Ageree",
+      "at": "2026-12-02T09:49:27Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5654,
-      "title": "fix(ci): stop opening Plain tickets from issue triage",
-      "url": "https://github.com/ComposioHQ/composio/pull/5654",
-      "author": "akram-composio",
-      "at": "2026-12-01T20:13:15Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5653,
-      "title": "fix(json-schema-to-zod): accept a leading `(?i)`/`(?s)` flag group",
-      "url": "https://github.com/ComposioHQ/composio/pull/5653",
-      "author": "jkomyno",
-      "at": "2026-12-01T16:35:08Z"
+      "number": 5662,
+      "title": "docs(convex): add @composio/convex to repository READMEs and agent guidance",
+      "url": "https://github.com/ComposioHQ/composio/pull/5662",
+      "author": "tridha643",
+      "at": "2026-12-01T22:02:51Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3162,
-      "title": "fix(retry): emit error hooks on IncompleteOutputException",
-      "url": "https://github.com/567-labs/instructor/pull/3162",
-      "author": "NightAI707",
-      "at": "2026-12-01T18:11:10Z"
+      "number": 3168,
+      "title": "docs: fix async client instrumentation in Logfire examples",
+      "url": "https://github.com/567-labs/instructor/pull/3168",
+      "author": "wToTw123",
+      "at": "2026-12-02T06:53:50Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3161,
-      "title": "fix(batch): skip non-JSON Anthropic text blocks",
-      "url": "https://github.com/567-labs/instructor/pull/3161",
-      "author": "1828703450qqcom-ux",
-      "at": "2026-12-01T17:51:24Z"
+      "number": 3167,
+      "title": "fix(dsl): release unstarted synchronous iterable streams on close",
+      "url": "https://github.com/567-labs/instructor/pull/3167",
+      "author": "666666999999666",
+      "at": "2026-12-02T06:37:14Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42205,
-      "title": "fix(core): standardize more content block shapes in content_blocks",
-      "url": "https://github.com/langchain-ai/langchain/pull/42205",
-      "author": "sera-wi",
-      "at": "2026-12-01T16:21:16Z"
+      "number": 42213,
+      "title": "feat(langchain): search tools added per user in `ToolSearchMiddleware`",
+      "url": "https://github.com/langchain-ai/langchain/pull/42213",
+      "author": "byhow",
+      "at": "2026-12-02T08:07:11Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102666,
-      "title": "[16.5] Handle npm's 409 'previously staged' error in publish-release retries",
-      "url": "https://github.com/vercel/next.js/pull/102666",
+      "number": 102712,
+      "title": "[16.5] [upgrade] Backport the remaining next upgrade --ci changes",
+      "url": "https://github.com/vercel/next.js/pull/102712",
+      "author": "devjiwonchoi",
+      "at": "2026-12-02T11:42:18Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 102711,
+      "title": "Show a dev overlay error when the HMR WebSocket can't connect",
+      "url": "https://github.com/vercel/next.js/pull/102711",
       "author": "sokra",
-      "at": "2026-12-01T19:11:35Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 102665,
-      "title": "fix: report the merged query in x-nextjs-rewritten-query for config rewrites",
-      "url": "https://github.com/vercel/next.js/pull/102665",
-      "author": "deveshasawa28",
-      "at": "2026-12-01T19:07:15Z"
+      "at": "2026-12-02T11:40:52Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54434,
-      "title": "Add Topher Fox to humans.txt",
-      "url": "https://github.com/supabase/supabase/pull/54434",
-      "author": "t4rf1x",
-      "at": "2026-12-01T18:57:10Z"
+      "number": 54468,
+      "title": "fix(studio): build public folder download URLs with storage-js getPublicUrl",
+      "url": "https://github.com/supabase/supabase/pull/54468",
+      "author": "radaxsumit",
+      "at": "2026-12-02T09:39:47Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54433,
-      "title": "docs(ref): fix Swift, C# and Kotlin examples that do not compile",
-      "url": "https://github.com/supabase/supabase/pull/54433",
-      "author": "AyhamJo7",
-      "at": "2026-12-01T18:55:12Z"
+      "number": 54467,
+      "title": "chore(studio): improve AGENTS.md and skills from PR review data",
+      "url": "https://github.com/supabase/supabase/pull/54467",
+      "author": "alaister",
+      "at": "2026-12-02T09:09:33Z"
     },
     {
       "founder": "Erik Bernhardsson",
       "company": "Modal",
       "repo": "modal-labs/modal-client",
       "kind": "issue",
-      "number": 4158,
-      "title": "Multipart blob upload copies the whole payload once per part, so large Function arguments can OOM the client",
-      "url": "https://github.com/modal-labs/modal-client/issues/4158",
-      "author": "ergs0204",
-      "at": "2026-11-28T13:42:50Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4154,
-      "title": "Python: Model's SSL context should declare HTTP2 support",
-      "url": "https://github.com/modal-labs/modal-client/issues/4154",
-      "author": "jamesh1999",
-      "at": "2026-11-16T06:02:10Z"
+      "number": 4126,
+      "title": "\"Deployment skipped: no changes detected\" doesn't work in some circumstances",
+      "url": "https://github.com/modal-labs/modal-client/issues/4126",
+      "author": "hn-bfai",
+      "at": "2026-08-01T00:46:06Z"
     }
   ]
 }
