@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:52:12.706Z",
+  "updatedAt": "2026-12-02T01:51:07.668Z",
   "events": [
     {
       "type": "CreateEvent",
@@ -54,30 +54,6 @@
       "repo": "Begarudev/t3code",
       "summary": "pushed commits",
       "at": "2026-11-02T15:05:08Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/t3code",
-      "summary": "pushed commits",
-      "at": "2026-10-30T06:38:02Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/t3code",
-      "summary": "pushed commits",
-      "at": "2026-10-30T05:48:22Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/t3code",
-      "summary": "pushed commits",
-      "at": "2026-10-30T07:28:28Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/t3code",
-      "summary": "pushed commits",
-      "at": "2026-10-30T05:48:20Z"
     }
   ],
   "currently": [
