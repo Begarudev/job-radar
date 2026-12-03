@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:40:00.228Z",
+  "updatedAt": "2026-12-03T16:13:58.613Z",
   "count": 12,
   "signals": [
     {
@@ -7,99 +7,99 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6602,
-      "title": "docs: fix invalid img width attribute, GitHub capitalization, and typ…",
-      "url": "https://github.com/browser-use/browser-use/pull/6602",
-      "author": "stickno",
-      "at": "2026-12-02T23:27:22Z"
+      "number": 6608,
+      "title": "test: time only the per-name telemetry checks, not cold-process warmup",
+      "url": "https://github.com/browser-use/browser-use/pull/6608",
+      "author": "bit0620",
+      "at": "2026-12-03T08:01:50Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6601,
-      "title": "fix: treat empty config dir variables as unset",
-      "url": "https://github.com/browser-use/browser-use/pull/6601",
-      "author": "AyhamJo7",
-      "at": "2026-12-02T21:34:26Z"
-    },
-    {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
-      "kind": "release",
-      "number": 0,
-      "title": "1.0.11 released",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11",
-      "author": "sarath-menon",
-      "at": "2026-12-02T14:40:52Z"
-    },
-    {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3169,
-      "title": "fix(dsl): preserve Pydantic selection for streamed unions",
-      "url": "https://github.com/567-labs/instructor/pull/3169",
-      "author": "ApacheWang",
-      "at": "2026-12-02T14:05:16Z"
-    },
-    {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3168,
-      "title": "docs: fix async client instrumentation in Logfire examples",
-      "url": "https://github.com/567-labs/instructor/pull/3168",
-      "author": "wToTw123",
-      "at": "2026-12-02T06:53:50Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42226,
-      "title": "Configurable Runnable batches ignore bound max_concurrency when selecting an alternative",
-      "url": "https://github.com/langchain-ai/langchain/issues/42226",
-      "author": "jonxsong",
-      "at": "2026-12-02T20:14:07Z"
+      "number": 6607,
+      "title": "Feature Request: document NVIDIA NIM setup via ChatOpenAI(base_url=...)",
+      "url": "https://github.com/browser-use/browser-use/issues/6607",
+      "author": "richa-nvidia",
+      "at": "2026-12-03T05:28:42Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5697,
+      "title": "docs: add webhook triggers v1 to v2 migration guide",
+      "url": "https://github.com/ComposioHQ/composio/pull/5697",
+      "author": "shashwatsnghcomposio",
+      "at": "2026-12-03T15:09:17Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3176,
+      "title": "fix(genai): merge system= kwarg with system messages in messages",
+      "url": "https://github.com/567-labs/instructor/pull/3176",
+      "author": "AadityaBhuree",
+      "at": "2026-12-03T14:40:34Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3175,
+      "title": "docs(cache): fix response caching examples",
+      "url": "https://github.com/567-labs/instructor/pull/3175",
+      "author": "JackyHsu-X",
+      "at": "2026-12-03T13:35:35Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42224,
-      "title": "fix(openai): keep structured output refusal check in the parser step",
-      "url": "https://github.com/langchain-ai/langchain/pull/42224",
-      "author": "thushanth-bengre-langchain",
-      "at": "2026-12-02T19:13:09Z"
+      "number": 42241,
+      "title": "release(core): 1.9.0",
+      "url": "https://github.com/langchain-ai/langchain/pull/42241",
+      "author": "sera-wi",
+      "at": "2026-12-03T15:26:56Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42240,
+      "title": "release(anthropic): 1.7.14",
+      "url": "https://github.com/langchain-ai/langchain/pull/42240",
+      "author": "sera-wi",
+      "at": "2026-12-03T15:26:49Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102762,
-      "title": "Use emitted source map URLs in the dev validation worker",
-      "url": "https://github.com/vercel/next.js/pull/102762",
-      "author": "lukesandberg",
-      "at": "2026-12-03T01:01:49Z"
+      "number": 102788,
+      "title": "docs(deploying): add Sevalla to Node.js deployment templates",
+      "url": "https://github.com/vercel/next.js/pull/102788",
+      "author": "BalazsSalfay",
+      "at": "2026-12-03T14:38:29Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102757,
-      "title": "Turbopack: report a clear error when turbopack.root does not contain the project",
-      "url": "https://github.com/vercel/next.js/pull/102757",
-      "author": "lukesandberg",
-      "at": "2026-12-03T00:20:29Z"
+      "number": 102786,
+      "title": "Experiment: inspect layout shifts during a Playwright journey",
+      "url": "https://github.com/vercel/next.js/pull/102786",
+      "author": "aurorascharff",
+      "at": "2026-12-03T14:07:04Z"
     },
     {
       "founder": "Guillermo Rauch",
@@ -117,22 +117,22 @@
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54507,
-      "title": "fix(studio): clarify token access settings and SSL prerequisites",
-      "url": "https://github.com/supabase/supabase/pull/54507",
-      "author": "dnywh",
-      "at": "2026-12-03T00:40:39Z"
+      "number": 54549,
+      "title": "chore(blog,changelog) - convert date <p> to <time>",
+      "url": "https://github.com/supabase/supabase/pull/54549",
+      "author": "kodster28",
+      "at": "2026-12-03T15:52:06Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54506,
-      "title": "fix(studio): validate direct database access permissions",
-      "url": "https://github.com/supabase/supabase/pull/54506",
-      "author": "dnywh",
-      "at": "2026-12-03T00:40:35Z"
+      "number": 54548,
+      "title": "docs: fix Swift insert example in JSON guide",
+      "url": "https://github.com/supabase/supabase/pull/54548",
+      "author": "anh-nguyenn",
+      "at": "2026-12-03T15:34:41Z"
     }
   ]
 }
