@@ -1,28 +1,50 @@
 {
-  "updatedAt": "2026-12-02T12:12:20.907Z",
-  "count": 10,
+  "updatedAt": "2026-12-03T01:40:00.228Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6596,
-      "title": "docs(examples): add Smolny Firecracker microVM CDP sandbox example",
-      "url": "https://github.com/browser-use/browser-use/pull/6596",
-      "author": "Ageree",
-      "at": "2026-12-02T09:49:27Z"
+      "number": 6602,
+      "title": "docs: fix invalid img width attribute, GitHub capitalization, and typ…",
+      "url": "https://github.com/browser-use/browser-use/pull/6602",
+      "author": "stickno",
+      "at": "2026-12-02T23:27:22Z"
     },
     {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 5662,
-      "title": "docs(convex): add @composio/convex to repository READMEs and agent guidance",
-      "url": "https://github.com/ComposioHQ/composio/pull/5662",
-      "author": "tridha643",
-      "at": "2026-12-01T22:02:51Z"
+      "number": 6601,
+      "title": "fix: treat empty config dir variables as unset",
+      "url": "https://github.com/browser-use/browser-use/pull/6601",
+      "author": "AyhamJo7",
+      "at": "2026-12-02T21:34:26Z"
+    },
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "release",
+      "number": 0,
+      "title": "1.0.11 released",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11",
+      "author": "sarath-menon",
+      "at": "2026-12-02T14:40:52Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3169,
+      "title": "fix(dsl): preserve Pydantic selection for streamed unions",
+      "url": "https://github.com/567-labs/instructor/pull/3169",
+      "author": "ApacheWang",
+      "at": "2026-12-02T14:05:16Z"
     },
     {
       "founder": "Jason Liu",
@@ -36,81 +58,81 @@
       "at": "2026-12-02T06:53:50Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3167,
-      "title": "fix(dsl): release unstarted synchronous iterable streams on close",
-      "url": "https://github.com/567-labs/instructor/pull/3167",
-      "author": "666666999999666",
-      "at": "2026-12-02T06:37:14Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42226,
+      "title": "Configurable Runnable batches ignore bound max_concurrency when selecting an alternative",
+      "url": "https://github.com/langchain-ai/langchain/issues/42226",
+      "author": "jonxsong",
+      "at": "2026-12-02T20:14:07Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42213,
-      "title": "feat(langchain): search tools added per user in `ToolSearchMiddleware`",
-      "url": "https://github.com/langchain-ai/langchain/pull/42213",
-      "author": "byhow",
-      "at": "2026-12-02T08:07:11Z"
+      "number": 42224,
+      "title": "fix(openai): keep structured output refusal check in the parser step",
+      "url": "https://github.com/langchain-ai/langchain/pull/42224",
+      "author": "thushanth-bengre-langchain",
+      "at": "2026-12-02T19:13:09Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102712,
-      "title": "[16.5] [upgrade] Backport the remaining next upgrade --ci changes",
-      "url": "https://github.com/vercel/next.js/pull/102712",
-      "author": "devjiwonchoi",
-      "at": "2026-12-02T11:42:18Z"
+      "number": 102762,
+      "title": "Use emitted source map URLs in the dev validation worker",
+      "url": "https://github.com/vercel/next.js/pull/102762",
+      "author": "lukesandberg",
+      "at": "2026-12-03T01:01:49Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102711,
-      "title": "Show a dev overlay error when the HMR WebSocket can't connect",
-      "url": "https://github.com/vercel/next.js/pull/102711",
+      "number": 102757,
+      "title": "Turbopack: report a clear error when turbopack.root does not contain the project",
+      "url": "https://github.com/vercel/next.js/pull/102757",
+      "author": "lukesandberg",
+      "at": "2026-12-03T00:20:29Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "release",
+      "number": 0,
+      "title": "v16.5.0 released",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
       "author": "sokra",
-      "at": "2026-12-02T11:40:52Z"
+      "at": "2026-12-02T16:19:47Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54468,
-      "title": "fix(studio): build public folder download URLs with storage-js getPublicUrl",
-      "url": "https://github.com/supabase/supabase/pull/54468",
-      "author": "radaxsumit",
-      "at": "2026-12-02T09:39:47Z"
+      "number": 54507,
+      "title": "fix(studio): clarify token access settings and SSL prerequisites",
+      "url": "https://github.com/supabase/supabase/pull/54507",
+      "author": "dnywh",
+      "at": "2026-12-03T00:40:39Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54467,
-      "title": "chore(studio): improve AGENTS.md and skills from PR review data",
-      "url": "https://github.com/supabase/supabase/pull/54467",
-      "author": "alaister",
-      "at": "2026-12-02T09:09:33Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4126,
-      "title": "\"Deployment skipped: no changes detected\" doesn't work in some circumstances",
-      "url": "https://github.com/modal-labs/modal-client/issues/4126",
-      "author": "hn-bfai",
-      "at": "2026-08-01T00:46:06Z"
+      "number": 54506,
+      "title": "fix(studio): validate direct database access permissions",
+      "url": "https://github.com/supabase/supabase/pull/54506",
+      "author": "dnywh",
+      "at": "2026-12-03T00:40:35Z"
     }
   ]
 }
