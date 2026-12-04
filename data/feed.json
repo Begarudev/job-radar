@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:03:58.931Z",
+  "updatedAt": "2026-12-04T20:13:23.918Z",
   "count": 1,
   "postings": [
     {
@@ -10,7 +10,7 @@
       "body": "StaysUp | AI Engineer &#x2F; Founding Engineer | REMOTE (2h CET overlap) | Full-time&#x2F;Contract We build AgentBus: a distributed runtime for agents. We&#x27;re early and small, so you&#x27;ll work across the whole product. Source on GitHub:  https:&#x2F;&#x2F;github.com&#x2F;staysup&#x2F;agentbus  We&#x27;re looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a problem before designing your own. We don&#x27;t read resumes. We look at work you&#x27;ve done. No public work? A pull request counts too. Apply here:  https:&#x2F;&#x2F;staysup.io&#x2F;apply ",
       "remote": true,
       "postedAt": "2026-12-03T07:54:32.000Z",
-      "fetchedAt": "2026-12-04T10:03:58.919Z",
+      "fetchedAt": "2026-12-04T20:13:23.905Z",
       "reasons": [
         "title match: founding engineer",
         "core stack: typescript, react, go",
