@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:31:06.835Z",
+  "updatedAt": "2026-12-05T21:40:56.359Z",
   "count": 11,
   "signals": [
     {
@@ -7,22 +7,22 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6619,
-      "title": "Run the ultrafast page probe in an isolated world",
-      "url": "https://github.com/browser-use/browser-use/pull/6619",
-      "author": "reformedot",
-      "at": "2026-12-05T07:24:10Z"
+      "number": 6622,
+      "title": "test: clear CHROME_PATH in the Snap Chromium test",
+      "url": "https://github.com/browser-use/browser-use/pull/6622",
+      "author": "FGS1213",
+      "at": "2026-12-05T21:16:59Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6616,
-      "title": "docs: document NVIDIA NIM OpenAI-compatible setup",
-      "url": "https://github.com/browser-use/browser-use/pull/6616",
-      "author": "NginxL",
-      "at": "2026-12-04T15:50:07Z"
+      "number": 6621,
+      "title": "test: cover update_check version ordering and upgrade commands",
+      "url": "https://github.com/browser-use/browser-use/pull/6621",
+      "author": "startGalway",
+      "at": "2026-12-05T14:59:18Z"
     },
     {
       "founder": "Jason Liu",
@@ -51,55 +51,55 @@
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42281,
-      "title": "feat(core): warn when a chat model's profile marks it as deprecated",
-      "url": "https://github.com/langchain-ai/langchain/issues/42281",
-      "author": "ananthanarayanan431",
-      "at": "2026-12-05T07:39:41Z"
+      "number": 42283,
+      "title": "dereference_refs drops false schema constraints when $ref has sibling keywords",
+      "url": "https://github.com/langchain-ai/langchain/issues/42283",
+      "author": "dcaayushd",
+      "at": "2026-12-05T18:56:49Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 102901,
-      "title": "create-next-app: add --output-export flag for static export",
-      "url": "https://github.com/vercel/next.js/pull/102901",
-      "author": "sokra",
-      "at": "2026-12-05T10:55:36Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 102900,
-      "title": "create-next-app: render templates in Geist instead of Arial",
-      "url": "https://github.com/vercel/next.js/pull/102900",
-      "author": "sokra",
-      "at": "2026-12-05T10:39:02Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 54679,
-      "title": "docs: unknown reference URLs return 200 instead of 404",
-      "url": "https://github.com/supabase/supabase/issues/54679",
-      "author": "agnieszka-m",
-      "at": "2026-12-05T09:32:44Z"
+      "number": 102929,
+      "title": "Turbopack dev server hangs after editing a CSS file whose Tailwind @source points at a pnpm workspace package",
+      "url": "https://github.com/vercel/next.js/issues/102929",
+      "author": "benrandja-akram",
+      "at": "2026-12-05T21:11:57Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 102928,
+      "title": "create-next-app: scaffold into non-empty directories when nothing conflicts",
+      "url": "https://github.com/vercel/next.js/pull/102928",
+      "author": "sokra",
+      "at": "2026-12-05T21:08:54Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54677,
-      "title": "docs(skills): correct markdown negotiation and agent discovery",
-      "url": "https://github.com/supabase/supabase/pull/54677",
-      "author": "dumm5141-ui",
-      "at": "2026-12-05T08:56:21Z"
+      "number": 54705,
+      "title": "feat(www): add object versioning feature page",
+      "url": "https://github.com/supabase/supabase/pull/54705",
+      "author": "ana1337x",
+      "at": "2026-12-05T20:55:08Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 54703,
+      "title": "docs: verify schema migration during overlapping app deployments",
+      "url": "https://github.com/supabase/supabase/pull/54703",
+      "author": "arpithus",
+      "at": "2026-12-05T19:17:36Z"
     },
     {
       "founder": "Erik Bernhardsson",
