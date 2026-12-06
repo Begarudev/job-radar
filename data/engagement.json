@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-06T11:26:07.659Z",
-  "count": 12,
+  "updatedAt": "2026-12-06T21:36:01.144Z",
+  "count": 10,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6632,
+      "title": "Avoid a delivery retry for confirmed cloud downloads",
+      "url": "https://github.com/browser-use/browser-use/pull/6632",
+      "author": "po-et",
+      "at": "2026-12-06T12:09:50Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -14,48 +25,37 @@
       "at": "2026-12-06T06:35:05Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 6630,
-      "title": "test: give the telemetry exit hand-off a Windows budget",
-      "url": "https://github.com/browser-use/browser-use/pull/6630",
-      "author": "uhhgxg",
-      "at": "2026-12-06T06:25:14Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5701,
-      "title": "test(ts/e2e): rebuild e2e tests around the first completed task",
-      "url": "https://github.com/ComposioHQ/composio/pull/5701",
-      "author": "jkomyno",
-      "at": "2026-12-03T21:05:41Z"
+      "number": 3199,
+      "title": "docs: fix dead Mistral vision and chain-of-density links",
+      "url": "https://github.com/567-labs/instructor/pull/3199",
+      "author": "agilealpha1",
+      "at": "2026-12-06T17:12:49Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3197,
-      "title": "fix(v2): close unstarted sync iterable streams on close()",
-      "url": "https://github.com/567-labs/instructor/pull/3197",
-      "author": "themanoj-025",
-      "at": "2026-12-06T04:36:39Z"
+      "number": 3198,
+      "title": "fix(dsl): enforce 1 MiB size limit in Partial chunk streaming",
+      "url": "https://github.com/567-labs/instructor/pull/3198",
+      "author": "phatstraws",
+      "at": "2026-12-06T16:47:01Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 3196,
-      "title": "feat(providers): add Inference.net OpenAI-compatible provider",
-      "url": "https://github.com/567-labs/instructor/pull/3196",
-      "author": "atbe",
-      "at": "2026-12-06T03:47:44Z"
+      "number": 42290,
+      "title": "fix(core): forward image `detail` in `convert_to_openai_image_block`",
+      "url": "https://github.com/langchain-ai/langchain/pull/42290",
+      "author": "ccurme",
+      "at": "2026-12-06T17:55:29Z"
     },
     {
       "founder": "Harrison Chase",
@@ -69,59 +69,37 @@
       "at": "2026-12-06T08:27:44Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 102963,
+      "title": "Avoid expensive typed-route inference for route literals",
+      "url": "https://github.com/vercel/next.js/pull/102963",
+      "author": "Yash-Tamboli",
+      "at": "2026-12-06T21:14:03Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 42286,
-      "title": "langchain-openrouter: ChatOpenRouter(max_retries=0) retries 5XX errors for up to an hour instead of not at all",
-      "url": "https://github.com/langchain-ai/langchain/issues/42286",
-      "author": "TehilaTheStudent",
-      "at": "2026-12-06T05:20:50Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 102943,
-      "title": "Default request insights CLI config loading to Turbopack",
-      "url": "https://github.com/vercel/next.js/pull/102943",
-      "author": "08Uzair",
-      "at": "2026-12-06T11:19:15Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 102941,
-      "title": "Fix --debug-build-paths for dynamic segments on Windows",
-      "url": "https://github.com/vercel/next.js/pull/102941",
-      "author": "aurorascharff",
-      "at": "2026-12-06T10:37:45Z"
+      "number": 102962,
+      "title": "Docs: og:image on /docs/messages/* pages returns 404 (unsigned /api/og URL)",
+      "url": "https://github.com/vercel/next.js/issues/102962",
+      "author": "karel-van-achte",
+      "at": "2026-12-06T19:34:53Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54718,
-      "title": "docs: fix articles in OrioleDB guide",
-      "url": "https://github.com/supabase/supabase/pull/54718",
-      "author": "Brilliancoder",
-      "at": "2026-12-06T10:59:27Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 54716,
-      "title": "Update title for LlamaIndex integration guide",
-      "url": "https://github.com/supabase/supabase/pull/54716",
-      "author": "SimranDangol",
-      "at": "2026-12-06T08:57:16Z"
+      "number": 54722,
+      "title": "docs(python): make Bulk create insert example runnable at top level",
+      "url": "https://github.com/supabase/supabase/pull/54722",
+      "author": "r1shabhsharma05",
+      "at": "2026-12-06T15:45:39Z"
     },
     {
       "founder": "Erik Bernhardsson",
