@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:25:51.179Z",
+  "updatedAt": "2026-12-06T15:28:12.344Z",
   "events": [
     {
       "type": "PushEvent",
@@ -42,12 +42,6 @@
       "repo": "Begarudev/domino",
       "summary": "made public",
       "at": "2026-11-22T06:45:59Z"
-    },
-    {
-      "type": "PublicEvent",
-      "repo": "Begarudev/mlee-assessment",
-      "summary": "made public",
-      "at": "2026-11-02T10:54:54Z"
     }
   ],
   "currently": [
