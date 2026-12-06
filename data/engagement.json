@@ -1,105 +1,127 @@
 {
-  "updatedAt": "2026-12-05T21:40:56.359Z",
-  "count": 11,
+  "updatedAt": "2026-12-06T11:26:07.659Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6622,
-      "title": "test: clear CHROME_PATH in the Snap Chromium test",
-      "url": "https://github.com/browser-use/browser-use/pull/6622",
-      "author": "FGS1213",
-      "at": "2026-12-05T21:16:59Z"
+      "number": 6631,
+      "title": "search: turn a half-read response into a SearchError",
+      "url": "https://github.com/browser-use/browser-use/pull/6631",
+      "author": "Juupeee",
+      "at": "2026-12-06T06:35:05Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6621,
-      "title": "test: cover update_check version ordering and upgrade commands",
-      "url": "https://github.com/browser-use/browser-use/pull/6621",
-      "author": "startGalway",
-      "at": "2026-12-05T14:59:18Z"
+      "number": 6630,
+      "title": "test: give the telemetry exit hand-off a Windows budget",
+      "url": "https://github.com/browser-use/browser-use/pull/6630",
+      "author": "uhhgxg",
+      "at": "2026-12-06T06:25:14Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5701,
+      "title": "test(ts/e2e): rebuild e2e tests around the first completed task",
+      "url": "https://github.com/ComposioHQ/composio/pull/5701",
+      "author": "jkomyno",
+      "at": "2026-12-03T21:05:41Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3191,
-      "title": "fix(writer): raise retryable error on choiceless responses in MD_JSON/JSON_SCHEMA",
-      "url": "https://github.com/567-labs/instructor/pull/3191",
-      "author": "patilakshay111",
-      "at": "2026-12-05T10:07:56Z"
+      "number": 3197,
+      "title": "fix(v2): close unstarted sync iterable streams on close()",
+      "url": "https://github.com/567-labs/instructor/pull/3197",
+      "author": "themanoj-025",
+      "at": "2026-12-06T04:36:39Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3190,
-      "title": "fix(examples): scrub extracted PII in one pass",
-      "url": "https://github.com/567-labs/instructor/pull/3190",
-      "author": "wToTw123",
-      "at": "2026-12-05T08:24:11Z"
+      "number": 3196,
+      "title": "feat(providers): add Inference.net OpenAI-compatible provider",
+      "url": "https://github.com/567-labs/instructor/pull/3196",
+      "author": "atbe",
+      "at": "2026-12-06T03:47:44Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42283,
-      "title": "dereference_refs drops false schema constraints when $ref has sibling keywords",
-      "url": "https://github.com/langchain-ai/langchain/issues/42283",
-      "author": "dcaayushd",
-      "at": "2026-12-05T18:56:49Z"
+      "number": 42288,
+      "title": "langchain-openrouter: ChatOpenRouter sends an empty assistant message when its content is a list of strings",
+      "url": "https://github.com/langchain-ai/langchain/issues/42288",
+      "author": "TehilaTheStudent",
+      "at": "2026-12-06T08:27:44Z"
     },
     {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 102929,
-      "title": "Turbopack dev server hangs after editing a CSS file whose Tailwind @source points at a pnpm workspace package",
-      "url": "https://github.com/vercel/next.js/issues/102929",
-      "author": "benrandja-akram",
-      "at": "2026-12-05T21:11:57Z"
+      "number": 42286,
+      "title": "langchain-openrouter: ChatOpenRouter(max_retries=0) retries 5XX errors for up to an hour instead of not at all",
+      "url": "https://github.com/langchain-ai/langchain/issues/42286",
+      "author": "TehilaTheStudent",
+      "at": "2026-12-06T05:20:50Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102928,
-      "title": "create-next-app: scaffold into non-empty directories when nothing conflicts",
-      "url": "https://github.com/vercel/next.js/pull/102928",
-      "author": "sokra",
-      "at": "2026-12-05T21:08:54Z"
+      "number": 102943,
+      "title": "Default request insights CLI config loading to Turbopack",
+      "url": "https://github.com/vercel/next.js/pull/102943",
+      "author": "08Uzair",
+      "at": "2026-12-06T11:19:15Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 102941,
+      "title": "Fix --debug-build-paths for dynamic segments on Windows",
+      "url": "https://github.com/vercel/next.js/pull/102941",
+      "author": "aurorascharff",
+      "at": "2026-12-06T10:37:45Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54705,
-      "title": "feat(www): add object versioning feature page",
-      "url": "https://github.com/supabase/supabase/pull/54705",
-      "author": "ana1337x",
-      "at": "2026-12-05T20:55:08Z"
+      "number": 54718,
+      "title": "docs: fix articles in OrioleDB guide",
+      "url": "https://github.com/supabase/supabase/pull/54718",
+      "author": "Brilliancoder",
+      "at": "2026-12-06T10:59:27Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54703,
-      "title": "docs: verify schema migration during overlapping app deployments",
-      "url": "https://github.com/supabase/supabase/pull/54703",
-      "author": "arpithus",
-      "at": "2026-12-05T19:17:36Z"
+      "number": 54716,
+      "title": "Update title for LlamaIndex integration guide",
+      "url": "https://github.com/supabase/supabase/pull/54716",
+      "author": "SimranDangol",
+      "at": "2026-12-06T08:57:16Z"
     },
     {
       "founder": "Erik Bernhardsson",
@@ -111,17 +133,6 @@
       "url": "https://github.com/modal-labs/modal-client/issues/4126",
       "author": "hn-bfai",
       "at": "2026-08-01T00:46:06Z"
-    },
-    {
-      "founder": "Diwank Tomer",
-      "company": "Julep AI",
-      "repo": "julep-ai/julep",
-      "kind": "pr",
-      "number": 1639,
-      "title": "Prefix Temporal next_cid with session id for unique Idempotency-Key",
-      "url": "https://github.com/julep-ai/julep/pull/1639",
-      "author": "theluckystrike",
-      "at": "2026-12-05T00:28:22Z"
     }
   ]
 }
