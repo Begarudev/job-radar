@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:53:39.405Z",
+  "updatedAt": "2026-12-07T20:03:26.765Z",
   "count": 1,
   "events": [
     {
@@ -10,7 +10,7 @@
       "description": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
       "publishedAt": "Mon, 02 Nov 2026 18:00:00 GMT",
-      "fetchedAt": "2026-12-06T15:53:39.320Z",
+      "fetchedAt": "2026-12-07T20:03:26.665Z",
       "company": "OpenAI",
       "tags": []
     }
