@@ -1,28 +1,39 @@
 {
-  "updatedAt": "2026-12-06T21:36:01.144Z",
-  "count": 10,
+  "updatedAt": "2026-12-07T12:44:01.601Z",
+  "count": 7,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6632,
-      "title": "Avoid a delivery retry for confirmed cloud downloads",
-      "url": "https://github.com/browser-use/browser-use/pull/6632",
-      "author": "po-et",
-      "at": "2026-12-06T12:09:50Z"
+      "kind": "issue",
+      "number": 6641,
+      "title": "Feature Request: Expose per-run judge execution path and usage separately from agent totals",
+      "url": "https://github.com/browser-use/browser-use/issues/6641",
+      "author": "suhasagg",
+      "at": "2026-12-07T11:00:55Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 6631,
-      "title": "search: turn a half-read response into a SearchError",
-      "url": "https://github.com/browser-use/browser-use/pull/6631",
-      "author": "Juupeee",
-      "at": "2026-12-06T06:35:05Z"
+      "number": 5735,
+      "title": "fix(sdk): start `toolkits.authorize()` connections through link",
+      "url": "https://github.com/ComposioHQ/composio/pull/5735",
+      "author": "jkomyno",
+      "at": "2026-12-07T12:11:23Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3200,
+      "title": "fix(batch): fall back to tool_calls when content is blank",
+      "url": "https://github.com/567-labs/instructor/pull/3200",
+      "author": "Timtr1x",
+      "at": "2026-12-07T03:46:05Z"
     },
     {
       "founder": "Jason Liu",
@@ -36,81 +47,37 @@
       "at": "2026-12-06T17:12:49Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3198,
-      "title": "fix(dsl): enforce 1 MiB size limit in Partial chunk streaming",
-      "url": "https://github.com/567-labs/instructor/pull/3198",
-      "author": "phatstraws",
-      "at": "2026-12-06T16:47:01Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42290,
-      "title": "fix(core): forward image `detail` in `convert_to_openai_image_block`",
-      "url": "https://github.com/langchain-ai/langchain/pull/42290",
-      "author": "ccurme",
-      "at": "2026-12-06T17:55:29Z"
-    },
-    {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42288,
-      "title": "langchain-openrouter: ChatOpenRouter sends an empty assistant message when its content is a list of strings",
-      "url": "https://github.com/langchain-ai/langchain/issues/42288",
-      "author": "TehilaTheStudent",
-      "at": "2026-12-06T08:27:44Z"
+      "number": 42304,
+      "title": "langchain-anthropic: mypy rejects ChatAnthropic(model=..., max_tokens=...) with Unexpected keyword argument \"model\" for \"ChatAnthropic\"",
+      "url": "https://github.com/langchain-ai/langchain/issues/42304",
+      "author": "jagdish-kumawat",
+      "at": "2026-12-07T08:08:03Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102963,
-      "title": "Avoid expensive typed-route inference for route literals",
-      "url": "https://github.com/vercel/next.js/pull/102963",
-      "author": "Yash-Tamboli",
-      "at": "2026-12-06T21:14:03Z"
+      "number": 102978,
+      "title": "add test",
+      "url": "https://github.com/vercel/next.js/pull/102978",
+      "author": "mischnic",
+      "at": "2026-12-07T12:42:00Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "issue",
-      "number": 102962,
-      "title": "Docs: og:image on /docs/messages/* pages returns 404 (unsigned /api/og URL)",
-      "url": "https://github.com/vercel/next.js/issues/102962",
-      "author": "karel-van-achte",
-      "at": "2026-12-06T19:34:53Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54722,
-      "title": "docs(python): make Bulk create insert example runnable at top level",
-      "url": "https://github.com/supabase/supabase/pull/54722",
-      "author": "r1shabhsharma05",
-      "at": "2026-12-06T15:45:39Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4126,
-      "title": "\"Deployment skipped: no changes detected\" doesn't work in some circumstances",
-      "url": "https://github.com/modal-labs/modal-client/issues/4126",
-      "author": "hn-bfai",
-      "at": "2026-08-01T00:46:06Z"
+      "number": 102977,
+      "title": "docs: explain how Proxy matcher and nextUrl.pathname handle basePath",
+      "url": "https://github.com/vercel/next.js/pull/102977",
+      "author": "aurorascharff",
+      "at": "2026-12-07T12:35:28Z"
     }
   ]
 }
