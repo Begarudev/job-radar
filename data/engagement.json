@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:19:11.774Z",
+  "updatedAt": "2026-12-08T13:57:46.313Z",
   "count": 10,
   "signals": [
     {
@@ -7,33 +7,22 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6646,
-      "title": "fix: resolve #6641 - Feature Request: Expose per-run judge execution path and usage se",
-      "url": "https://github.com/browser-use/browser-use/pull/6646",
-      "author": "BNTiyan",
-      "at": "2026-12-07T22:00:21Z"
+      "number": 6649,
+      "title": "fix: restore the previous run recorder on cancellation",
+      "url": "https://github.com/browser-use/browser-use/pull/6649",
+      "author": "tarun5004",
+      "at": "2026-12-08T05:11:13Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6645,
-      "title": "tests: pin the judge's effort, the judge trace's numbers and rotate_proxy's key order",
-      "url": "https://github.com/browser-use/browser-use/pull/6645",
-      "author": "rahulpurohit789",
-      "at": "2026-12-07T17:56:57Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5743,
-      "title": "docs: add the EU region page",
-      "url": "https://github.com/ComposioHQ/composio/pull/5743",
-      "author": "shubham22",
-      "at": "2026-12-07T23:48:06Z"
+      "kind": "issue",
+      "number": 6648,
+      "title": "Bug: cancelled agent runs do not restore the previous recorder context",
+      "url": "https://github.com/browser-use/browser-use/issues/6648",
+      "author": "tarun5004",
+      "at": "2026-12-08T05:09:45Z"
     },
     {
       "founder": "Jason Liu",
@@ -61,56 +50,67 @@
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42331,
-      "title": "langchain-anthropic: convert_to_anthropic_tool drops extra fields when optional description is omitted",
-      "url": "https://github.com/langchain-ai/langchain/issues/42331",
-      "author": "czTangt",
-      "at": "2026-12-08T02:41:21Z"
+      "kind": "pr",
+      "number": 42344,
+      "title": "feat(core): support Python 3.15",
+      "url": "https://github.com/langchain-ai/langchain/pull/42344",
+      "author": "cbornet",
+      "at": "2026-12-08T12:39:11Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42343,
+      "title": "feat(model-profiles): replace mypy by ty",
+      "url": "https://github.com/langchain-ai/langchain/pull/42343",
+      "author": "cbornet",
+      "at": "2026-12-08T12:00:36Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103036,
-      "title": "turbo-tasks: narrow CellKey to 31 bits and group keyed cell ref edges",
-      "url": "https://github.com/vercel/next.js/pull/103036",
-      "author": "lukesandberg",
-      "at": "2026-12-08T02:17:03Z"
+      "number": 103062,
+      "title": "docs: align io() and connection() guidance on conditional vs assertion",
+      "url": "https://github.com/vercel/next.js/pull/103062",
+      "author": "icyJoseph",
+      "at": "2026-12-08T13:05:43Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103035,
-      "title": "turbo-tasks-backend: encode cell ref edge sets grouped by task or by cell",
-      "url": "https://github.com/vercel/next.js/pull/103035",
-      "author": "lukesandberg",
-      "at": "2026-12-08T02:17:01Z"
+      "number": 103059,
+      "title": "docs: clarify Suspense fallbacks on prerendered routes",
+      "url": "https://github.com/vercel/next.js/pull/103059",
+      "author": "stevef24",
+      "at": "2026-12-08T12:21:14Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54822,
-      "title": "fix(studio): show the OAuth app logo on the scoped consent screens",
-      "url": "https://github.com/supabase/supabase/pull/54822",
-      "author": "dnywh",
-      "at": "2026-12-08T02:07:50Z"
+      "number": 54877,
+      "title": "Prevent paused projects from being authorised in the oAuth app",
+      "url": "https://github.com/supabase/supabase/pull/54877",
+      "author": "joshenlim",
+      "at": "2026-12-08T13:33:15Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 54819,
-      "title": "blog(www): add official supabase sdks post",
-      "url": "https://github.com/supabase/supabase/pull/54819",
-      "author": "ana1337x",
-      "at": "2026-12-08T00:40:16Z"
+      "number": 54876,
+      "title": "fix(www): add accessible names to events search buttons for EventGalleryFilter.tsx",
+      "url": "https://github.com/supabase/supabase/pull/54876",
+      "author": "ziad-ashraf7",
+      "at": "2026-12-08T13:22:17Z"
     }
   ]
 }
