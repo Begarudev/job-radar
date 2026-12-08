@@ -1,83 +1,116 @@
 {
-  "updatedAt": "2026-12-07T12:44:01.601Z",
-  "count": 7,
+  "updatedAt": "2026-12-08T03:19:11.774Z",
+  "count": 10,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6641,
-      "title": "Feature Request: Expose per-run judge execution path and usage separately from agent totals",
-      "url": "https://github.com/browser-use/browser-use/issues/6641",
-      "author": "suhasagg",
-      "at": "2026-12-07T11:00:55Z"
+      "kind": "pr",
+      "number": 6646,
+      "title": "fix: resolve #6641 - Feature Request: Expose per-run judge execution path and usage se",
+      "url": "https://github.com/browser-use/browser-use/pull/6646",
+      "author": "BNTiyan",
+      "at": "2026-12-07T22:00:21Z"
+    },
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6645,
+      "title": "tests: pin the judge's effort, the judge trace's numbers and rotate_proxy's key order",
+      "url": "https://github.com/browser-use/browser-use/pull/6645",
+      "author": "rahulpurohit789",
+      "at": "2026-12-07T17:56:57Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5735,
-      "title": "fix(sdk): start `toolkits.authorize()` connections through link",
-      "url": "https://github.com/ComposioHQ/composio/pull/5735",
-      "author": "jkomyno",
-      "at": "2026-12-07T12:11:23Z"
+      "number": 5743,
+      "title": "docs: add the EU region page",
+      "url": "https://github.com/ComposioHQ/composio/pull/5743",
+      "author": "shubham22",
+      "at": "2026-12-07T23:48:06Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3200,
-      "title": "fix(batch): fall back to tool_calls when content is blank",
-      "url": "https://github.com/567-labs/instructor/pull/3200",
-      "author": "Timtr1x",
-      "at": "2026-12-07T03:46:05Z"
+      "number": 3204,
+      "title": "fix(parallel): reask when a parallel response makes no tool calls",
+      "url": "https://github.com/567-labs/instructor/pull/3204",
+      "author": "chaitanya0305",
+      "at": "2026-12-07T23:47:20Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3199,
-      "title": "docs: fix dead Mistral vision and chain-of-density links",
-      "url": "https://github.com/567-labs/instructor/pull/3199",
-      "author": "agilealpha1",
-      "at": "2026-12-06T17:12:49Z"
+      "kind": "issue",
+      "number": 3203,
+      "title": "Parallel tools on Anthropic, Mistral, xAI and Vertex AI return [] without a reask when the model makes no tool calls",
+      "url": "https://github.com/567-labs/instructor/issues/3203",
+      "author": "chaitanya0305",
+      "at": "2026-12-07T23:47:08Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42304,
-      "title": "langchain-anthropic: mypy rejects ChatAnthropic(model=..., max_tokens=...) with Unexpected keyword argument \"model\" for \"ChatAnthropic\"",
-      "url": "https://github.com/langchain-ai/langchain/issues/42304",
-      "author": "jagdish-kumawat",
-      "at": "2026-12-07T08:08:03Z"
+      "number": 42331,
+      "title": "langchain-anthropic: convert_to_anthropic_tool drops extra fields when optional description is omitted",
+      "url": "https://github.com/langchain-ai/langchain/issues/42331",
+      "author": "czTangt",
+      "at": "2026-12-08T02:41:21Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102978,
-      "title": "add test",
-      "url": "https://github.com/vercel/next.js/pull/102978",
-      "author": "mischnic",
-      "at": "2026-12-07T12:42:00Z"
+      "number": 103036,
+      "title": "turbo-tasks: narrow CellKey to 31 bits and group keyed cell ref edges",
+      "url": "https://github.com/vercel/next.js/pull/103036",
+      "author": "lukesandberg",
+      "at": "2026-12-08T02:17:03Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 102977,
-      "title": "docs: explain how Proxy matcher and nextUrl.pathname handle basePath",
-      "url": "https://github.com/vercel/next.js/pull/102977",
-      "author": "aurorascharff",
-      "at": "2026-12-07T12:35:28Z"
+      "number": 103035,
+      "title": "turbo-tasks-backend: encode cell ref edge sets grouped by task or by cell",
+      "url": "https://github.com/vercel/next.js/pull/103035",
+      "author": "lukesandberg",
+      "at": "2026-12-08T02:17:01Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 54822,
+      "title": "fix(studio): show the OAuth app logo on the scoped consent screens",
+      "url": "https://github.com/supabase/supabase/pull/54822",
+      "author": "dnywh",
+      "at": "2026-12-08T02:07:50Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 54819,
+      "title": "blog(www): add official supabase sdks post",
+      "url": "https://github.com/supabase/supabase/pull/54819",
+      "author": "ana1337x",
+      "at": "2026-12-08T00:40:16Z"
     }
   ]
 }
