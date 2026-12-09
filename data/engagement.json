@@ -1,116 +1,138 @@
 {
-  "updatedAt": "2026-12-08T13:57:46.313Z",
-  "count": 10,
+  "updatedAt": "2026-12-09T00:30:17.372Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6649,
-      "title": "fix: restore the previous run recorder on cancellation",
-      "url": "https://github.com/browser-use/browser-use/pull/6649",
-      "author": "tarun5004",
-      "at": "2026-12-08T05:11:13Z"
+      "number": 6655,
+      "title": "server.json: MCP registry title Browser Use Cloud",
+      "url": "https://github.com/browser-use/browser-use/pull/6655",
+      "author": "gregpr07",
+      "at": "2026-12-08T22:56:01Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6648,
-      "title": "Bug: cancelled agent runs do not restore the previous recorder context",
-      "url": "https://github.com/browser-use/browser-use/issues/6648",
-      "author": "tarun5004",
-      "at": "2026-12-08T05:09:45Z"
+      "kind": "pr",
+      "number": 6652,
+      "title": "docs(skills): document 4-hour max session timeout for all users",
+      "url": "https://github.com/browser-use/browser-use/pull/6652",
+      "author": "sameer727",
+      "at": "2026-12-08T20:09:34Z"
+    },
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "release",
+      "number": 0,
+      "title": "1.0.12 released",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12",
+      "author": "gregpr07",
+      "at": "2026-12-08T21:30:45Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3204,
-      "title": "fix(parallel): reask when a parallel response makes no tool calls",
-      "url": "https://github.com/567-labs/instructor/pull/3204",
-      "author": "chaitanya0305",
-      "at": "2026-12-07T23:47:20Z"
+      "number": 3178,
+      "title": "refactor(core): consolidate provider and retry paths and speed up citation and stream parsing",
+      "url": "https://github.com/567-labs/instructor/pull/3178",
+      "author": "jxnl-oai",
+      "at": "2026-12-03T22:28:14Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42351,
+      "title": "feat(openai): require a finish signal by default on OpenAI's own API",
+      "url": "https://github.com/langchain-ai/langchain/pull/42351",
+      "author": "thushanth-bengre-langchain",
+      "at": "2026-12-08T23:02:15Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42349,
+      "title": "feat(langchain): add `fallback_on` to `ModelFallbackMiddleware`",
+      "url": "https://github.com/langchain-ai/langchain/pull/42349",
+      "author": "ccurme",
+      "at": "2026-12-08T19:19:48Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103088,
+      "title": "Keep joined use cache prerender output stable",
+      "url": "https://github.com/vercel/next.js/pull/103088",
+      "author": "andrewimm",
+      "at": "2026-12-09T00:21:56Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103087,
+      "title": "Add next-layout-shift skill",
+      "url": "https://github.com/vercel/next.js/pull/103087",
+      "author": "aurorascharff",
+      "at": "2026-12-09T00:07:58Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 54917,
+      "title": "Update humans.txt",
+      "url": "https://github.com/supabase/supabase/pull/54917",
+      "author": "jessoneil-hub",
+      "at": "2026-12-09T00:18:19Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 54916,
+      "title": "blog(www): add supabase cli v3 with agentic debugging post",
+      "url": "https://github.com/supabase/supabase/pull/54916",
+      "author": "ana1337x",
+      "at": "2026-12-08T23:55:48Z"
+    },
+    {
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
       "kind": "issue",
-      "number": 3203,
-      "title": "Parallel tools on Anthropic, Mistral, xAI and Vertex AI return [] without a reask when the model makes no tool calls",
-      "url": "https://github.com/567-labs/instructor/issues/3203",
-      "author": "chaitanya0305",
-      "at": "2026-12-07T23:47:08Z"
+      "number": 4159,
+      "title": "Offset-free historical log bounds can shift by one hour across DST",
+      "url": "https://github.com/modal-labs/modal-client/issues/4159",
+      "author": "uniqueopensources",
+      "at": "2026-12-08T14:02:08Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42344,
-      "title": "feat(core): support Python 3.15",
-      "url": "https://github.com/langchain-ai/langchain/pull/42344",
-      "author": "cbornet",
-      "at": "2026-12-08T12:39:11Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42343,
-      "title": "feat(model-profiles): replace mypy by ty",
-      "url": "https://github.com/langchain-ai/langchain/pull/42343",
-      "author": "cbornet",
-      "at": "2026-12-08T12:00:36Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103062,
-      "title": "docs: align io() and connection() guidance on conditional vs assertion",
-      "url": "https://github.com/vercel/next.js/pull/103062",
-      "author": "icyJoseph",
-      "at": "2026-12-08T13:05:43Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103059,
-      "title": "docs: clarify Suspense fallbacks on prerendered routes",
-      "url": "https://github.com/vercel/next.js/pull/103059",
-      "author": "stevef24",
-      "at": "2026-12-08T12:21:14Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 54877,
-      "title": "Prevent paused projects from being authorised in the oAuth app",
-      "url": "https://github.com/supabase/supabase/pull/54877",
-      "author": "joshenlim",
-      "at": "2026-12-08T13:33:15Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 54876,
-      "title": "fix(www): add accessible names to events search buttons for EventGalleryFilter.tsx",
-      "url": "https://github.com/supabase/supabase/pull/54876",
-      "author": "ziad-ashraf7",
-      "at": "2026-12-08T13:22:17Z"
+      "founder": "Diwank Tomer",
+      "company": "Julep AI",
+      "repo": "julep-ai/julep",
+      "kind": "issue",
+      "number": 1637,
+      "title": "Temporal backend: the Idempotency-Key sent to tools repeats across runs and flows ($@1), so keyed providers drop later operations",
+      "url": "https://github.com/julep-ai/julep/issues/1637",
+      "author": "FurkhanShaikh",
+      "at": "2026-11-19T23:51:58Z"
     }
   ]
 }
