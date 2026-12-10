@@ -1,149 +1,160 @@
 {
-  "updatedAt": "2026-12-10T04:51:24.981Z",
-  "count": 13,
+  "updatedAt": "2026-12-10T17:45:27.558Z",
+  "count": 14,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6666,
-      "title": "fix(repl): drop the leaked wall-clock key from a loaded captcha solve",
-      "url": "https://github.com/browser-use/browser-use/pull/6666",
-      "author": "kun654",
-      "at": "2026-12-10T00:11:10Z"
+      "number": 6672,
+      "title": "fix(auth): raise MissingAPIKeyError for empty or whitespace-only API keys in clean_api_key",
+      "url": "https://github.com/browser-use/browser-use/pull/6672",
+      "author": "shivakumar777-web",
+      "at": "2026-12-10T10:52:32Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6665,
-      "title": "LocalBrowser: let the sweep delete temp profiles a file lock kept at stop",
-      "url": "https://github.com/browser-use/browser-use/pull/6665",
-      "author": "Gaja1595",
-      "at": "2026-12-09T23:31:35Z"
+      "number": 6671,
+      "title": "fix(cloud): wrap TimeoutError and HTTPException as CloudBrowserError in start()",
+      "url": "https://github.com/browser-use/browser-use/pull/6671",
+      "author": "shivakumar777-web",
+      "at": "2026-12-10T10:51:21Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5781,
-      "title": "docs(tanstack-ai): add the TanStack AI provider page",
-      "url": "https://github.com/ComposioHQ/composio/pull/5781",
-      "author": "jkomyno",
-      "at": "2026-12-10T04:43:49Z"
+      "number": 5789,
+      "title": "fix(cli): open the EU Dashboard when COMPOSIO_BASE_URL is the EU backend",
+      "url": "https://github.com/ComposioHQ/composio/pull/5789",
+      "author": "acsrujan",
+      "at": "2026-12-10T14:40:09Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3208,
-      "title": "fix(providers): recognize Azure Databricks hosts in get_provider",
-      "url": "https://github.com/567-labs/instructor/pull/3208",
-      "author": "Hhaizhr",
-      "at": "2026-12-09T13:50:22Z"
-    },
-    {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3206,
-      "title": "feat(batch): add Google batch provider for Gemini API and Vertex AI",
-      "url": "https://github.com/567-labs/instructor/pull/3206",
-      "author": "vcharvet",
-      "at": "2026-12-09T10:28:32Z"
+      "number": 3209,
+      "title": "docs(examples): trace Instructor with cetra",
+      "url": "https://github.com/567-labs/instructor/pull/3209",
+      "author": "sebastiencs",
+      "at": "2026-12-10T12:47:13Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42371,
-      "title": "ModelFallbackMiddleware: passing a bare exception class to `fallback_on` silently falls back on all errors or raises `TypeError`",
-      "url": "https://github.com/langchain-ai/langchain/issues/42371",
-      "author": "less55093-collab",
-      "at": "2026-12-10T03:16:42Z"
+      "number": 42382,
+      "title": "Expose optional model fallback events in the agent custom stream",
+      "url": "https://github.com/langchain-ai/langchain/issues/42382",
+      "author": "lucent-io",
+      "at": "2026-12-10T17:40:33Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42365,
-      "title": "feat(anthropic): require a finish signal by default on Anthropic's own API",
-      "url": "https://github.com/langchain-ai/langchain/pull/42365",
-      "author": "thushanth-bengre-langchain",
-      "at": "2026-12-09T18:05:18Z"
+      "number": 42381,
+      "title": "docs(core): clarify `ModelProfile` multimodal input formats",
+      "url": "https://github.com/langchain-ai/langchain/pull/42381",
+      "author": "npentrel",
+      "at": "2026-12-10T17:27:26Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "issue",
+      "number": 103180,
+      "title": "Route Handlers: request.nextUrl.basePath is empty and request.url drops the basePath",
+      "url": "https://github.com/vercel/next.js/issues/103180",
+      "author": "qwerty2944",
+      "at": "2026-12-10T17:42:48Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103157,
-      "title": "docs: note that Turbopack embeds assetPrefix at build time",
-      "url": "https://github.com/vercel/next.js/pull/103157",
-      "author": "quicksilversel",
-      "at": "2026-12-10T03:01:30Z"
+      "number": 103179,
+      "title": "turbopack: make AssetContext::resolve_asset a plain async method inst…",
+      "url": "https://github.com/vercel/next.js/pull/103179",
+      "author": "lukesandberg",
+      "at": "2026-12-10T17:10:34Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
+      "kind": "release",
+      "number": 0,
+      "title": " released",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "author": "timneutkens",
+      "at": "2026-12-10T14:06:53Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 103156,
-      "title": "Fix local image optimization with a Go proxy",
-      "url": "https://github.com/vercel/next.js/pull/103156",
-      "author": "devashish10079",
-      "at": "2026-12-10T02:17:30Z"
+      "number": 55039,
+      "title": "feat: Add well-known/search endpoint",
+      "url": "https://github.com/supabase/supabase/pull/55039",
+      "author": "jeremenichelli",
+      "at": "2026-12-10T16:11:31Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 54996,
-      "title": "Project wjscwrcesgglbizkjwcj stuck in hibernated state",
-      "url": "https://github.com/supabase/supabase/issues/54996",
-      "author": "arjunsinghui16-glitch",
-      "at": "2026-12-10T03:35:36Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 54995,
-      "title": "No password is good enough",
-      "url": "https://github.com/supabase/supabase/issues/54995",
-      "author": "FirstLook-Directory",
-      "at": "2026-12-10T03:22:01Z"
+      "kind": "pr",
+      "number": 55038,
+      "title": "docs: add .NET MAUI quickstart",
+      "url": "https://github.com/supabase/supabase/pull/55038",
+      "author": "Tr00d",
+      "at": "2026-12-10T16:05:06Z"
     },
     {
       "founder": "Erik Bernhardsson",
       "company": "Modal",
       "repo": "modal-labs/modal-client",
       "kind": "issue",
-      "number": 4149,
-      "title": "`Image.from_dockerfile` with a relative path never finds `Dockerfile.dockerignore`, so ignore rules never apply",
-      "url": "https://github.com/modal-labs/modal-client/issues/4149",
-      "author": "chrikrah",
-      "at": "2026-10-29T16:14:23Z"
+      "number": 4159,
+      "title": "Offset-free historical log bounds can shift by one hour across DST",
+      "url": "https://github.com/modal-labs/modal-client/issues/4159",
+      "author": "uniqueopensources",
+      "at": "2026-12-08T14:02:08Z"
     },
     {
-      "founder": "Theo Browne",
-      "company": "T3 Stack / Ping Labs",
-      "repo": "t3-oss/create-t3-app",
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4157,
+      "title": "`modal volume get` still writes zero-filled blocks on 1.6.4 when a block response ends early without `Repr-Digest` (follow-up to #4131)",
+      "url": "https://github.com/modal-labs/modal-client/issues/4157",
+      "author": "aimanmalib",
+      "at": "2026-11-22T22:41:55Z"
+    },
+    {
+      "founder": "Diwank Tomer",
+      "company": "Julep AI",
+      "repo": "julep-ai/julep",
       "kind": "pr",
-      "number": 2261,
-      "title": "docs: fix typos in next-auth and drizzle usage pages",
-      "url": "https://github.com/t3-oss/create-t3-app/pull/2261",
-      "author": "m3tinbekar",
-      "at": "2026-12-09T14:45:08Z"
+      "number": 1640,
+      "title": "Point the docs site to the active Julep repository",
+      "url": "https://github.com/julep-ai/julep/pull/1640",
+      "author": "yuqin-dot",
+      "at": "2026-12-10T08:12:30Z"
     }
   ]
 }
