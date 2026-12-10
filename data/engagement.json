@@ -1,50 +1,39 @@
 {
-  "updatedAt": "2026-12-09T15:58:20.440Z",
-  "count": 15,
+  "updatedAt": "2026-12-10T04:51:24.981Z",
+  "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6663,
-      "title": "page_info(): return {dialog} when an alert opens mid-call",
-      "url": "https://github.com/browser-use/browser-use/pull/6663",
-      "author": "gregpr07",
-      "at": "2026-12-09T15:10:42Z"
+      "number": 6666,
+      "title": "fix(repl): drop the leaked wall-clock key from a loaded captcha solve",
+      "url": "https://github.com/browser-use/browser-use/pull/6666",
+      "author": "kun654",
+      "at": "2026-12-10T00:11:10Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6661,
-      "title": "Docs: signing agent requests with Web Bot Auth",
-      "url": "https://github.com/browser-use/browser-use/issues/6661",
-      "author": "lg330",
-      "at": "2026-12-09T13:23:30Z"
-    },
-    {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
-      "kind": "release",
-      "number": 0,
-      "title": "1.0.12 released",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12",
-      "author": "gregpr07",
-      "at": "2026-12-08T21:30:45Z"
+      "kind": "pr",
+      "number": 6665,
+      "title": "LocalBrowser: let the sweep delete temp profiles a file lock kept at stop",
+      "url": "https://github.com/browser-use/browser-use/pull/6665",
+      "author": "Gaja1595",
+      "at": "2026-12-09T23:31:35Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5773,
-      "title": "docs(migration-guide): add TinyFish as a Composio Search replacement",
-      "url": "https://github.com/ComposioHQ/composio/pull/5773",
-      "author": "shashwatsnghcomposio",
-      "at": "2026-12-09T15:30:32Z"
+      "number": 5781,
+      "title": "docs(tanstack-ai): add the TanStack AI provider page",
+      "url": "https://github.com/ComposioHQ/composio/pull/5781",
+      "author": "jkomyno",
+      "at": "2026-12-10T04:43:49Z"
     },
     {
       "founder": "Jason Liu",
@@ -73,66 +62,66 @@
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42362,
-      "title": "ToolMessage without tool_call_id raises KeyError instead of ValidationError",
-      "url": "https://github.com/langchain-ai/langchain/issues/42362",
-      "author": "ShriyyanSuresh",
-      "at": "2026-12-09T15:10:21Z"
+      "number": 42371,
+      "title": "ModelFallbackMiddleware: passing a bare exception class to `fallback_on` silently falls back on all errors or raises `TypeError`",
+      "url": "https://github.com/langchain-ai/langchain/issues/42371",
+      "author": "less55093-collab",
+      "at": "2026-12-10T03:16:42Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42365,
+      "title": "feat(anthropic): require a finish signal by default on Anthropic's own API",
+      "url": "https://github.com/langchain-ai/langchain/pull/42365",
+      "author": "thushanth-bengre-langchain",
+      "at": "2026-12-09T18:05:18Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103157,
+      "title": "docs: note that Turbopack embeds assetPrefix at build time",
+      "url": "https://github.com/vercel/next.js/pull/103157",
+      "author": "quicksilversel",
+      "at": "2026-12-10T03:01:30Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103156,
+      "title": "Fix local image optimization with a Go proxy",
+      "url": "https://github.com/vercel/next.js/pull/103156",
+      "author": "devashish10079",
+      "at": "2026-12-10T02:17:30Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 42361,
-      "title": "with_structured_output failing with 400",
-      "url": "https://github.com/langchain-ai/langchain/issues/42361",
-      "author": "suraj-khot-19",
-      "at": "2026-12-09T12:43:34Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103116,
-      "title": "[DO NOT MERGE] Repro: include EmittedOutputAsset in immutable-static-hashes.json (#102800)",
-      "url": "https://github.com/vercel/next.js/pull/103116",
-      "author": "jimmyhmiller",
-      "at": "2026-12-09T15:43:11Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103115,
-      "title": "Move Storm runner to Ubuntu ARM64",
-      "url": "https://github.com/vercel/next.js/pull/103115",
-      "author": "schrockn",
-      "at": "2026-12-09T15:15:31Z"
+      "number": 54996,
+      "title": "Project wjscwrcesgglbizkjwcj stuck in hibernated state",
+      "url": "https://github.com/supabase/supabase/issues/54996",
+      "author": "arjunsinghui16-glitch",
+      "at": "2026-12-10T03:35:36Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 54967,
-      "title": "blog: Add secure database access for Trusted Partners embedded video",
-      "url": "https://github.com/supabase/supabase/pull/54967",
-      "author": "meech-ward",
-      "at": "2026-12-09T15:43:39Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 54966,
-      "title": "blog: Add scoped access for Supabase MCP embedded video",
-      "url": "https://github.com/supabase/supabase/pull/54966",
-      "author": "meech-ward",
-      "at": "2026-12-09T15:43:30Z"
+      "kind": "issue",
+      "number": 54995,
+      "title": "No password is good enough",
+      "url": "https://github.com/supabase/supabase/issues/54995",
+      "author": "FirstLook-Directory",
+      "at": "2026-12-10T03:22:01Z"
     },
     {
       "founder": "Erik Bernhardsson",
@@ -144,17 +133,6 @@
       "url": "https://github.com/modal-labs/modal-client/issues/4149",
       "author": "chrikrah",
       "at": "2026-10-29T16:14:23Z"
-    },
-    {
-      "founder": "Diwank Tomer",
-      "company": "Julep AI",
-      "repo": "julep-ai/julep",
-      "kind": "issue",
-      "number": 1637,
-      "title": "Temporal backend: the Idempotency-Key sent to tools repeats across runs and flows ($@1), so keyed providers drop later operations",
-      "url": "https://github.com/julep-ai/julep/issues/1637",
-      "author": "FurkhanShaikh",
-      "at": "2026-11-19T23:51:58Z"
     },
     {
       "founder": "Theo Browne",
