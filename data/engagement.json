@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-10T17:45:27.558Z",
+  "updatedAt": "2026-12-11T06:54:50.782Z",
   "count": 14,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6674,
+      "title": "fix(browser): isolate downloads across cloud restarts",
+      "url": "https://github.com/browser-use/browser-use/pull/6674",
+      "author": "remote-controlled-man",
+      "at": "2026-12-10T19:37:41Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -14,81 +25,81 @@
       "at": "2026-12-10T10:52:32Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6671,
-      "title": "fix(cloud): wrap TimeoutError and HTTPException as CloudBrowserError in start()",
-      "url": "https://github.com/browser-use/browser-use/pull/6671",
-      "author": "shivakumar777-web",
-      "at": "2026-12-10T10:51:21Z"
-    },
-    {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5789,
-      "title": "fix(cli): open the EU Dashboard when COMPOSIO_BASE_URL is the EU backend",
-      "url": "https://github.com/ComposioHQ/composio/pull/5789",
-      "author": "acsrujan",
-      "at": "2026-12-10T14:40:09Z"
+      "number": 5800,
+      "title": "refactor(scripts): run the SDK and CLI tooling scripts as Effect commands",
+      "url": "https://github.com/ComposioHQ/composio/pull/5800",
+      "author": "jkomyno",
+      "at": "2026-12-11T06:32:39Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3209,
-      "title": "docs(examples): trace Instructor with cetra",
-      "url": "https://github.com/567-labs/instructor/pull/3209",
-      "author": "sebastiencs",
-      "at": "2026-12-10T12:47:13Z"
+      "number": 3213,
+      "title": "Accept tool call results whose message content is blank",
+      "url": "https://github.com/567-labs/instructor/pull/3213",
+      "author": "areebaf29",
+      "at": "2026-12-11T05:02:07Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3212,
+      "title": "fix(openai): skip Responses commentary in non-streaming parsing",
+      "url": "https://github.com/567-labs/instructor/pull/3212",
+      "author": "remote-controlled-man",
+      "at": "2026-12-10T20:24:04Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42382,
-      "title": "Expose optional model fallback events in the agent custom stream",
-      "url": "https://github.com/langchain-ai/langchain/issues/42382",
-      "author": "lucent-io",
-      "at": "2026-12-10T17:40:33Z"
+      "number": 42389,
+      "title": "ModelRateLimitError treats exhausted-quota 429s as retryable, and ModelRetryMiddleware ignores Retry-After",
+      "url": "https://github.com/langchain-ai/langchain/issues/42389",
+      "author": "SirBrenton",
+      "at": "2026-12-10T23:40:38Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42381,
-      "title": "docs(core): clarify `ModelProfile` multimodal input formats",
-      "url": "https://github.com/langchain-ai/langchain/pull/42381",
-      "author": "npentrel",
-      "at": "2026-12-10T17:27:26Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "issue",
-      "number": 103180,
-      "title": "Route Handlers: request.nextUrl.basePath is empty and request.url drops the basePath",
-      "url": "https://github.com/vercel/next.js/issues/103180",
-      "author": "qwerty2944",
-      "at": "2026-12-10T17:42:48Z"
+      "number": 42388,
+      "title": "feat(openai): stream Responses API custom tool call input deltas",
+      "url": "https://github.com/langchain-ai/langchain/pull/42388",
+      "author": "byhow",
+      "at": "2026-12-10T22:42:24Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103179,
-      "title": "turbopack: make AssetContext::resolve_asset a plain async method inst…",
-      "url": "https://github.com/vercel/next.js/pull/103179",
+      "number": 103192,
+      "title": "Use an array for LoaderTree parallel routes",
+      "url": "https://github.com/vercel/next.js/pull/103192",
       "author": "lukesandberg",
-      "at": "2026-12-10T17:10:34Z"
+      "at": "2026-12-11T00:29:00Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103187,
+      "title": "Show Partial Prefetching sync IO as an Instant Insight",
+      "url": "https://github.com/vercel/next.js/pull/103187",
+      "author": "aurorascharff",
+      "at": "2026-12-10T20:30:15Z"
     },
     {
       "founder": "Guillermo Rauch",
@@ -106,22 +117,22 @@
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55039,
-      "title": "feat: Add well-known/search endpoint",
-      "url": "https://github.com/supabase/supabase/pull/55039",
-      "author": "jeremenichelli",
-      "at": "2026-12-10T16:11:31Z"
+      "number": 55070,
+      "title": "docs: add the C# and .NET quickstarts to the new layout",
+      "url": "https://github.com/supabase/supabase/pull/55070",
+      "author": "Tr00d",
+      "at": "2026-12-11T06:29:20Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55038,
-      "title": "docs: add .NET MAUI quickstart",
-      "url": "https://github.com/supabase/supabase/pull/55038",
-      "author": "Tr00d",
-      "at": "2026-12-10T16:05:06Z"
+      "number": 55069,
+      "title": "[FE-3189] refactor(studio): move link prefetching to route loaders",
+      "url": "https://github.com/supabase/supabase/pull/55069",
+      "author": "alaister",
+      "at": "2026-12-11T06:23:01Z"
     },
     {
       "founder": "Erik Bernhardsson",
@@ -133,17 +144,6 @@
       "url": "https://github.com/modal-labs/modal-client/issues/4159",
       "author": "uniqueopensources",
       "at": "2026-12-08T14:02:08Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4157,
-      "title": "`modal volume get` still writes zero-filled blocks on 1.6.4 when a block response ends early without `Repr-Digest` (follow-up to #4131)",
-      "url": "https://github.com/modal-labs/modal-client/issues/4157",
-      "author": "aimanmalib",
-      "at": "2026-11-22T22:41:55Z"
     },
     {
       "founder": "Diwank Tomer",
