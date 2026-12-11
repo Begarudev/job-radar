@@ -1,160 +1,127 @@
 {
-  "updatedAt": "2026-12-11T06:54:50.782Z",
-  "count": 14,
+  "updatedAt": "2026-12-11T19:01:48.715Z",
+  "count": 11,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6674,
-      "title": "fix(browser): isolate downloads across cloud restarts",
-      "url": "https://github.com/browser-use/browser-use/pull/6674",
-      "author": "remote-controlled-man",
-      "at": "2026-12-10T19:37:41Z"
+      "number": 6679,
+      "title": "ci: pin actions to commit SHAs + read-only default token",
+      "url": "https://github.com/browser-use/browser-use/pull/6679",
+      "author": "gregpr07",
+      "at": "2026-12-11T17:40:30Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6672,
-      "title": "fix(auth): raise MissingAPIKeyError for empty or whitespace-only API keys in clean_api_key",
-      "url": "https://github.com/browser-use/browser-use/pull/6672",
-      "author": "shivakumar777-web",
-      "at": "2026-12-10T10:52:32Z"
+      "number": 6678,
+      "title": "Keep installing the Browser Use skill after an invalid destination",
+      "url": "https://github.com/browser-use/browser-use/pull/6678",
+      "author": "RealThanhNguyxn",
+      "at": "2026-12-11T16:24:28Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5800,
-      "title": "refactor(scripts): run the SDK and CLI tooling scripts as Effect commands",
-      "url": "https://github.com/ComposioHQ/composio/pull/5800",
-      "author": "jkomyno",
-      "at": "2026-12-11T06:32:39Z"
+      "number": 5809,
+      "title": "docs: explain linked Session configs and Legacy configs (INT-9206)",
+      "url": "https://github.com/ComposioHQ/composio/pull/5809",
+      "author": "mukund-composio",
+      "at": "2026-12-11T13:48:38Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3213,
-      "title": "Accept tool call results whose message content is blank",
-      "url": "https://github.com/567-labs/instructor/pull/3213",
-      "author": "areebaf29",
-      "at": "2026-12-11T05:02:07Z"
+      "number": 3216,
+      "title": "fix(cli): return failure when batch generation fails",
+      "url": "https://github.com/567-labs/instructor/pull/3216",
+      "author": "Lushiyao5",
+      "at": "2026-12-11T15:22:21Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3212,
-      "title": "fix(openai): skip Responses commentary in non-streaming parsing",
-      "url": "https://github.com/567-labs/instructor/pull/3212",
-      "author": "remote-controlled-man",
-      "at": "2026-12-10T20:24:04Z"
+      "number": 3215,
+      "title": "fix(cli): encode documentation search queries",
+      "url": "https://github.com/567-labs/instructor/pull/3215",
+      "author": "Lushiyao5",
+      "at": "2026-12-11T15:18:50Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42389,
-      "title": "ModelRateLimitError treats exhausted-quota 429s as retryable, and ModelRetryMiddleware ignores Retry-After",
-      "url": "https://github.com/langchain-ai/langchain/issues/42389",
-      "author": "SirBrenton",
-      "at": "2026-12-10T23:40:38Z"
+      "number": 42408,
+      "title": "core: `create_schema_from_function` mutates process-global warning filters across threads",
+      "url": "https://github.com/langchain-ai/langchain/issues/42408",
+      "author": "rishidevde",
+      "at": "2026-12-11T18:33:28Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42388,
-      "title": "feat(openai): stream Responses API custom tool call input deltas",
-      "url": "https://github.com/langchain-ai/langchain/pull/42388",
-      "author": "byhow",
-      "at": "2026-12-10T22:42:24Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103192,
-      "title": "Use an array for LoaderTree parallel routes",
-      "url": "https://github.com/vercel/next.js/pull/103192",
-      "author": "lukesandberg",
-      "at": "2026-12-11T00:29:00Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103187,
-      "title": "Show Partial Prefetching sync IO as an Instant Insight",
-      "url": "https://github.com/vercel/next.js/pull/103187",
-      "author": "aurorascharff",
-      "at": "2026-12-10T20:30:15Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "release",
-      "number": 0,
-      "title": " released",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
-      "author": "timneutkens",
-      "at": "2026-12-10T14:06:53Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55070,
-      "title": "docs: add the C# and .NET quickstarts to the new layout",
-      "url": "https://github.com/supabase/supabase/pull/55070",
-      "author": "Tr00d",
-      "at": "2026-12-11T06:29:20Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55069,
-      "title": "[FE-3189] refactor(studio): move link prefetching to route loaders",
-      "url": "https://github.com/supabase/supabase/pull/55069",
-      "author": "alaister",
-      "at": "2026-12-11T06:23:01Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
       "kind": "issue",
-      "number": 4159,
-      "title": "Offset-free historical log bounds can shift by one hour across DST",
-      "url": "https://github.com/modal-labs/modal-client/issues/4159",
-      "author": "uniqueopensources",
-      "at": "2026-12-08T14:02:08Z"
+      "number": 42406,
+      "title": "openai: ChatOpenAI.stream and astream crash with AttributeError when stream_options=None",
+      "url": "https://github.com/langchain-ai/langchain/issues/42406",
+      "author": "rishidevde",
+      "at": "2026-12-11T17:58:33Z"
     },
     {
-      "founder": "Diwank Tomer",
-      "company": "Julep AI",
-      "repo": "julep-ai/julep",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 1640,
-      "title": "Point the docs site to the active Julep repository",
-      "url": "https://github.com/julep-ai/julep/pull/1640",
-      "author": "yuqin-dot",
-      "at": "2026-12-10T08:12:30Z"
+      "number": 103242,
+      "title": "turbo-persistence: add ChunkedLeU32 key hashing, 16 KB small value blocks, and Zstd3 for TaskMeta",
+      "url": "https://github.com/vercel/next.js/pull/103242",
+      "author": "jimmyhmiller",
+      "at": "2026-12-11T18:45:52Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103241,
+      "title": "Trace only the active bundler's React Flight sidecars",
+      "url": "https://github.com/vercel/next.js/pull/103241",
+      "author": "sokra",
+      "at": "2026-12-11T18:44:51Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55114,
+      "title": "feat(common): detect Global Privacy Control in the US privacy modal",
+      "url": "https://github.com/supabase/supabase/pull/55114",
+      "author": "seanoliver",
+      "at": "2026-12-11T18:25:48Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55113,
+      "title": "docs(python): fix get_user_by_id() example to use a UUID",
+      "url": "https://github.com/supabase/supabase/pull/55113",
+      "author": "MASHHOOD2019",
+      "at": "2026-12-11T18:16:42Z"
     }
   ]
 }
