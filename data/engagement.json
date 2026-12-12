@@ -1,39 +1,28 @@
 {
-  "updatedAt": "2026-12-11T19:01:48.715Z",
-  "count": 11,
+  "updatedAt": "2026-12-12T06:53:25.883Z",
+  "count": 9,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6679,
-      "title": "ci: pin actions to commit SHAs + read-only default token",
-      "url": "https://github.com/browser-use/browser-use/pull/6679",
-      "author": "gregpr07",
-      "at": "2026-12-11T17:40:30Z"
+      "number": 6682,
+      "title": "fix(repl): redact JS encodeURIComponent and lowercase-hex forms of secrets",
+      "url": "https://github.com/browser-use/browser-use/pull/6682",
+      "author": "rtmalikian",
+      "at": "2026-12-12T00:24:18Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6678,
-      "title": "Keep installing the Browser Use skill after an invalid destination",
-      "url": "https://github.com/browser-use/browser-use/pull/6678",
-      "author": "RealThanhNguyxn",
-      "at": "2026-12-11T16:24:28Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5809,
-      "title": "docs: explain linked Session configs and Legacy configs (INT-9206)",
-      "url": "https://github.com/ComposioHQ/composio/pull/5809",
-      "author": "mukund-composio",
-      "at": "2026-12-11T13:48:38Z"
+      "kind": "issue",
+      "number": 6681,
+      "title": "Bug: secret redaction misses JS encodeURIComponent and lowercase-hex URL encodings",
+      "url": "https://github.com/browser-use/browser-use/issues/6681",
+      "author": "rtmalikian",
+      "at": "2026-12-12T00:23:49Z"
     },
     {
       "founder": "Jason Liu",
@@ -47,81 +36,70 @@
       "at": "2026-12-11T15:22:21Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3215,
-      "title": "fix(cli): encode documentation search queries",
-      "url": "https://github.com/567-labs/instructor/pull/3215",
-      "author": "Lushiyao5",
-      "at": "2026-12-11T15:18:50Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42436,
+      "title": "text-splitters: `MarkdownHeaderTextSplitter.aggregate_lines_to_chunks()` raises `IndexError` on trailing newline",
+      "url": "https://github.com/langchain-ai/langchain/issues/42436",
+      "author": "rishidevde",
+      "at": "2026-12-12T05:23:08Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42408,
-      "title": "core: `create_schema_from_function` mutates process-global warning filters across threads",
-      "url": "https://github.com/langchain-ai/langchain/issues/42408",
+      "number": 42435,
+      "title": "text-splitters: `RecursiveCharacterTextSplitter._split_text()` unnecessarily recurses when a split's length equals `chunk_size`",
+      "url": "https://github.com/langchain-ai/langchain/issues/42435",
       "author": "rishidevde",
-      "at": "2026-12-11T18:33:28Z"
+      "at": "2026-12-12T05:20:31Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103253,
+      "title": "fix(router): don't override a document navigation when Safari cancels…",
+      "url": "https://github.com/vercel/next.js/pull/103253",
+      "author": "Pravee08",
+      "at": "2026-12-12T06:45:06Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103251,
+      "title": "Turbopack: skip serializing interning task cells",
+      "url": "https://github.com/vercel/next.js/pull/103251",
+      "author": "lukesandberg",
+      "at": "2026-12-12T01:34:26Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55129,
+      "title": "docs(database): wrap the lock timeout example in a transaction",
+      "url": "https://github.com/supabase/supabase/pull/55129",
+      "author": "anh-nguyenn",
+      "at": "2026-12-12T04:05:23Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 42406,
-      "title": "openai: ChatOpenAI.stream and astream crash with AttributeError when stream_options=None",
-      "url": "https://github.com/langchain-ai/langchain/issues/42406",
-      "author": "rishidevde",
-      "at": "2026-12-11T17:58:33Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103242,
-      "title": "turbo-persistence: add ChunkedLeU32 key hashing, 16 KB small value blocks, and Zstd3 for TaskMeta",
-      "url": "https://github.com/vercel/next.js/pull/103242",
-      "author": "jimmyhmiller",
-      "at": "2026-12-11T18:45:52Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103241,
-      "title": "Trace only the active bundler's React Flight sidecars",
-      "url": "https://github.com/vercel/next.js/pull/103241",
-      "author": "sokra",
-      "at": "2026-12-11T18:44:51Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55114,
-      "title": "feat(common): detect Global Privacy Control in the US privacy modal",
-      "url": "https://github.com/supabase/supabase/pull/55114",
-      "author": "seanoliver",
-      "at": "2026-12-11T18:25:48Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55113,
-      "title": "docs(python): fix get_user_by_id() example to use a UUID",
-      "url": "https://github.com/supabase/supabase/pull/55113",
-      "author": "MASHHOOD2019",
-      "at": "2026-12-11T18:16:42Z"
+      "number": 55128,
+      "title": "Docs: lock timeout example in the data deletion guide uses `set local` outside a transaction",
+      "url": "https://github.com/supabase/supabase/issues/55128",
+      "author": "anh-nguyenn",
+      "at": "2026-12-12T04:05:09Z"
     }
   ]
 }
