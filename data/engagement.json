@@ -1,50 +1,61 @@
 {
-  "updatedAt": "2026-12-12T17:45:29.768Z",
-  "count": 9,
+  "updatedAt": "2026-12-13T05:28:03.013Z",
+  "count": 10,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6689,
-      "title": "Preserve the sync agent session when close_sync() is called from an event loop",
-      "url": "https://github.com/browser-use/browser-use/pull/6689",
-      "author": "remote-controlled-man",
-      "at": "2026-12-12T15:21:20Z"
+      "number": 6692,
+      "title": "fix(ax): preserve selected options for disabled native selects in bu.state()",
+      "url": "https://github.com/browser-use/browser-use/pull/6692",
+      "author": "Priska997",
+      "at": "2026-12-13T05:07:44Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6688,
-      "title": "fix(repl): preserve screenshots after earlier captures are removed",
-      "url": "https://github.com/browser-use/browser-use/pull/6688",
-      "author": "AxtonJi",
-      "at": "2026-12-12T12:46:14Z"
+      "number": 6691,
+      "title": "fix(domains): match a port glob in a bare host pattern",
+      "url": "https://github.com/browser-use/browser-use/pull/6691",
+      "author": "less55093-collab",
+      "at": "2026-12-13T01:50:06Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3223,
-      "title": "fix(perplexity): honor base_url and client options in from_provider",
-      "url": "https://github.com/567-labs/instructor/pull/3223",
-      "author": "abhishekacharya200",
-      "at": "2026-12-12T15:35:24Z"
+      "number": 3228,
+      "title": "fix(vertexai): extract system messages instead of passing invalid role",
+      "url": "https://github.com/567-labs/instructor/pull/3228",
+      "author": "Mansi2221",
+      "at": "2026-12-13T00:16:34Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3222,
-      "title": "fix(openai): accept mixed-case image URL schemes",
-      "url": "https://github.com/567-labs/instructor/pull/3222",
-      "author": "RealThanhNguyxn",
-      "at": "2026-12-12T11:52:57Z"
+      "number": 3227,
+      "title": "fix(hooks): emit error hooks for IncompleteOutputException",
+      "url": "https://github.com/567-labs/instructor/pull/3227",
+      "author": "Mansi2221",
+      "at": "2026-12-13T00:14:00Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42444,
+      "title": "create_agent: option to skip the trace span around a middleware's wrap_model_call / wrap_tool_call",
+      "url": "https://github.com/langchain-ai/langchain/issues/42444",
+      "author": "mdrxy",
+      "at": "2026-12-12T19:31:24Z"
     },
     {
       "founder": "Harrison Chase",
@@ -62,44 +73,44 @@
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103269,
-      "title": "eslint-plugin-next: don't report no-page-custom-font in App Router files",
-      "url": "https://github.com/vercel/next.js/pull/103269",
-      "author": "aurorascharff",
-      "at": "2026-12-12T17:42:09Z"
+      "number": 103277,
+      "title": "turbopack: persist only the hash of pre-minified module content",
+      "url": "https://github.com/vercel/next.js/pull/103277",
+      "author": "lukesandberg",
+      "at": "2026-12-13T03:29:56Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103267,
-      "title": "Run Server Actions under the instant() testing lock",
-      "url": "https://github.com/vercel/next.js/pull/103267",
-      "author": "aurorascharff",
-      "at": "2026-12-12T17:00:48Z"
+      "number": 103276,
+      "title": "perf(turbopack): avoid rescanning Unicode in scope-hoisted source maps",
+      "url": "https://github.com/vercel/next.js/pull/103276",
+      "author": "fireairforce",
+      "at": "2026-12-13T02:09:34Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "issue",
+      "number": 55139,
+      "title": "Studio: the Enter that confirms an IME conversion sends the AI prompt, saves names and applies filters",
+      "url": "https://github.com/supabase/supabase/issues/55139",
+      "author": "wonjangcloud9",
+      "at": "2026-12-13T05:27:11Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55132,
-      "title": "Add Jesse Davies to humans.txt",
-      "url": "https://github.com/supabase/supabase/pull/55132",
-      "author": "JesseVent",
-      "at": "2026-12-12T14:38:50Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55131,
-      "title": "feat(self-hosted): expose internal Edge Functions metrics",
-      "url": "https://github.com/supabase/supabase/pull/55131",
-      "author": "luizfelmach",
-      "at": "2026-12-12T14:24:52Z"
+      "number": 55138,
+      "title": "docs: link to LogBrew's OpenTelemetry log drain setup",
+      "url": "https://github.com/supabase/supabase/pull/55138",
+      "author": "sk2007",
+      "at": "2026-12-12T20:33:54Z"
     }
   ]
 }
