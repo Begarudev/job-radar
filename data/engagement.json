@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:28:03.013Z",
+  "updatedAt": "2026-12-13T17:03:22.252Z",
   "count": 10,
   "signals": [
     {
@@ -7,110 +7,110 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6692,
-      "title": "fix(ax): preserve selected options for disabled native selects in bu.state()",
-      "url": "https://github.com/browser-use/browser-use/pull/6692",
-      "author": "Priska997",
-      "at": "2026-12-13T05:07:44Z"
+      "number": 6694,
+      "title": "fix(mcp): retain browser_exec output when a reply is cancelled",
+      "url": "https://github.com/browser-use/browser-use/pull/6694",
+      "author": "ningsiyuan1024",
+      "at": "2026-12-13T16:14:19Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6691,
-      "title": "fix(domains): match a port glob in a bare host pattern",
-      "url": "https://github.com/browser-use/browser-use/pull/6691",
-      "author": "less55093-collab",
-      "at": "2026-12-13T01:50:06Z"
+      "number": 6693,
+      "title": "fix(llm): resolve slash-form OpenRouter models with variant suffixes",
+      "url": "https://github.com/browser-use/browser-use/pull/6693",
+      "author": "Chorispora",
+      "at": "2026-12-13T09:28:28Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5815,
+      "title": "fix: replace deprecated gpt-5 and gpt-5-mini models",
+      "url": "https://github.com/ComposioHQ/composio/pull/5815",
+      "author": "jkomyno",
+      "at": "2026-12-13T15:38:57Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3228,
-      "title": "fix(vertexai): extract system messages instead of passing invalid role",
-      "url": "https://github.com/567-labs/instructor/pull/3228",
-      "author": "Mansi2221",
-      "at": "2026-12-13T00:16:34Z"
+      "number": 3232,
+      "title": "fix(streaming): respect disabled validation aliases in partial snapshots",
+      "url": "https://github.com/567-labs/instructor/pull/3232",
+      "author": "ningsiyuan1024",
+      "at": "2026-12-13T15:54:03Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3227,
-      "title": "fix(hooks): emit error hooks for IncompleteOutputException",
-      "url": "https://github.com/567-labs/instructor/pull/3227",
-      "author": "Mansi2221",
-      "at": "2026-12-13T00:14:00Z"
+      "number": 3231,
+      "title": "fix(dsl): hydrate Annotated nested models in partial streams",
+      "url": "https://github.com/567-labs/instructor/pull/3231",
+      "author": "brianwang",
+      "at": "2026-12-13T12:28:27Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42444,
-      "title": "create_agent: option to skip the trace span around a middleware's wrap_model_call / wrap_tool_call",
-      "url": "https://github.com/langchain-ai/langchain/issues/42444",
-      "author": "mdrxy",
-      "at": "2026-12-12T19:31:24Z"
+      "number": 42458,
+      "title": "bug(langchain): `create_agent` sends orphaned tool calls for unregistered model tools",
+      "url": "https://github.com/langchain-ai/langchain/issues/42458",
+      "author": "yangtianlehfut",
+      "at": "2026-12-13T13:10:20Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103287,
+      "title": "Publish Switchyard binaries in @next/swc-* packages",
+      "url": "https://github.com/vercel/next.js/pull/103287",
+      "author": "timneutkens",
+      "at": "2026-12-13T16:51:49Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 42436,
-      "title": "text-splitters: `MarkdownHeaderTextSplitter.aggregate_lines_to_chunks()` raises `IndexError` on trailing newline",
-      "url": "https://github.com/langchain-ai/langchain/issues/42436",
-      "author": "rishidevde",
-      "at": "2026-12-12T05:23:08Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103277,
-      "title": "turbopack: persist only the hash of pre-minified module content",
-      "url": "https://github.com/vercel/next.js/pull/103277",
-      "author": "lukesandberg",
-      "at": "2026-12-13T03:29:56Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103276,
-      "title": "perf(turbopack): avoid rescanning Unicode in scope-hoisted source maps",
-      "url": "https://github.com/vercel/next.js/pull/103276",
-      "author": "fireairforce",
-      "at": "2026-12-13T02:09:34Z"
+      "number": 103284,
+      "title": "Docs: the two Docker guide links in \"Deploying\" return 404",
+      "url": "https://github.com/vercel/next.js/issues/103284",
+      "author": "zaka337",
+      "at": "2026-12-13T15:27:17Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 55139,
-      "title": "Studio: the Enter that confirms an IME conversion sends the AI prompt, saves names and applies filters",
-      "url": "https://github.com/supabase/supabase/issues/55139",
+      "kind": "pr",
+      "number": 55154,
+      "title": "fix(self-hosted): stop setup.sh at a failed copy or plugin download",
+      "url": "https://github.com/supabase/supabase/pull/55154",
+      "author": "aantti",
+      "at": "2026-12-13T16:52:42Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55153,
+      "title": "fix(studio): leave the Enter that confirms an IME conversion to the IME",
+      "url": "https://github.com/supabase/supabase/pull/55153",
       "author": "wonjangcloud9",
-      "at": "2026-12-13T05:27:11Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55138,
-      "title": "docs: link to LogBrew's OpenTelemetry log drain setup",
-      "url": "https://github.com/supabase/supabase/pull/55138",
-      "author": "sk2007",
-      "at": "2026-12-12T20:33:54Z"
+      "at": "2026-12-13T15:04:04Z"
     }
   ]
 }
