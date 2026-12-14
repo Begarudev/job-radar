@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-14T04:47:06.234Z",
-  "count": 12,
+  "updatedAt": "2026-12-14T18:35:58.451Z",
+  "count": 10,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6696,
+      "title": "test: add boundary tests for screenshot history pruning",
+      "url": "https://github.com/browser-use/browser-use/pull/6696",
+      "author": "1chuliu",
+      "at": "2026-12-14T12:50:43Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -14,125 +25,92 @@
       "at": "2026-12-14T04:04:39Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 6694,
-      "title": "fix(mcp): retain browser_exec output when a reply is cancelled",
-      "url": "https://github.com/browser-use/browser-use/pull/6694",
-      "author": "ningsiyuan1024",
-      "at": "2026-12-13T16:14:19Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5823,
-      "title": "docs: add the tool loop to the Python Gemini examples",
-      "url": "https://github.com/ComposioHQ/composio/pull/5823",
-      "author": "jkomyno",
-      "at": "2026-12-14T00:21:36Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5821,
-      "title": "refactor(core): remove unused MCP response transformers",
-      "url": "https://github.com/ComposioHQ/composio/pull/5821",
-      "author": "jkomyno",
-      "at": "2026-12-13T23:37:39Z"
+      "number": 3234,
+      "title": "fix(vertexai): make PARALLEL_TOOLS work with Iterable response models",
+      "url": "https://github.com/567-labs/instructor/pull/3234",
+      "author": "chaitanya0305",
+      "at": "2026-12-14T09:49:18Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3232,
-      "title": "fix(streaming): respect disabled validation aliases in partial snapshots",
-      "url": "https://github.com/567-labs/instructor/pull/3232",
-      "author": "ningsiyuan1024",
-      "at": "2026-12-13T15:54:03Z"
-    },
-    {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3231,
-      "title": "fix(dsl): hydrate Annotated nested models in partial streams",
-      "url": "https://github.com/567-labs/instructor/pull/3231",
-      "author": "brianwang",
-      "at": "2026-12-13T12:28:27Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42465,
-      "title": "Support opt-in background execution for regular agent tools",
-      "url": "https://github.com/langchain-ai/langchain/issues/42465",
-      "author": "Sakura4036",
-      "at": "2026-12-14T04:03:20Z"
+      "number": 3233,
+      "title": "Vertex AI PARALLEL_TOOLS fails for every Iterable response model (TypeError for Iterable[A | B], AttributeError for Iterable[A])",
+      "url": "https://github.com/567-labs/instructor/issues/3233",
+      "author": "chaitanya0305",
+      "at": "2026-12-14T09:48:51Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42464,
-      "title": "feat(langchain): group repeatable model hooks in `create_agent`",
-      "url": "https://github.com/langchain-ai/langchain/pull/42464",
-      "author": "mdrxy",
-      "at": "2026-12-14T01:19:16Z"
+      "number": 42476,
+      "title": "fix(model-profiles): import reasoning effort levels from models.dev",
+      "url": "https://github.com/langchain-ai/langchain/pull/42476",
+      "author": "darieldatoon",
+      "at": "2026-12-14T18:28:23Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42475,
+      "title": "revert(core): undo the v3 `stream_events` deprecation on chat models",
+      "url": "https://github.com/langchain-ai/langchain/pull/42475",
+      "author": "eliornl",
+      "at": "2026-12-14T18:09:30Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103291,
-      "title": "docs: revalidation does not clear the browser HTTP cache",
-      "url": "https://github.com/vercel/next.js/pull/103291",
-      "author": "aurorascharff",
-      "at": "2026-12-14T00:14:47Z"
+      "number": 103325,
+      "title": "Don't publish a Turbopack dev route removed while compiling",
+      "url": "https://github.com/vercel/next.js/pull/103325",
+      "author": "jimmyhmiller",
+      "at": "2026-12-14T18:12:24Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 103288,
-      "title": "Turbopack: with turbopackServerSideNestedAsyncChunking, async chunk groups multiply with import() nesting depth",
-      "url": "https://github.com/vercel/next.js/issues/103288",
-      "author": "ejc3",
-      "at": "2026-12-13T18:54:47Z"
+      "number": 103324,
+      "title": "useOffline: UI flashes briefly when returning to a frozen/inactive tab",
+      "url": "https://github.com/vercel/next.js/issues/103324",
+      "author": "m-elagamy",
+      "at": "2026-12-14T18:11:31Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55179,
-      "title": "fix(studio): reset analytics bucket Copy all button when copying fails",
-      "url": "https://github.com/supabase/supabase/pull/55179",
-      "author": "bearsyankees",
-      "at": "2026-12-14T03:40:05Z"
+      "number": 55219,
+      "title": "docs(blog): add \"Agents are now asking us questions about the docs\"",
+      "url": "https://github.com/supabase/supabase/pull/55219",
+      "author": "nrichers",
+      "at": "2026-12-14T16:58:50Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55178,
-      "title": "fix(studio): quote table names in Export via CLI commands",
-      "url": "https://github.com/supabase/supabase/pull/55178",
-      "author": "sohan-bhat",
-      "at": "2026-12-14T01:12:23Z"
+      "number": 55218,
+      "title": "test(studio): cover the SQL that sets Data API privileges",
+      "url": "https://github.com/supabase/supabase/pull/55218",
+      "author": "AHP15",
+      "at": "2026-12-14T16:56:48Z"
     }
   ]
 }
