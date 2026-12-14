@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-13T17:03:22.252Z",
-  "count": 10,
+  "updatedAt": "2026-12-14T04:47:06.234Z",
+  "count": 12,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6695,
+      "title": "fix(update-check): name a newer post-release in the upgrade hint",
+      "url": "https://github.com/browser-use/browser-use/pull/6695",
+      "author": "kun654",
+      "at": "2026-12-14T04:04:39Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -14,26 +25,26 @@
       "at": "2026-12-13T16:14:19Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 6693,
-      "title": "fix(llm): resolve slash-form OpenRouter models with variant suffixes",
-      "url": "https://github.com/browser-use/browser-use/pull/6693",
-      "author": "Chorispora",
-      "at": "2026-12-13T09:28:28Z"
+      "number": 5823,
+      "title": "docs: add the tool loop to the Python Gemini examples",
+      "url": "https://github.com/ComposioHQ/composio/pull/5823",
+      "author": "jkomyno",
+      "at": "2026-12-14T00:21:36Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5815,
-      "title": "fix: replace deprecated gpt-5 and gpt-5-mini models",
-      "url": "https://github.com/ComposioHQ/composio/pull/5815",
+      "number": 5821,
+      "title": "refactor(core): remove unused MCP response transformers",
+      "url": "https://github.com/ComposioHQ/composio/pull/5821",
       "author": "jkomyno",
-      "at": "2026-12-13T15:38:57Z"
+      "at": "2026-12-13T23:37:39Z"
     },
     {
       "founder": "Jason Liu",
@@ -62,55 +73,66 @@
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42458,
-      "title": "bug(langchain): `create_agent` sends orphaned tool calls for unregistered model tools",
-      "url": "https://github.com/langchain-ai/langchain/issues/42458",
-      "author": "yangtianlehfut",
-      "at": "2026-12-13T13:10:20Z"
+      "number": 42465,
+      "title": "Support opt-in background execution for regular agent tools",
+      "url": "https://github.com/langchain-ai/langchain/issues/42465",
+      "author": "Sakura4036",
+      "at": "2026-12-14T04:03:20Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42464,
+      "title": "feat(langchain): group repeatable model hooks in `create_agent`",
+      "url": "https://github.com/langchain-ai/langchain/pull/42464",
+      "author": "mdrxy",
+      "at": "2026-12-14T01:19:16Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103287,
-      "title": "Publish Switchyard binaries in @next/swc-* packages",
-      "url": "https://github.com/vercel/next.js/pull/103287",
-      "author": "timneutkens",
-      "at": "2026-12-13T16:51:49Z"
+      "number": 103291,
+      "title": "docs: revalidation does not clear the browser HTTP cache",
+      "url": "https://github.com/vercel/next.js/pull/103291",
+      "author": "aurorascharff",
+      "at": "2026-12-14T00:14:47Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 103284,
-      "title": "Docs: the two Docker guide links in \"Deploying\" return 404",
-      "url": "https://github.com/vercel/next.js/issues/103284",
-      "author": "zaka337",
-      "at": "2026-12-13T15:27:17Z"
+      "number": 103288,
+      "title": "Turbopack: with turbopackServerSideNestedAsyncChunking, async chunk groups multiply with import() nesting depth",
+      "url": "https://github.com/vercel/next.js/issues/103288",
+      "author": "ejc3",
+      "at": "2026-12-13T18:54:47Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55154,
-      "title": "fix(self-hosted): stop setup.sh at a failed copy or plugin download",
-      "url": "https://github.com/supabase/supabase/pull/55154",
-      "author": "aantti",
-      "at": "2026-12-13T16:52:42Z"
+      "number": 55179,
+      "title": "fix(studio): reset analytics bucket Copy all button when copying fails",
+      "url": "https://github.com/supabase/supabase/pull/55179",
+      "author": "bearsyankees",
+      "at": "2026-12-14T03:40:05Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55153,
-      "title": "fix(studio): leave the Enter that confirms an IME conversion to the IME",
-      "url": "https://github.com/supabase/supabase/pull/55153",
-      "author": "wonjangcloud9",
-      "at": "2026-12-13T15:04:04Z"
+      "number": 55178,
+      "title": "fix(studio): quote table names in Export via CLI commands",
+      "url": "https://github.com/supabase/supabase/pull/55178",
+      "author": "sohan-bhat",
+      "at": "2026-12-14T01:12:23Z"
     }
   ]
 }
