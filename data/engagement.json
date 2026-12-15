@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-15T11:07:23.949Z",
-  "count": 11,
+  "updatedAt": "2026-12-15T22:40:35.474Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6699,
-      "title": "fix(repl): handle default ports, IPv6 hosts, and trailing dots in domain_matches",
-      "url": "https://github.com/browser-use/browser-use/pull/6699",
-      "author": "festuscharles-n",
-      "at": "2026-12-15T09:55:37Z"
+      "number": 6705,
+      "title": "docs(skills): fix the Python row anchor in the subagent guide",
+      "url": "https://github.com/browser-use/browser-use/pull/6705",
+      "author": "Sergey-Bar",
+      "at": "2026-12-15T20:44:09Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6696,
-      "title": "test: add boundary tests for screenshot history pruning",
-      "url": "https://github.com/browser-use/browser-use/pull/6696",
-      "author": "1chuliu",
-      "at": "2026-12-14T12:50:43Z"
+      "kind": "issue",
+      "number": 6704,
+      "title": "Two doc links don't resolve: CONTRIBUTING -> examples/integrations/README.md, subagent guide -> #python-framework-agents",
+      "url": "https://github.com/browser-use/browser-use/issues/6704",
+      "author": "Sergey-Bar",
+      "at": "2026-12-15T20:14:40Z"
     },
     {
       "founder": "Soham Ganatra",
@@ -40,88 +40,99 @@
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3239,
-      "title": "feat(cache): support async cache backends for async clients",
-      "url": "https://github.com/567-labs/instructor/pull/3239",
-      "author": "ykakade",
-      "at": "2026-12-15T10:43:29Z"
+      "number": 3241,
+      "title": "fix(cache): avoid lossy validation context identities",
+      "url": "https://github.com/567-labs/instructor/pull/3241",
+      "author": "jlx1999s",
+      "at": "2026-12-15T11:36:48Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3238,
-      "title": "docs(examples): add structured data from any video or audio URL",
-      "url": "https://github.com/567-labs/instructor/pull/3238",
-      "author": "yyildiz",
-      "at": "2026-12-15T10:16:43Z"
+      "kind": "issue",
+      "number": 3240,
+      "title": "Cache keys alias distinct Pydantic validation contexts after lossy JSON serialization",
+      "url": "https://github.com/567-labs/instructor/issues/3240",
+      "author": "jlx1999s",
+      "at": "2026-12-15T11:28:26Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42482,
-      "title": "fix(core): make the chat model run the tracing parent during the provider call",
-      "url": "https://github.com/langchain-ai/langchain/pull/42482",
-      "author": "sunilrajendran-hub",
-      "at": "2026-12-14T23:41:25Z"
+      "kind": "issue",
+      "number": 42491,
+      "title": "FilesystemFileSearchMiddleware: `grep_search` crashes on Windows when ripgrep output contains non-ASCII text",
+      "url": "https://github.com/langchain-ai/langchain/issues/42491",
+      "author": "Dhruv-Sh-git",
+      "at": "2026-12-15T17:12:19Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42488,
+      "title": "Incompatibility in dependencies between mcp >= 2.3 and pydantic <=2.10",
+      "url": "https://github.com/langchain-ai/langchain/issues/42488",
+      "author": "cbornet",
+      "at": "2026-12-15T12:17:10Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103364,
-      "title": "Declare unified dependency for remark-mdx",
-      "url": "https://github.com/vercel/next.js/pull/103364",
-      "author": "mischnic",
-      "at": "2026-12-15T10:48:04Z"
+      "number": 103409,
+      "title": "Refresh default 404, 403, and 401 HTTP access fallback UI",
+      "url": "https://github.com/vercel/next.js/pull/103409",
+      "author": "mitul-s",
+      "at": "2026-12-15T22:08:15Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103362,
-      "title": "Avoid duplicate close listeners on proxied responses (#97757)",
-      "url": "https://github.com/vercel/next.js/pull/103362",
-      "author": "s-kobets",
-      "at": "2026-12-15T10:35:13Z"
+      "number": 103408,
+      "title": "Refresh default global-error and static 500 error page UI",
+      "url": "https://github.com/vercel/next.js/pull/103408",
+      "author": "mitul-s",
+      "at": "2026-12-15T22:08:12Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "release",
+      "number": 0,
+      "title": "v16.5.2 released",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "author": "jamiboym",
+      "at": "2026-12-15T21:23:41Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55266,
-      "title": "fix(self-hosted): remove orphan containers in run.sh start, stop and recreate",
-      "url": "https://github.com/supabase/supabase/pull/55266",
-      "author": "sudhi76",
-      "at": "2026-12-15T10:44:21Z"
+      "number": 55309,
+      "title": "fix(self-hosted): keep lower-case bearer tokens at the Envoy gateway",
+      "url": "https://github.com/supabase/supabase/pull/55309",
+      "author": "asigdel29",
+      "at": "2026-12-15T20:45:20Z"
     },
     {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4161,
-      "title": "Image.from_dockerfile fails with UnexpectedEOF when a COPY heredoc starts with a double quote",
-      "url": "https://github.com/modal-labs/modal-client/issues/4161",
-      "author": "cktang88",
-      "at": "2026-12-14T21:36:12Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4160,
-      "title": "Image.from_dockerfile silently skips a RUN heredoc without an explicit command",
-      "url": "https://github.com/modal-labs/modal-client/issues/4160",
-      "author": "cktang88",
-      "at": "2026-12-14T21:36:11Z"
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55308,
+      "title": "docs(auth): document enabling the custom access token hook for RBAC",
+      "url": "https://github.com/supabase/supabase/pull/55308",
+      "author": "czenko",
+      "at": "2026-12-15T20:43:07Z"
     }
   ]
 }
