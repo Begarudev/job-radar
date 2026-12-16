@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:58:39.222Z",
+  "updatedAt": "2026-12-16T22:00:22.466Z",
   "count": 11,
   "signals": [
     {
@@ -7,121 +7,121 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6711,
-      "title": "fix(agent): limit price fallback to dated model snapshots",
-      "url": "https://github.com/browser-use/browser-use/pull/6711",
-      "author": "KimGLee",
-      "at": "2026-12-16T10:42:28Z"
+      "number": 6716,
+      "title": "fix(cost): only fall back to requested model price for dated snapshots",
+      "url": "https://github.com/browser-use/browser-use/pull/6716",
+      "author": "Robotcell",
+      "at": "2026-12-16T18:15:32Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6710,
-      "title": "fix(agent): recover from transient HTTP 429s after SDK retries",
-      "url": "https://github.com/browser-use/browser-use/pull/6710",
-      "author": "gregpr07",
-      "at": "2026-12-16T10:15:02Z"
+      "number": 6715,
+      "title": "docs: fix broken examples link in CONTRIBUTING.md",
+      "url": "https://github.com/browser-use/browser-use/pull/6715",
+      "author": "Robotcell",
+      "at": "2026-12-16T16:45:09Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5860,
-      "title": "fix(core,py): accept a null `user_id` in trigger webhooks",
-      "url": "https://github.com/ComposioHQ/composio/pull/5860",
+      "number": 5866,
+      "title": "feat(core,py): type the activated, trigger-disabled and session hook webhook contracts",
+      "url": "https://github.com/ComposioHQ/composio/pull/5866",
       "author": "jkomyno",
-      "at": "2026-12-16T13:01:13Z"
+      "at": "2026-12-16T20:01:46Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5864,
+      "title": "feat(cli): re-enable PostHog telemetry",
+      "url": "https://github.com/ComposioHQ/composio/pull/5864",
+      "author": "jkomyno",
+      "at": "2026-12-16T17:13:32Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3245,
-      "title": "docs(examples): check extracted phone numbers against the source message",
-      "url": "https://github.com/567-labs/instructor/pull/3245",
-      "author": "aimiaosu-blip",
-      "at": "2026-12-16T12:04:03Z"
+      "number": 3248,
+      "title": "fix(genai): skip usage-only chunks in tool streams",
+      "url": "https://github.com/567-labs/instructor/pull/3248",
+      "author": "praffulomg",
+      "at": "2026-12-16T19:27:31Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3244,
-      "title": "fix(cohere): raise IncompleteOutputException on MAX_TOKENS responses",
-      "url": "https://github.com/567-labs/instructor/pull/3244",
-      "author": "aradhyaxd-git",
-      "at": "2026-12-16T08:29:25Z"
+      "number": 3247,
+      "title": "fix(genai): preserve generation options across utility calls",
+      "url": "https://github.com/567-labs/instructor/pull/3247",
+      "author": "praffulomg",
+      "at": "2026-12-16T19:18:42Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42504,
+      "title": "perf(core): find `merge_lists` targets by index instead of scanning",
+      "url": "https://github.com/langchain-ai/langchain/pull/42504",
+      "author": "thushanth-bengre-langchain",
+      "at": "2026-12-16T18:04:31Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42491,
-      "title": "FilesystemFileSearchMiddleware: `grep_search` crashes on Windows when ripgrep output contains non-ASCII text",
-      "url": "https://github.com/langchain-ai/langchain/issues/42491",
-      "author": "Dhruv-Sh-git",
-      "at": "2026-12-15T17:12:19Z"
+      "number": 42502,
+      "title": "core: index() and aindex() leave stale chunks after an embedding timeout clears source associations",
+      "url": "https://github.com/langchain-ai/langchain/issues/42502",
+      "author": "aaryapatel9",
+      "at": "2026-12-16T16:17:03Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103462,
+      "title": "fix(use-cache): exclude $ACTION_* fields from form action cache keys",
+      "url": "https://github.com/vercel/next.js/pull/103462",
+      "author": "BountyHunter2525",
+      "at": "2026-12-16T20:49:05Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 42488,
-      "title": "Incompatibility in dependencies between mcp >= 2.3 and pydantic <=2.10",
-      "url": "https://github.com/langchain-ai/langchain/issues/42488",
-      "author": "cbornet",
-      "at": "2026-12-15T12:17:10Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103442,
-      "title": "docs: align guidance for restoring localStorage preferences",
-      "url": "https://github.com/vercel/next.js/pull/103442",
-      "author": "icyJoseph",
-      "at": "2026-12-16T13:17:04Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103441,
-      "title": "CI: reuse the pnpm store path lookup",
-      "url": "https://github.com/vercel/next.js/pull/103441",
-      "author": "sokra",
-      "at": "2026-12-16T13:01:46Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "release",
-      "number": 0,
-      "title": "v16.5.2 released",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
-      "author": "jamiboym",
-      "at": "2026-12-15T21:23:41Z"
+      "number": 103461,
+      "title": "Back gets stuck after history.pushState followed by router.refresh()",
+      "url": "https://github.com/vercel/next.js/issues/103461",
+      "author": "Ephem",
+      "at": "2026-12-16T20:46:01Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55359,
-      "title": "feat(studio): explain which roles the database access role picker lists",
-      "url": "https://github.com/supabase/supabase/pull/55359",
-      "author": "drewm",
-      "at": "2026-12-16T12:38:38Z"
+      "number": 55389,
+      "title": "fix(studio): show sign in with claude on first render",
+      "url": "https://github.com/supabase/supabase/pull/55389",
+      "author": "antlio",
+      "at": "2026-12-16T21:08:02Z"
     }
   ]
 }
