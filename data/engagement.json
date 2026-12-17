@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-17T09:18:18.541Z",
-  "count": 12,
+  "updatedAt": "2026-12-17T18:47:58.024Z",
+  "count": 14,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6718,
-      "title": "fix(llm): support colons in model names for provider/model strings",
-      "url": "https://github.com/browser-use/browser-use/pull/6718",
-      "author": "Embraced-e",
-      "at": "2026-12-17T08:15:13Z"
+      "number": 6725,
+      "title": "fix(security): match full-URL allowed_domains on scheme, host and port, not a string prefix (0.13.x, #6722)",
+      "url": "https://github.com/browser-use/browser-use/pull/6725",
+      "author": "saxill",
+      "at": "2026-12-17T18:06:38Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6717,
-      "title": "[Bug]: model_ref does not convert provider/model strings when the model name contains a colon",
-      "url": "https://github.com/browser-use/browser-use/issues/6717",
-      "author": "amazon-yu",
-      "at": "2026-12-17T07:37:55Z"
+      "kind": "pr",
+      "number": 6724,
+      "title": "fix(domains): prevent host globs from crossing label boundaries",
+      "url": "https://github.com/browser-use/browser-use/pull/6724",
+      "author": "viliamgonda",
+      "at": "2026-12-17T16:35:07Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5882,
-      "title": "[Bug]: Python chunked trigger delivers a truncated payload when the final frame arrives out of order or a chunk is missing",
-      "url": "https://github.com/ComposioHQ/composio/issues/5882",
-      "author": "amazon-yu",
-      "at": "2026-12-17T08:51:50Z"
+      "kind": "pr",
+      "number": 5890,
+      "title": "ci: fuzz strict null omission across both SDKs",
+      "url": "https://github.com/ComposioHQ/composio/pull/5890",
+      "author": "jkomyno",
+      "at": "2026-12-17T16:35:55Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5881,
-      "title": "Strict mode: omitNullToolArguments keeps placeholder nulls with overlapping anyOf branches",
-      "url": "https://github.com/ComposioHQ/composio/issues/5881",
-      "author": "Jeremyliu-621",
-      "at": "2026-12-17T06:11:12Z"
+      "kind": "pr",
+      "number": 5889,
+      "title": "fix(core,py): omit strict null placeholders under overlapping unions",
+      "url": "https://github.com/ComposioHQ/composio/pull/5889",
+      "author": "jkomyno",
+      "at": "2026-12-17T16:35:48Z"
     },
     {
       "founder": "Jason Liu",
@@ -72,67 +72,89 @@
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42509,
-      "title": "fix(anthropic): keep cache write TTL split in streamed usage",
-      "url": "https://github.com/langchain-ai/langchain/pull/42509",
-      "author": "byhow",
-      "at": "2026-12-16T22:53:36Z"
+      "kind": "issue",
+      "number": 42520,
+      "title": "text-splitters: TypeError when a regex separator has capturing groups and keep_separator is on",
+      "url": "https://github.com/langchain-ai/langchain/issues/42520",
+      "author": "phanindrasai27",
+      "at": "2026-12-17T17:46:55Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42502,
-      "title": "core: index() and aindex() leave stale chunks after an embedding timeout clears source associations",
-      "url": "https://github.com/langchain-ai/langchain/issues/42502",
-      "author": "aaryapatel9",
-      "at": "2026-12-16T16:17:03Z"
+      "kind": "pr",
+      "number": 42518,
+      "title": "feat(langchain-classic): support Python 3.15",
+      "url": "https://github.com/langchain-ai/langchain/pull/42518",
+      "author": "cbornet",
+      "at": "2026-12-17T12:37:09Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "issue",
-      "number": 103479,
-      "title": "Turbopack: turbopackLazyDynamicImportsSSR fails for server-side import() owned by pages/_app (\"route not found /_app\") in next dev",
-      "url": "https://github.com/vercel/next.js/issues/103479",
-      "author": "arsalan-rajput",
-      "at": "2026-12-17T07:56:51Z"
+      "kind": "pr",
+      "number": 103518,
+      "title": "Turbopack: keep a CSS Modules class named `__proto__` in the default object",
+      "url": "https://github.com/vercel/next.js/pull/103518",
+      "author": "lukesandberg",
+      "at": "2026-12-17T18:39:33Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "issue",
-      "number": 103478,
-      "title": "Turbopack returns a stale local export on re-import after a module with a re-export accepts an HMR update",
-      "url": "https://github.com/vercel/next.js/issues/103478",
-      "author": "fireairforce",
-      "at": "2026-12-17T07:01:37Z"
+      "kind": "pr",
+      "number": 103517,
+      "title": "Detect vlt workspaces when inferring the root directory",
+      "url": "https://github.com/vercel/next.js/pull/103517",
+      "author": "darcyclarke",
+      "at": "2026-12-17T18:21:39Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "release",
+      "number": 0,
+      "title": "v16.5.3 released",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "author": "sokra",
+      "at": "2026-12-17T14:03:24Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55415,
-      "title": "fix(studio) fix a11y - add accessible name to new folder input in SQL Editor",
-      "url": "https://github.com/supabase/supabase/pull/55415",
-      "author": "ChloeGarciaMillerand",
-      "at": "2026-12-17T09:10:06Z"
+      "number": 55458,
+      "title": "fix(docs): sets agents for feedback again in guide md",
+      "url": "https://github.com/supabase/supabase/pull/55458",
+      "author": "antlio",
+      "at": "2026-12-17T17:32:24Z"
     },
     {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55414,
-      "title": "Tiny polish for org oauth app panel",
-      "url": "https://github.com/supabase/supabase/pull/55414",
-      "author": "joshenlim",
-      "at": "2026-12-17T08:59:06Z"
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4163,
+      "title": "modal curl treats lookalike domains like evilmodal.direct as Modal endpoints",
+      "url": "https://github.com/modal-labs/modal-client/issues/4163",
+      "author": "amazon-yu",
+      "at": "2026-12-17T09:55:55Z"
+    },
+    {
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4162,
+      "title": "Image.from_dockerfile ignores ADD sources when selecting build context files",
+      "url": "https://github.com/modal-labs/modal-client/issues/4162",
+      "author": "amazon-yu",
+      "at": "2026-12-17T09:55:40Z"
     }
   ]
 }
