@@ -1,83 +1,83 @@
 {
-  "updatedAt": "2026-12-16T22:00:22.466Z",
-  "count": 11,
+  "updatedAt": "2026-12-17T09:18:18.541Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6716,
-      "title": "fix(cost): only fall back to requested model price for dated snapshots",
-      "url": "https://github.com/browser-use/browser-use/pull/6716",
-      "author": "Robotcell",
-      "at": "2026-12-16T18:15:32Z"
+      "number": 6718,
+      "title": "fix(llm): support colons in model names for provider/model strings",
+      "url": "https://github.com/browser-use/browser-use/pull/6718",
+      "author": "Embraced-e",
+      "at": "2026-12-17T08:15:13Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6715,
-      "title": "docs: fix broken examples link in CONTRIBUTING.md",
-      "url": "https://github.com/browser-use/browser-use/pull/6715",
-      "author": "Robotcell",
-      "at": "2026-12-16T16:45:09Z"
+      "kind": "issue",
+      "number": 6717,
+      "title": "[Bug]: model_ref does not convert provider/model strings when the model name contains a colon",
+      "url": "https://github.com/browser-use/browser-use/issues/6717",
+      "author": "amazon-yu",
+      "at": "2026-12-17T07:37:55Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5866,
-      "title": "feat(core,py): type the activated, trigger-disabled and session hook webhook contracts",
-      "url": "https://github.com/ComposioHQ/composio/pull/5866",
-      "author": "jkomyno",
-      "at": "2026-12-16T20:01:46Z"
+      "kind": "issue",
+      "number": 5882,
+      "title": "[Bug]: Python chunked trigger delivers a truncated payload when the final frame arrives out of order or a chunk is missing",
+      "url": "https://github.com/ComposioHQ/composio/issues/5882",
+      "author": "amazon-yu",
+      "at": "2026-12-17T08:51:50Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5864,
-      "title": "feat(cli): re-enable PostHog telemetry",
-      "url": "https://github.com/ComposioHQ/composio/pull/5864",
-      "author": "jkomyno",
-      "at": "2026-12-16T17:13:32Z"
+      "kind": "issue",
+      "number": 5881,
+      "title": "Strict mode: omitNullToolArguments keeps placeholder nulls with overlapping anyOf branches",
+      "url": "https://github.com/ComposioHQ/composio/issues/5881",
+      "author": "Jeremyliu-621",
+      "at": "2026-12-17T06:11:12Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3248,
-      "title": "fix(genai): skip usage-only chunks in tool streams",
-      "url": "https://github.com/567-labs/instructor/pull/3248",
-      "author": "praffulomg",
-      "at": "2026-12-16T19:27:31Z"
+      "number": 3251,
+      "title": "fix: raise ResponseParsingError on empty choices in Writer MD_JSON/JSON_SCHEMA parsing (#3249)",
+      "url": "https://github.com/567-labs/instructor/pull/3251",
+      "author": "zerafachris",
+      "at": "2026-12-17T09:14:54Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3247,
-      "title": "fix(genai): preserve generation options across utility calls",
-      "url": "https://github.com/567-labs/instructor/pull/3247",
-      "author": "praffulomg",
-      "at": "2026-12-16T19:18:42Z"
+      "kind": "issue",
+      "number": 3250,
+      "title": "CitationMixin duplicates and reorders quotes with multiple context chunks",
+      "url": "https://github.com/567-labs/instructor/issues/3250",
+      "author": "amazon-yu",
+      "at": "2026-12-17T08:24:01Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42504,
-      "title": "perf(core): find `merge_lists` targets by index instead of scanning",
-      "url": "https://github.com/langchain-ai/langchain/pull/42504",
-      "author": "thushanth-bengre-langchain",
-      "at": "2026-12-16T18:04:31Z"
+      "number": 42509,
+      "title": "fix(anthropic): keep cache write TTL split in streamed usage",
+      "url": "https://github.com/langchain-ai/langchain/pull/42509",
+      "author": "byhow",
+      "at": "2026-12-16T22:53:36Z"
     },
     {
       "founder": "Harrison Chase",
@@ -94,34 +94,45 @@
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103462,
-      "title": "fix(use-cache): exclude $ACTION_* fields from form action cache keys",
-      "url": "https://github.com/vercel/next.js/pull/103462",
-      "author": "BountyHunter2525",
-      "at": "2026-12-16T20:49:05Z"
+      "kind": "issue",
+      "number": 103479,
+      "title": "Turbopack: turbopackLazyDynamicImportsSSR fails for server-side import() owned by pages/_app (\"route not found /_app\") in next dev",
+      "url": "https://github.com/vercel/next.js/issues/103479",
+      "author": "arsalan-rajput",
+      "at": "2026-12-17T07:56:51Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 103461,
-      "title": "Back gets stuck after history.pushState followed by router.refresh()",
-      "url": "https://github.com/vercel/next.js/issues/103461",
-      "author": "Ephem",
-      "at": "2026-12-16T20:46:01Z"
+      "number": 103478,
+      "title": "Turbopack returns a stale local export on re-import after a module with a re-export accepts an HMR update",
+      "url": "https://github.com/vercel/next.js/issues/103478",
+      "author": "fireairforce",
+      "at": "2026-12-17T07:01:37Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55389,
-      "title": "fix(studio): show sign in with claude on first render",
-      "url": "https://github.com/supabase/supabase/pull/55389",
-      "author": "antlio",
-      "at": "2026-12-16T21:08:02Z"
+      "number": 55415,
+      "title": "fix(studio) fix a11y - add accessible name to new folder input in SQL Editor",
+      "url": "https://github.com/supabase/supabase/pull/55415",
+      "author": "ChloeGarciaMillerand",
+      "at": "2026-12-17T09:10:06Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55414,
+      "title": "Tiny polish for org oauth app panel",
+      "url": "https://github.com/supabase/supabase/pull/55414",
+      "author": "joshenlim",
+      "at": "2026-12-17T08:59:06Z"
     }
   ]
 }
