@@ -1,138 +1,116 @@
 {
-  "updatedAt": "2026-12-18T09:11:27.781Z",
-  "count": 12,
+  "updatedAt": "2026-12-18T18:35:36.488Z",
+  "count": 10,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6733,
-      "title": "docs(qa): clarify shared tunnel ownership for parallel runs",
-      "url": "https://github.com/browser-use/browser-use/pull/6733",
-      "author": "qinchen1314",
-      "at": "2026-12-18T09:08:12Z"
+      "number": 6737,
+      "title": "fix(telemetry): keep colon-tagged model names like llama3.1:8b in response_models",
+      "url": "https://github.com/browser-use/browser-use/pull/6737",
+      "author": "PushkarDesai-06",
+      "at": "2026-12-18T17:42:49Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6732,
-      "title": "Bug: ultrafast prompt tells the agent to retry raw after bu.click refuses a covered or disabled target",
-      "url": "https://github.com/browser-use/browser-use/issues/6732",
-      "author": "aryatafvizi",
-      "at": "2026-12-18T07:56:25Z"
+      "kind": "pr",
+      "number": 6735,
+      "title": "docs(qa): start v2 fan-out tasks within the session cap",
+      "url": "https://github.com/browser-use/browser-use/pull/6735",
+      "author": "kun654",
+      "at": "2026-12-18T09:49:24Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5901,
+      "title": "fix(core,py): reject multi-object and multi-array unions in strict mode",
+      "url": "https://github.com/ComposioHQ/composio/pull/5901",
+      "author": "jkomyno",
+      "at": "2026-12-18T11:22:02Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3255,
-      "title": "fix(iterable): raise IncompleteOutputException when stream ends before tasks array closes",
-      "url": "https://github.com/567-labs/instructor/pull/3255",
-      "author": "happiness-cheng",
-      "at": "2026-12-18T08:07:44Z"
+      "number": 3258,
+      "title": "fix(core): render templates in GenAI and Responses system prompts",
+      "url": "https://github.com/567-labs/instructor/pull/3258",
+      "author": "shengwei-peng",
+      "at": "2026-12-18T10:13:21Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
-      "kind": "issue",
-      "number": 3254,
-      "title": "`IterableModel` streaming silently returns a truncated list when the stream ends after a complete item but before the tasks array closes",
-      "url": "https://github.com/567-labs/instructor/issues/3254",
-      "author": "happiness-cheng",
-      "at": "2026-12-18T08:07:26Z"
+      "kind": "pr",
+      "number": 3257,
+      "title": "fix(json): keep bare JSON after an empty or invalid fence",
+      "url": "https://github.com/567-labs/instructor/pull/3257",
+      "author": "amazon-yu",
+      "at": "2026-12-18T09:42:39Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42525,
-      "title": "feat(openai): support Responses video_read / input_video_reference (gpt-6.3-astra)",
-      "url": "https://github.com/langchain-ai/langchain/issues/42525",
-      "author": "jessiezk",
-      "at": "2026-12-18T01:52:25Z"
+      "kind": "pr",
+      "number": 42534,
+      "title": "chore(langchain-classic): bump pandas to 3.1.2",
+      "url": "https://github.com/langchain-ai/langchain/pull/42534",
+      "author": "cbornet",
+      "at": "2026-12-18T14:47:48Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42531,
+      "title": "feat: support Python 3.15 in partner packages",
+      "url": "https://github.com/langchain-ai/langchain/pull/42531",
+      "author": "cbornet",
+      "at": "2026-12-18T13:12:15Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103558,
-      "title": "Pass the CSP nonce to React's stream in the Pages Router",
-      "url": "https://github.com/vercel/next.js/pull/103558",
-      "author": "Ultranmus",
-      "at": "2026-12-18T08:01:09Z"
+      "number": 103590,
+      "title": "feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers",
+      "url": "https://github.com/vercel/next.js/pull/103590",
+      "author": "andrewimm",
+      "at": "2026-12-18T17:20:41Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103557,
-      "title": "Fix Turbopack lazy SSR dynamic imports owned by Pages Router _app",
-      "url": "https://github.com/vercel/next.js/pull/103557",
-      "author": "lumpenop",
-      "at": "2026-12-18T07:58:54Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "release",
-      "number": 0,
-      "title": "v16.5.3 released",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
-      "author": "sokra",
-      "at": "2026-12-17T14:03:24Z"
+      "number": 103589,
+      "title": "Clarify localDev access in the MCP package quick start",
+      "url": "https://github.com/vercel/next.js/pull/103589",
+      "author": "aurorascharff",
+      "at": "2026-12-18T17:12:02Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55488,
-      "title": "docs(agents): note scoped PAT partials regeneration trigger in root AGENTS.md",
-      "url": "https://github.com/supabase/supabase/pull/55488",
-      "author": "Tsfuture2",
-      "at": "2026-12-18T07:17:30Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 55487,
-      "title": "docs(agents): scoped-access-token-permissions.ts regeneration rule lives only in apps/studio/AGENTS.md, outside packages/shared-data/ loadin",
-      "url": "https://github.com/supabase/supabase/issues/55487",
-      "author": "MicroMilo",
-      "at": "2026-12-18T06:51:00Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4163,
-      "title": "modal curl treats lookalike domains like evilmodal.direct as Modal endpoints",
-      "url": "https://github.com/modal-labs/modal-client/issues/4163",
-      "author": "amazon-yu",
-      "at": "2026-12-17T09:55:55Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4162,
-      "title": "Image.from_dockerfile ignores ADD sources when selecting build context files",
-      "url": "https://github.com/modal-labs/modal-client/issues/4162",
-      "author": "amazon-yu",
-      "at": "2026-12-17T09:55:40Z"
+      "number": 55517,
+      "title": "Add Dreambase customer story",
+      "url": "https://github.com/supabase/supabase/pull/55517",
+      "author": "shaziyabandukia",
+      "at": "2026-12-18T17:51:57Z"
     }
   ]
 }
