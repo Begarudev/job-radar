@@ -1,116 +1,83 @@
 {
-  "updatedAt": "2026-12-17T18:47:58.024Z",
-  "count": 14,
+  "updatedAt": "2026-12-18T09:11:27.781Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6725,
-      "title": "fix(security): match full-URL allowed_domains on scheme, host and port, not a string prefix (0.13.x, #6722)",
-      "url": "https://github.com/browser-use/browser-use/pull/6725",
-      "author": "saxill",
-      "at": "2026-12-17T18:06:38Z"
+      "number": 6733,
+      "title": "docs(qa): clarify shared tunnel ownership for parallel runs",
+      "url": "https://github.com/browser-use/browser-use/pull/6733",
+      "author": "qinchen1314",
+      "at": "2026-12-18T09:08:12Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6724,
-      "title": "fix(domains): prevent host globs from crossing label boundaries",
-      "url": "https://github.com/browser-use/browser-use/pull/6724",
-      "author": "viliamgonda",
-      "at": "2026-12-17T16:35:07Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5890,
-      "title": "ci: fuzz strict null omission across both SDKs",
-      "url": "https://github.com/ComposioHQ/composio/pull/5890",
-      "author": "jkomyno",
-      "at": "2026-12-17T16:35:55Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5889,
-      "title": "fix(core,py): omit strict null placeholders under overlapping unions",
-      "url": "https://github.com/ComposioHQ/composio/pull/5889",
-      "author": "jkomyno",
-      "at": "2026-12-17T16:35:48Z"
+      "kind": "issue",
+      "number": 6732,
+      "title": "Bug: ultrafast prompt tells the agent to retry raw after bu.click refuses a covered or disabled target",
+      "url": "https://github.com/browser-use/browser-use/issues/6732",
+      "author": "aryatafvizi",
+      "at": "2026-12-18T07:56:25Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3251,
-      "title": "fix: raise ResponseParsingError on empty choices in Writer MD_JSON/JSON_SCHEMA parsing (#3249)",
-      "url": "https://github.com/567-labs/instructor/pull/3251",
-      "author": "zerafachris",
-      "at": "2026-12-17T09:14:54Z"
+      "number": 3255,
+      "title": "fix(iterable): raise IncompleteOutputException when stream ends before tasks array closes",
+      "url": "https://github.com/567-labs/instructor/pull/3255",
+      "author": "happiness-cheng",
+      "at": "2026-12-18T08:07:44Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "issue",
-      "number": 3250,
-      "title": "CitationMixin duplicates and reorders quotes with multiple context chunks",
-      "url": "https://github.com/567-labs/instructor/issues/3250",
-      "author": "amazon-yu",
-      "at": "2026-12-17T08:24:01Z"
+      "number": 3254,
+      "title": "`IterableModel` streaming silently returns a truncated list when the stream ends after a complete item but before the tasks array closes",
+      "url": "https://github.com/567-labs/instructor/issues/3254",
+      "author": "happiness-cheng",
+      "at": "2026-12-18T08:07:26Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42520,
-      "title": "text-splitters: TypeError when a regex separator has capturing groups and keep_separator is on",
-      "url": "https://github.com/langchain-ai/langchain/issues/42520",
-      "author": "phanindrasai27",
-      "at": "2026-12-17T17:46:55Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42518,
-      "title": "feat(langchain-classic): support Python 3.15",
-      "url": "https://github.com/langchain-ai/langchain/pull/42518",
-      "author": "cbornet",
-      "at": "2026-12-17T12:37:09Z"
+      "number": 42525,
+      "title": "feat(openai): support Responses video_read / input_video_reference (gpt-6.3-astra)",
+      "url": "https://github.com/langchain-ai/langchain/issues/42525",
+      "author": "jessiezk",
+      "at": "2026-12-18T01:52:25Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103518,
-      "title": "Turbopack: keep a CSS Modules class named `__proto__` in the default object",
-      "url": "https://github.com/vercel/next.js/pull/103518",
-      "author": "lukesandberg",
-      "at": "2026-12-17T18:39:33Z"
+      "number": 103558,
+      "title": "Pass the CSP nonce to React's stream in the Pages Router",
+      "url": "https://github.com/vercel/next.js/pull/103558",
+      "author": "Ultranmus",
+      "at": "2026-12-18T08:01:09Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103517,
-      "title": "Detect vlt workspaces when inferring the root directory",
-      "url": "https://github.com/vercel/next.js/pull/103517",
-      "author": "darcyclarke",
-      "at": "2026-12-17T18:21:39Z"
+      "number": 103557,
+      "title": "Fix Turbopack lazy SSR dynamic imports owned by Pages Router _app",
+      "url": "https://github.com/vercel/next.js/pull/103557",
+      "author": "lumpenop",
+      "at": "2026-12-18T07:58:54Z"
     },
     {
       "founder": "Guillermo Rauch",
@@ -128,11 +95,22 @@
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55458,
-      "title": "fix(docs): sets agents for feedback again in guide md",
-      "url": "https://github.com/supabase/supabase/pull/55458",
-      "author": "antlio",
-      "at": "2026-12-17T17:32:24Z"
+      "number": 55488,
+      "title": "docs(agents): note scoped PAT partials regeneration trigger in root AGENTS.md",
+      "url": "https://github.com/supabase/supabase/pull/55488",
+      "author": "Tsfuture2",
+      "at": "2026-12-18T07:17:30Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "issue",
+      "number": 55487,
+      "title": "docs(agents): scoped-access-token-permissions.ts regeneration rule lives only in apps/studio/AGENTS.md, outside packages/shared-data/ loadin",
+      "url": "https://github.com/supabase/supabase/issues/55487",
+      "author": "MicroMilo",
+      "at": "2026-12-18T06:51:00Z"
     },
     {
       "founder": "Erik Bernhardsson",
