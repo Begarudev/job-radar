@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:35:36.488Z",
+  "updatedAt": "2026-12-19T08:54:53.544Z",
   "count": 10,
   "signals": [
     {
@@ -7,22 +7,22 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6737,
-      "title": "fix(telemetry): keep colon-tagged model names like llama3.1:8b in response_models",
-      "url": "https://github.com/browser-use/browser-use/pull/6737",
-      "author": "PushkarDesai-06",
-      "at": "2026-12-18T17:42:49Z"
+      "number": 6744,
+      "title": "fix(ax): guard missing backendNodeId in _point covered-target hit",
+      "url": "https://github.com/browser-use/browser-use/pull/6744",
+      "author": "vignezkumaran",
+      "at": "2026-12-19T08:34:33Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6735,
-      "title": "docs(qa): start v2 fan-out tasks within the session cap",
-      "url": "https://github.com/browser-use/browser-use/pull/6735",
-      "author": "kun654",
-      "at": "2026-12-18T09:49:24Z"
+      "number": 6743,
+      "title": "fix(agent): unwrap WrapperModel when resolving model kind and settings",
+      "url": "https://github.com/browser-use/browser-use/pull/6743",
+      "author": "vignezkumaran",
+      "at": "2026-12-19T08:33:11Z"
     },
     {
       "founder": "Soham Ganatra",
@@ -47,15 +47,15 @@
       "at": "2026-12-18T10:13:21Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3257,
-      "title": "fix(json): keep bare JSON after an empty or invalid fence",
-      "url": "https://github.com/567-labs/instructor/pull/3257",
-      "author": "amazon-yu",
-      "at": "2026-12-18T09:42:39Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42536,
+      "title": "`ToolCallLimitMiddleware` / `ModelCallLimitMiddleware` `run_limit` resets on every interrupt resume, so it doesn't limit anything with `Huma",
+      "url": "https://github.com/langchain-ai/langchain/issues/42536",
+      "author": "kunal8164705",
+      "at": "2026-12-19T08:31:46Z"
     },
     {
       "founder": "Harrison Chase",
@@ -69,48 +69,48 @@
       "at": "2026-12-18T14:47:48Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42531,
-      "title": "feat: support Python 3.15 in partner packages",
-      "url": "https://github.com/langchain-ai/langchain/pull/42531",
-      "author": "cbornet",
-      "at": "2026-12-18T13:12:15Z"
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "issue",
+      "number": 103618,
+      "title": "router.push() does not scroll to the top after navigation in production builds",
+      "url": "https://github.com/vercel/next.js/issues/103618",
+      "author": "nonmu",
+      "at": "2026-12-19T08:20:29Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103590,
-      "title": "feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers",
-      "url": "https://github.com/vercel/next.js/pull/103590",
-      "author": "andrewimm",
-      "at": "2026-12-18T17:20:41Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103589,
-      "title": "Clarify localDev access in the MCP package quick start",
-      "url": "https://github.com/vercel/next.js/pull/103589",
-      "author": "aurorascharff",
-      "at": "2026-12-18T17:12:02Z"
+      "number": 103617,
+      "title": "turbo-tasks-backend: encode large keyed dependency sets without two full sorts",
+      "url": "https://github.com/vercel/next.js/pull/103617",
+      "author": "lukesandberg",
+      "at": "2026-12-19T07:49:35Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55517,
-      "title": "Add Dreambase customer story",
-      "url": "https://github.com/supabase/supabase/pull/55517",
-      "author": "shaziyabandukia",
-      "at": "2026-12-18T17:51:57Z"
+      "number": 55539,
+      "title": "chore(studio): use branch project status instead of deprecated branch status",
+      "url": "https://github.com/supabase/supabase/pull/55539",
+      "author": "sweatybridge",
+      "at": "2026-12-19T08:14:00Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55537,
+      "title": "docs: add GetSendr to the custom SMTP provider list",
+      "url": "https://github.com/supabase/supabase/pull/55537",
+      "author": "nealbille",
+      "at": "2026-12-19T02:18:29Z"
     }
   ]
 }
