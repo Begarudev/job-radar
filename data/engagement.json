@@ -1,116 +1,127 @@
 {
-  "updatedAt": "2026-12-19T08:54:53.544Z",
-  "count": 10,
+  "updatedAt": "2026-12-19T18:01:19.265Z",
+  "count": 11,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6744,
-      "title": "fix(ax): guard missing backendNodeId in _point covered-target hit",
-      "url": "https://github.com/browser-use/browser-use/pull/6744",
-      "author": "vignezkumaran",
-      "at": "2026-12-19T08:34:33Z"
+      "number": 6748,
+      "title": "fix(agent): only write a context archive after compaction reduces the prompt",
+      "url": "https://github.com/browser-use/browser-use/pull/6748",
+      "author": "jindaoye",
+      "at": "2026-12-19T17:28:25Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6743,
-      "title": "fix(agent): unwrap WrapperModel when resolving model kind and settings",
-      "url": "https://github.com/browser-use/browser-use/pull/6743",
-      "author": "vignezkumaran",
-      "at": "2026-12-19T08:33:11Z"
+      "number": 6747,
+      "title": "Plan a repository regression test from a failed browser run",
+      "url": "https://github.com/browser-use/browser-use/pull/6747",
+      "author": "Mattbusel",
+      "at": "2026-12-19T12:01:06Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5901,
-      "title": "fix(core,py): reject multi-object and multi-array unions in strict mode",
-      "url": "https://github.com/ComposioHQ/composio/pull/5901",
-      "author": "jkomyno",
-      "at": "2026-12-18T11:22:02Z"
+      "kind": "issue",
+      "number": 5894,
+      "title": "[Bug] For You: Custom MCP OAuth discovery fails when the auth server is on a different host",
+      "url": "https://github.com/ComposioHQ/composio/issues/5894",
+      "author": "benjuntilla",
+      "at": "2026-12-17T23:05:41Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3258,
-      "title": "fix(core): render templates in GenAI and Responses system prompts",
-      "url": "https://github.com/567-labs/instructor/pull/3258",
-      "author": "shengwei-peng",
-      "at": "2026-12-18T10:13:21Z"
+      "number": 3261,
+      "title": "docs: include missing imports in four Python examples",
+      "url": "https://github.com/567-labs/instructor/pull/3261",
+      "author": "luxiaoyu070",
+      "at": "2026-12-19T14:09:36Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3260,
+      "title": "fix(partial): remove redundant post-stream model validation",
+      "url": "https://github.com/567-labs/instructor/pull/3260",
+      "author": "krishna-bairagi",
+      "at": "2026-12-19T10:49:53Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42536,
-      "title": "`ToolCallLimitMiddleware` / `ModelCallLimitMiddleware` `run_limit` resets on every interrupt resume, so it doesn't limit anything with `Huma",
-      "url": "https://github.com/langchain-ai/langchain/issues/42536",
-      "author": "kunal8164705",
-      "at": "2026-12-19T08:31:46Z"
+      "number": 42547,
+      "title": "anthropic: memory tool `insert` raises `KeyError: 'new_str'` and ends the agent run",
+      "url": "https://github.com/langchain-ai/langchain/issues/42547",
+      "author": "Arshadk07",
+      "at": "2026-12-19T14:31:45Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42534,
-      "title": "chore(langchain-classic): bump pandas to 3.1.2",
-      "url": "https://github.com/langchain-ai/langchain/pull/42534",
+      "number": 42544,
+      "title": "chore(langchain): bump mypy to 2.5",
+      "url": "https://github.com/langchain-ai/langchain/pull/42544",
       "author": "cbornet",
-      "at": "2026-12-18T14:47:48Z"
+      "at": "2026-12-19T13:05:44Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103634,
+      "title": "fix(turbopack): deduplicate HMR updates for shared modules across chunks",
+      "url": "https://github.com/vercel/next.js/pull/103634",
+      "author": "zyiyi-dev",
+      "at": "2026-12-19T17:20:50Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103629,
+      "title": "Avoid false searchParams errors when debugging cached pages",
+      "url": "https://github.com/vercel/next.js/pull/103629",
+      "author": "RealThanhNguyxn",
+      "at": "2026-12-19T14:13:02Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55559,
+      "title": "docs(self-hosted): fix the step numbering in the SAML SSO guide",
+      "url": "https://github.com/supabase/supabase/pull/55559",
+      "author": "anh-nguyenn",
+      "at": "2026-12-19T17:13:05Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 103618,
-      "title": "router.push() does not scroll to the top after navigation in production builds",
-      "url": "https://github.com/vercel/next.js/issues/103618",
-      "author": "nonmu",
-      "at": "2026-12-19T08:20:29Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103617,
-      "title": "turbo-tasks-backend: encode large keyed dependency sets without two full sorts",
-      "url": "https://github.com/vercel/next.js/pull/103617",
-      "author": "lukesandberg",
-      "at": "2026-12-19T07:49:35Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55539,
-      "title": "chore(studio): use branch project status instead of deprecated branch status",
-      "url": "https://github.com/supabase/supabase/pull/55539",
-      "author": "sweatybridge",
-      "at": "2026-12-19T08:14:00Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55537,
-      "title": "docs: add GetSendr to the custom SMTP provider list",
-      "url": "https://github.com/supabase/supabase/pull/55537",
-      "author": "nealbille",
-      "at": "2026-12-19T02:18:29Z"
+      "number": 55558,
+      "title": "Docs: self-hosted SAML SSO guide skips from Step 6 to Step 8",
+      "url": "https://github.com/supabase/supabase/issues/55558",
+      "author": "anh-nguyenn",
+      "at": "2026-12-19T17:12:58Z"
     }
   ]
 }
