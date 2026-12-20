@@ -1,28 +1,39 @@
 {
-  "updatedAt": "2026-12-20T09:01:08.816Z",
-  "count": 10,
+  "updatedAt": "2026-12-20T18:06:31.011Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6751,
-      "title": "fix(lint): never signal pid -1 in quick fail-fast mode",
-      "url": "https://github.com/browser-use/browser-use/pull/6751",
-      "author": "mydd7",
-      "at": "2026-12-20T07:32:40Z"
+      "number": 6757,
+      "title": "fix(llm): preflight returns its documented result when the reply breaks off or is not a model list",
+      "url": "https://github.com/browser-use/browser-use/pull/6757",
+      "author": "terrorgeek",
+      "at": "2026-12-20T16:48:21Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6750,
-      "title": "fix(repl): redact a secret holding a lone surrogate",
-      "url": "https://github.com/browser-use/browser-use/pull/6750",
-      "author": "mydd7",
-      "at": "2026-12-19T19:22:51Z"
+      "number": 6755,
+      "title": "fix(agent): keep iterator results from custom actions visible to the model",
+      "url": "https://github.com/browser-use/browser-use/pull/6755",
+      "author": "remote-controlled-man",
+      "at": "2026-12-20T12:50:05Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5909,
+      "title": "[Bug] CLI: a tool hidden by --limit can break search --human",
+      "url": "https://github.com/ComposioHQ/composio/issues/5909",
+      "author": "saketh1125",
+      "at": "2026-12-20T17:23:28Z"
     },
     {
       "founder": "Soham Ganatra",
@@ -36,37 +47,37 @@
       "at": "2026-12-20T03:34:41Z"
     },
     {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 5907,
-      "title": "perf(cli): build with --trim and run scripts without the Bun command line",
-      "url": "https://github.com/ComposioHQ/composio/pull/5907",
-      "author": "jkomyno",
-      "at": "2026-12-19T20:45:13Z"
+      "number": 3269,
+      "title": "feat(perplexity): add X-Pplx-Integration header in _build_perplexity",
+      "url": "https://github.com/567-labs/instructor/pull/3269",
+      "author": "qirh",
+      "at": "2026-12-20T17:46:18Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3265,
-      "title": "fix(openai): surface failed Responses before accepting tool output",
-      "url": "https://github.com/567-labs/instructor/pull/3265",
-      "author": "FFspiky",
-      "at": "2026-12-20T08:18:48Z"
+      "number": 3268,
+      "title": "fix(partial): validate completed objects with JSON-mode strictness",
+      "url": "https://github.com/567-labs/instructor/pull/3268",
+      "author": "terrorgeek",
+      "at": "2026-12-20T16:48:19Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3264,
-      "title": "fix(processing): preserve iterable models for parallel tool calls",
-      "url": "https://github.com/567-labs/instructor/pull/3264",
-      "author": "ano543",
-      "at": "2026-12-20T05:38:20Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42567,
+      "title": "mistralai: max_retries does not apply to streaming, nor to HTTP 429/5xx",
+      "url": "https://github.com/langchain-ai/langchain/issues/42567",
+      "author": "roberto-viviani",
+      "at": "2026-12-20T15:18:57Z"
     },
     {
       "founder": "Harrison Chase",
@@ -84,33 +95,44 @@
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103654,
-      "title": "turbopack: memoize hot chunk group lookups per key",
-      "url": "https://github.com/vercel/next.js/pull/103654",
-      "author": "lukesandberg",
-      "at": "2026-12-20T07:05:34Z"
+      "number": 103657,
+      "title": "fix(pages): do not outline completed Suspense boundaries in buffered Pages Router documents",
+      "url": "https://github.com/vercel/next.js/pull/103657",
+      "author": "Yusang-park",
+      "at": "2026-12-20T16:29:41Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103655,
+      "title": "review: disallow e2e GC tests in test-public-behavior",
+      "url": "https://github.com/vercel/next.js/pull/103655",
+      "author": "timneutkens",
+      "at": "2026-12-20T10:11:22Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55574,
-      "title": "fix(self-hosted): close idle Auth database connections after 1s",
-      "url": "https://github.com/supabase/supabase/pull/55574",
-      "author": "sudhi76",
-      "at": "2026-12-20T07:37:40Z"
+      "number": 55597,
+      "title": "fix(studio): show Edge invocations by region and weight execution time by call count",
+      "url": "https://github.com/supabase/supabase/pull/55597",
+      "author": "peekknuf",
+      "at": "2026-12-20T17:18:30Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55573,
-      "title": "docs(storage): fix broken S3 upload JavaScript examples",
-      "url": "https://github.com/supabase/supabase/pull/55573",
-      "author": "r1shabhsharma05",
-      "at": "2026-12-20T06:56:09Z"
+      "number": 55596,
+      "title": "fix(studio): align report dates, chart settings and refresh behavior",
+      "url": "https://github.com/supabase/supabase/pull/55596",
+      "author": "peekknuf",
+      "at": "2026-12-20T16:38:16Z"
     }
   ]
 }
