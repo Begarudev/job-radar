@@ -1,127 +1,116 @@
 {
-  "updatedAt": "2026-12-19T18:01:19.265Z",
-  "count": 11,
+  "updatedAt": "2026-12-20T09:01:08.816Z",
+  "count": 10,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6748,
-      "title": "fix(agent): only write a context archive after compaction reduces the prompt",
-      "url": "https://github.com/browser-use/browser-use/pull/6748",
-      "author": "jindaoye",
-      "at": "2026-12-19T17:28:25Z"
+      "number": 6751,
+      "title": "fix(lint): never signal pid -1 in quick fail-fast mode",
+      "url": "https://github.com/browser-use/browser-use/pull/6751",
+      "author": "mydd7",
+      "at": "2026-12-20T07:32:40Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6747,
-      "title": "Plan a repository regression test from a failed browser run",
-      "url": "https://github.com/browser-use/browser-use/pull/6747",
-      "author": "Mattbusel",
-      "at": "2026-12-19T12:01:06Z"
+      "number": 6750,
+      "title": "fix(repl): redact a secret holding a lone surrogate",
+      "url": "https://github.com/browser-use/browser-use/pull/6750",
+      "author": "mydd7",
+      "at": "2026-12-19T19:22:51Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "issue",
-      "number": 5894,
-      "title": "[Bug] For You: Custom MCP OAuth discovery fails when the auth server is on a different host",
-      "url": "https://github.com/ComposioHQ/composio/issues/5894",
-      "author": "benjuntilla",
-      "at": "2026-12-17T23:05:41Z"
+      "number": 5908,
+      "title": "RFC: Preventing duplicate USDC/API drain in recursive MCP tool loops (local 0ms edge intercept)",
+      "url": "https://github.com/ComposioHQ/composio/issues/5908",
+      "author": "artmcclellan2521995-sys",
+      "at": "2026-12-20T03:34:41Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5907,
+      "title": "perf(cli): build with --trim and run scripts without the Bun command line",
+      "url": "https://github.com/ComposioHQ/composio/pull/5907",
+      "author": "jkomyno",
+      "at": "2026-12-19T20:45:13Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3261,
-      "title": "docs: include missing imports in four Python examples",
-      "url": "https://github.com/567-labs/instructor/pull/3261",
-      "author": "luxiaoyu070",
-      "at": "2026-12-19T14:09:36Z"
+      "number": 3265,
+      "title": "fix(openai): surface failed Responses before accepting tool output",
+      "url": "https://github.com/567-labs/instructor/pull/3265",
+      "author": "FFspiky",
+      "at": "2026-12-20T08:18:48Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3260,
-      "title": "fix(partial): remove redundant post-stream model validation",
-      "url": "https://github.com/567-labs/instructor/pull/3260",
-      "author": "krishna-bairagi",
-      "at": "2026-12-19T10:49:53Z"
+      "number": 3264,
+      "title": "fix(processing): preserve iterable models for parallel tool calls",
+      "url": "https://github.com/567-labs/instructor/pull/3264",
+      "author": "ano543",
+      "at": "2026-12-20T05:38:20Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42547,
-      "title": "anthropic: memory tool `insert` raises `KeyError: 'new_str'` and ends the agent run",
-      "url": "https://github.com/langchain-ai/langchain/issues/42547",
-      "author": "Arshadk07",
-      "at": "2026-12-19T14:31:45Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42544,
-      "title": "chore(langchain): bump mypy to 2.5",
-      "url": "https://github.com/langchain-ai/langchain/pull/42544",
-      "author": "cbornet",
-      "at": "2026-12-19T13:05:44Z"
+      "number": 42557,
+      "title": "max_concurrency is multiplied by nested batch layers and is exceeded",
+      "url": "https://github.com/langchain-ai/langchain/issues/42557",
+      "author": "aryanranderiya",
+      "at": "2026-12-19T23:32:21Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103634,
-      "title": "fix(turbopack): deduplicate HMR updates for shared modules across chunks",
-      "url": "https://github.com/vercel/next.js/pull/103634",
-      "author": "zyiyi-dev",
-      "at": "2026-12-19T17:20:50Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103629,
-      "title": "Avoid false searchParams errors when debugging cached pages",
-      "url": "https://github.com/vercel/next.js/pull/103629",
-      "author": "RealThanhNguyxn",
-      "at": "2026-12-19T14:13:02Z"
+      "number": 103654,
+      "title": "turbopack: memoize hot chunk group lookups per key",
+      "url": "https://github.com/vercel/next.js/pull/103654",
+      "author": "lukesandberg",
+      "at": "2026-12-20T07:05:34Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55559,
-      "title": "docs(self-hosted): fix the step numbering in the SAML SSO guide",
-      "url": "https://github.com/supabase/supabase/pull/55559",
-      "author": "anh-nguyenn",
-      "at": "2026-12-19T17:13:05Z"
+      "number": 55574,
+      "title": "fix(self-hosted): close idle Auth database connections after 1s",
+      "url": "https://github.com/supabase/supabase/pull/55574",
+      "author": "sudhi76",
+      "at": "2026-12-20T07:37:40Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 55558,
-      "title": "Docs: self-hosted SAML SSO guide skips from Step 6 to Step 8",
-      "url": "https://github.com/supabase/supabase/issues/55558",
-      "author": "anh-nguyenn",
-      "at": "2026-12-19T17:12:58Z"
+      "kind": "pr",
+      "number": 55573,
+      "title": "docs(storage): fix broken S3 upload JavaScript examples",
+      "url": "https://github.com/supabase/supabase/pull/55573",
+      "author": "r1shabhsharma05",
+      "at": "2026-12-20T06:56:09Z"
     }
   ]
 }
