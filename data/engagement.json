@@ -1,127 +1,138 @@
 {
-  "updatedAt": "2026-12-21T10:07:37.890Z",
-  "count": 11,
+  "updatedAt": "2026-12-21T21:55:31.390Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6761,
-      "title": "docs: add TensorBlock MCP Index badge",
-      "url": "https://github.com/browser-use/browser-use/pull/6761",
-      "author": "wilsonccccc",
-      "at": "2026-12-21T04:18:18Z"
+      "number": 6764,
+      "title": "fix(logging): use registered log levels when configuring the logger",
+      "url": "https://github.com/browser-use/browser-use/pull/6764",
+      "author": "gojodennis",
+      "at": "2026-12-21T18:41:39Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6760,
-      "title": "fix(browser): URL-encode cloud download pagination cursors",
-      "url": "https://github.com/browser-use/browser-use/pull/6760",
-      "author": "jstar0",
-      "at": "2026-12-21T00:25:18Z"
+      "number": 6763,
+      "title": "feat(browser): show who is attaching to personal Chrome and why",
+      "url": "https://github.com/browser-use/browser-use/pull/6763",
+      "author": "faizan-ali-dev",
+      "at": "2026-12-21T14:26:23Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5914,
-      "title": "feat(cli): sign CLI releases and verify them before install",
-      "url": "https://github.com/ComposioHQ/composio/pull/5914",
-      "author": "jkomyno",
-      "at": "2026-12-21T01:59:39Z"
+      "kind": "issue",
+      "number": 5924,
+      "title": "Python tool schema lookup ignores limit when filtering by explicit slugs",
+      "url": "https://github.com/ComposioHQ/composio/issues/5924",
+      "author": "shi1720",
+      "at": "2026-12-21T19:30:18Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3269,
-      "title": "feat(perplexity): add X-Pplx-Integration header in _build_perplexity",
-      "url": "https://github.com/567-labs/instructor/pull/3269",
-      "author": "qirh",
-      "at": "2026-12-20T17:46:18Z"
+      "number": 3272,
+      "title": "fix(openai): omit unset max_tokens from Responses requests",
+      "url": "https://github.com/567-labs/instructor/pull/3272",
+      "author": "myx-99",
+      "at": "2026-12-21T19:06:22Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3268,
-      "title": "fix(partial): validate completed objects with JSON-mode strictness",
-      "url": "https://github.com/567-labs/instructor/pull/3268",
-      "author": "terrorgeek",
-      "at": "2026-12-20T16:48:19Z"
+      "number": 3271,
+      "title": "perf(genai): avoid a Base64 round trip for downloaded PDFs",
+      "url": "https://github.com/567-labs/instructor/pull/3271",
+      "author": "Zetianuser",
+      "at": "2026-12-21T17:58:35Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42567,
-      "title": "mistralai: max_retries does not apply to streaming, nor to HTTP 429/5xx",
-      "url": "https://github.com/langchain-ai/langchain/issues/42567",
-      "author": "roberto-viviani",
-      "at": "2026-12-20T15:18:57Z"
+      "kind": "pr",
+      "number": 42593,
+      "title": "fix(anthropic,langchain): parse structured output from the last text block",
+      "url": "https://github.com/langchain-ai/langchain/pull/42593",
+      "author": "thushanth-bengre-langchain",
+      "at": "2026-12-21T21:32:14Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42557,
-      "title": "max_concurrency is multiplied by nested batch layers and is exceeded",
-      "url": "https://github.com/langchain-ai/langchain/issues/42557",
-      "author": "aryanranderiya",
-      "at": "2026-12-19T23:32:21Z"
+      "kind": "pr",
+      "number": 42589,
+      "title": "feat(core,openai): expose mid-conversation reasoning effort support",
+      "url": "https://github.com/langchain-ai/langchain/pull/42589",
+      "author": "mdrxy",
+      "at": "2026-12-21T19:58:37Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103673,
-      "title": "Fix Fast Refresh in project directories starting with .git",
-      "url": "https://github.com/vercel/next.js/pull/103673",
-      "author": "JxnLexn",
-      "at": "2026-12-21T09:14:13Z"
+      "number": 103693,
+      "title": "Fix macOS arm64 native LTO build: set SDKROOT for upstream Clang",
+      "url": "https://github.com/vercel/next.js/pull/103693",
+      "author": "andrewimm",
+      "at": "2026-12-21T21:26:28Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103672,
-      "title": "Fix URL fragments getting lost on App Router redirects",
-      "url": "https://github.com/vercel/next.js/pull/103672",
-      "author": "JxnLexn",
-      "at": "2026-12-21T09:09:29Z"
+      "number": 103692,
+      "title": "Turbopack: add text/css+isolated content type for pre-scoped CSS",
+      "url": "https://github.com/vercel/next.js/pull/103692",
+      "author": "sokra",
+      "at": "2026-12-21T21:16:09Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "issue",
+      "number": 55669,
+      "title": "Project API hostname returns NXDOMAIN while the database is still reachable (project not paused)",
+      "url": "https://github.com/supabase/supabase/issues/55669",
+      "author": "kareem-eng-byte",
+      "at": "2026-12-21T21:28:41Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55623,
-      "title": "Joshenlim/fe 5412 deprecate formheader",
-      "url": "https://github.com/supabase/supabase/pull/55623",
-      "author": "joshenlim",
-      "at": "2026-12-21T10:06:14Z"
+      "number": 55668,
+      "title": "test(studio): cover Postgres upgrade instructions in Assistant evals",
+      "url": "https://github.com/supabase/supabase/pull/55668",
+      "author": "mattrossman",
+      "at": "2026-12-21T21:22:47Z"
     },
     {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55622,
-      "title": "game backend examples",
-      "url": "https://github.com/supabase/supabase/pull/55622",
-      "author": "kedigby",
-      "at": "2026-12-21T09:50:13Z"
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4164,
+      "title": "modal volume put drops the local directory name when LOCAL_PATH ends in a slash",
+      "url": "https://github.com/modal-labs/modal-client/issues/4164",
+      "author": "shi1720",
+      "at": "2026-12-21T18:30:53Z"
     }
   ]
 }
