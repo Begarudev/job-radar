@@ -1,50 +1,39 @@
 {
-  "updatedAt": "2026-12-20T18:06:31.011Z",
-  "count": 12,
+  "updatedAt": "2026-12-21T10:07:37.890Z",
+  "count": 11,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6757,
-      "title": "fix(llm): preflight returns its documented result when the reply breaks off or is not a model list",
-      "url": "https://github.com/browser-use/browser-use/pull/6757",
-      "author": "terrorgeek",
-      "at": "2026-12-20T16:48:21Z"
+      "number": 6761,
+      "title": "docs: add TensorBlock MCP Index badge",
+      "url": "https://github.com/browser-use/browser-use/pull/6761",
+      "author": "wilsonccccc",
+      "at": "2026-12-21T04:18:18Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6755,
-      "title": "fix(agent): keep iterator results from custom actions visible to the model",
-      "url": "https://github.com/browser-use/browser-use/pull/6755",
-      "author": "remote-controlled-man",
-      "at": "2026-12-20T12:50:05Z"
+      "number": 6760,
+      "title": "fix(browser): URL-encode cloud download pagination cursors",
+      "url": "https://github.com/browser-use/browser-use/pull/6760",
+      "author": "jstar0",
+      "at": "2026-12-21T00:25:18Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5909,
-      "title": "[Bug] CLI: a tool hidden by --limit can break search --human",
-      "url": "https://github.com/ComposioHQ/composio/issues/5909",
-      "author": "saketh1125",
-      "at": "2026-12-20T17:23:28Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5908,
-      "title": "RFC: Preventing duplicate USDC/API drain in recursive MCP tool loops (local 0ms edge intercept)",
-      "url": "https://github.com/ComposioHQ/composio/issues/5908",
-      "author": "artmcclellan2521995-sys",
-      "at": "2026-12-20T03:34:41Z"
+      "kind": "pr",
+      "number": 5914,
+      "title": "feat(cli): sign CLI releases and verify them before install",
+      "url": "https://github.com/ComposioHQ/composio/pull/5914",
+      "author": "jkomyno",
+      "at": "2026-12-21T01:59:39Z"
     },
     {
       "founder": "Jason Liu",
@@ -95,44 +84,44 @@
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103657,
-      "title": "fix(pages): do not outline completed Suspense boundaries in buffered Pages Router documents",
-      "url": "https://github.com/vercel/next.js/pull/103657",
-      "author": "Yusang-park",
-      "at": "2026-12-20T16:29:41Z"
+      "number": 103673,
+      "title": "Fix Fast Refresh in project directories starting with .git",
+      "url": "https://github.com/vercel/next.js/pull/103673",
+      "author": "JxnLexn",
+      "at": "2026-12-21T09:14:13Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103655,
-      "title": "review: disallow e2e GC tests in test-public-behavior",
-      "url": "https://github.com/vercel/next.js/pull/103655",
-      "author": "timneutkens",
-      "at": "2026-12-20T10:11:22Z"
+      "number": 103672,
+      "title": "Fix URL fragments getting lost on App Router redirects",
+      "url": "https://github.com/vercel/next.js/pull/103672",
+      "author": "JxnLexn",
+      "at": "2026-12-21T09:09:29Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55597,
-      "title": "fix(studio): show Edge invocations by region and weight execution time by call count",
-      "url": "https://github.com/supabase/supabase/pull/55597",
-      "author": "peekknuf",
-      "at": "2026-12-20T17:18:30Z"
+      "number": 55623,
+      "title": "Joshenlim/fe 5412 deprecate formheader",
+      "url": "https://github.com/supabase/supabase/pull/55623",
+      "author": "joshenlim",
+      "at": "2026-12-21T10:06:14Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55596,
-      "title": "fix(studio): align report dates, chart settings and refresh behavior",
-      "url": "https://github.com/supabase/supabase/pull/55596",
-      "author": "peekknuf",
-      "at": "2026-12-20T16:38:16Z"
+      "number": 55622,
+      "title": "game backend examples",
+      "url": "https://github.com/supabase/supabase/pull/55622",
+      "author": "kedigby",
+      "at": "2026-12-21T09:50:13Z"
     }
   ]
 }
