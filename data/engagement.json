@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-22T09:52:08.367Z",
+  "updatedAt": "2026-12-22T20:09:23.886Z",
   "count": 13,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "issue",
+      "number": 6773,
+      "title": "freedom call",
+      "url": "https://github.com/browser-use/browser-use/issues/6773",
+      "author": "Davidmarc22",
+      "at": "2026-12-22T19:02:21Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -14,59 +25,59 @@
       "at": "2026-12-22T09:26:14Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 6770,
-      "title": "Test both MCP flags on the installed browser-use wheel",
-      "url": "https://github.com/browser-use/browser-use/pull/6770",
-      "author": "lxingy3",
-      "at": "2026-12-22T05:41:48Z"
+      "number": 5938,
+      "title": "refactor(sdk): compile strict null omission into a projection plan",
+      "url": "https://github.com/ComposioHQ/composio/pull/5938",
+      "author": "jkomyno",
+      "at": "2026-12-22T18:30:49Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5930,
-      "title": "Proposal: example combining a Composio session with a second hosted MCP server (battle.training, read-only)",
-      "url": "https://github.com/ComposioHQ/composio/issues/5930",
-      "author": "631813073-beep",
-      "at": "2026-12-22T09:47:24Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5929,
-      "title": "fix(core,python): enforce connection polling deadlines, TS cancellation, and Python 404 parity",
-      "url": "https://github.com/ComposioHQ/composio/issues/5929",
-      "author": "fayzkk889",
-      "at": "2026-12-22T07:31:01Z"
+      "kind": "pr",
+      "number": 5937,
+      "title": "fix(ci): run the CLI release upgrade check apart from the build",
+      "url": "https://github.com/ComposioHQ/composio/pull/5937",
+      "author": "jkomyno",
+      "at": "2026-12-22T18:18:18Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3272,
-      "title": "fix(openai): omit unset max_tokens from Responses requests",
-      "url": "https://github.com/567-labs/instructor/pull/3272",
-      "author": "myx-99",
-      "at": "2026-12-21T19:06:22Z"
+      "number": 3276,
+      "title": "fix(validation): keep omitted container defaults unset during async validation",
+      "url": "https://github.com/567-labs/instructor/pull/3276",
+      "author": "leo-chen-ai",
+      "at": "2026-12-22T17:00:25Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3271,
-      "title": "perf(genai): avoid a Base64 round trip for downloaded PDFs",
-      "url": "https://github.com/567-labs/instructor/pull/3271",
-      "author": "Zetianuser",
-      "at": "2026-12-21T17:58:35Z"
+      "number": 3275,
+      "title": "fix(decisions): reject empty instructions after template rendering",
+      "url": "https://github.com/567-labs/instructor/pull/3275",
+      "author": "leo-chen-ai",
+      "at": "2026-12-22T16:58:47Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42602,
+      "title": "feat(core): make a model run's span current during provider calls",
+      "url": "https://github.com/langchain-ai/langchain/pull/42602",
+      "author": "emil-lc",
+      "at": "2026-12-22T18:25:09Z"
     },
     {
       "founder": "Harrison Chase",
@@ -80,70 +91,59 @@
       "at": "2026-12-22T07:18:29Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 42594,
-      "title": "release(anthropic): 1.9.3",
-      "url": "https://github.com/langchain-ai/langchain/pull/42594",
-      "author": "hntrl",
-      "at": "2026-12-21T21:56:48Z"
+      "number": 103754,
+      "title": "Add .verify/environment.json for code review verification",
+      "url": "https://github.com/vercel/next.js/pull/103754",
+      "author": "timneutkens",
+      "at": "2026-12-22T20:09:04Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103711,
-      "title": "perf(app-route): combine request AsyncLocalStorage, class-based stores, and sync warm execution",
-      "url": "https://github.com/vercel/next.js/pull/103711",
-      "author": "timneutkens",
-      "at": "2026-12-22T07:51:04Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103710,
-      "title": "perf(server): add lazy Web Response/Request fast paths and coalesced stream delivery",
-      "url": "https://github.com/vercel/next.js/pull/103710",
-      "author": "timneutkens",
-      "at": "2026-12-22T07:50:03Z"
+      "number": 103753,
+      "title": "Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer",
+      "url": "https://github.com/vercel/next.js/pull/103753",
+      "author": "andrewimm",
+      "at": "2026-12-22T20:00:26Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55709,
-      "title": "feat(studio): allow custom claims for custom OAuth and OIDC providers",
-      "url": "https://github.com/supabase/supabase/pull/55709",
-      "author": "praveenbabuspb",
-      "at": "2026-12-22T09:22:48Z"
+      "number": 55747,
+      "title": "docs: add note on automatic collation drift remediation",
+      "url": "https://github.com/supabase/supabase/pull/55747",
+      "author": "divyasharma95",
+      "at": "2026-12-22T19:44:01Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55708,
-      "title": "Deprecate aws bedrock AI code",
-      "url": "https://github.com/supabase/supabase/pull/55708",
-      "author": "joshenlim",
-      "at": "2026-12-22T08:51:43Z"
+      "number": 55742,
+      "title": "fix(studio): show the published db port on local cli stacks",
+      "url": "https://github.com/supabase/supabase/pull/55742",
+      "author": "7ttp",
+      "at": "2026-12-22T18:55:02Z"
     },
     {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
+      "founder": "Theo Browne",
+      "company": "T3 Stack / Ping Labs",
+      "repo": "t3-oss/create-t3-app",
       "kind": "issue",
-      "number": 4164,
-      "title": "modal volume put drops the local directory name when LOCAL_PATH ends in a slash",
-      "url": "https://github.com/modal-labs/modal-client/issues/4164",
-      "author": "shi1720",
-      "at": "2026-12-21T18:30:53Z"
+      "number": 2242,
+      "title": "feat: document the Auth.js Email (magic link) provider + local email testing",
+      "url": "https://github.com/t3-oss/create-t3-app/issues/2242",
+      "author": "tsokolovs",
+      "at": "2026-07-27T08:23:06Z"
     }
   ]
 }
