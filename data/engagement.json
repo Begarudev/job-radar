@@ -1,39 +1,50 @@
 {
-  "updatedAt": "2026-12-21T21:55:31.390Z",
-  "count": 12,
+  "updatedAt": "2026-12-22T09:52:08.367Z",
+  "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6764,
-      "title": "fix(logging): use registered log levels when configuring the logger",
-      "url": "https://github.com/browser-use/browser-use/pull/6764",
-      "author": "gojodennis",
-      "at": "2026-12-21T18:41:39Z"
+      "number": 6771,
+      "title": "Fix LocalBrowser startup racing with stop during port discovery",
+      "url": "https://github.com/browser-use/browser-use/pull/6771",
+      "author": "lxingy3",
+      "at": "2026-12-22T09:26:14Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6763,
-      "title": "feat(browser): show who is attaching to personal Chrome and why",
-      "url": "https://github.com/browser-use/browser-use/pull/6763",
-      "author": "faizan-ali-dev",
-      "at": "2026-12-21T14:26:23Z"
+      "number": 6770,
+      "title": "Test both MCP flags on the installed browser-use wheel",
+      "url": "https://github.com/browser-use/browser-use/pull/6770",
+      "author": "lxingy3",
+      "at": "2026-12-22T05:41:48Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "issue",
-      "number": 5924,
-      "title": "Python tool schema lookup ignores limit when filtering by explicit slugs",
-      "url": "https://github.com/ComposioHQ/composio/issues/5924",
-      "author": "shi1720",
-      "at": "2026-12-21T19:30:18Z"
+      "number": 5930,
+      "title": "Proposal: example combining a Composio session with a second hosted MCP server (battle.training, read-only)",
+      "url": "https://github.com/ComposioHQ/composio/issues/5930",
+      "author": "631813073-beep",
+      "at": "2026-12-22T09:47:24Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5929,
+      "title": "fix(core,python): enforce connection polling deadlines, TS cancellation, and Python 404 parity",
+      "url": "https://github.com/ComposioHQ/composio/issues/5929",
+      "author": "fayzkk889",
+      "at": "2026-12-22T07:31:01Z"
     },
     {
       "founder": "Jason Liu",
@@ -62,66 +73,66 @@
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42593,
-      "title": "fix(anthropic,langchain): parse structured output from the last text block",
-      "url": "https://github.com/langchain-ai/langchain/pull/42593",
-      "author": "thushanth-bengre-langchain",
-      "at": "2026-12-21T21:32:14Z"
+      "number": 42597,
+      "title": "feat(core): `AIMessage.normalized_finish_reason` derived by block translators",
+      "url": "https://github.com/langchain-ai/langchain/pull/42597",
+      "author": "sera-wi",
+      "at": "2026-12-22T07:18:29Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42589,
-      "title": "feat(core,openai): expose mid-conversation reasoning effort support",
-      "url": "https://github.com/langchain-ai/langchain/pull/42589",
-      "author": "mdrxy",
-      "at": "2026-12-21T19:58:37Z"
+      "number": 42594,
+      "title": "release(anthropic): 1.9.3",
+      "url": "https://github.com/langchain-ai/langchain/pull/42594",
+      "author": "hntrl",
+      "at": "2026-12-21T21:56:48Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103693,
-      "title": "Fix macOS arm64 native LTO build: set SDKROOT for upstream Clang",
-      "url": "https://github.com/vercel/next.js/pull/103693",
-      "author": "andrewimm",
-      "at": "2026-12-21T21:26:28Z"
+      "number": 103711,
+      "title": "perf(app-route): combine request AsyncLocalStorage, class-based stores, and sync warm execution",
+      "url": "https://github.com/vercel/next.js/pull/103711",
+      "author": "timneutkens",
+      "at": "2026-12-22T07:51:04Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103692,
-      "title": "Turbopack: add text/css+isolated content type for pre-scoped CSS",
-      "url": "https://github.com/vercel/next.js/pull/103692",
-      "author": "sokra",
-      "at": "2026-12-21T21:16:09Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 55669,
-      "title": "Project API hostname returns NXDOMAIN while the database is still reachable (project not paused)",
-      "url": "https://github.com/supabase/supabase/issues/55669",
-      "author": "kareem-eng-byte",
-      "at": "2026-12-21T21:28:41Z"
+      "number": 103710,
+      "title": "perf(server): add lazy Web Response/Request fast paths and coalesced stream delivery",
+      "url": "https://github.com/vercel/next.js/pull/103710",
+      "author": "timneutkens",
+      "at": "2026-12-22T07:50:03Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55668,
-      "title": "test(studio): cover Postgres upgrade instructions in Assistant evals",
-      "url": "https://github.com/supabase/supabase/pull/55668",
-      "author": "mattrossman",
-      "at": "2026-12-21T21:22:47Z"
+      "number": 55709,
+      "title": "feat(studio): allow custom claims for custom OAuth and OIDC providers",
+      "url": "https://github.com/supabase/supabase/pull/55709",
+      "author": "praveenbabuspb",
+      "at": "2026-12-22T09:22:48Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55708,
+      "title": "Deprecate aws bedrock AI code",
+      "url": "https://github.com/supabase/supabase/pull/55708",
+      "author": "joshenlim",
+      "at": "2026-12-22T08:51:43Z"
     },
     {
       "founder": "Erik Bernhardsson",
