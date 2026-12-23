@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:46:04.452Z",
+  "updatedAt": "2026-12-23T13:28:16.488Z",
   "events": [
     {
       "type": "PushEvent",
@@ -18,30 +18,6 @@
       "repo": "Begarudev/domino",
       "summary": "created repo",
       "at": "2026-11-22T15:37:19Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/domino",
-      "summary": "pushed commits",
-      "at": "2026-11-22T15:57:07Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/domino",
-      "summary": "pushed commits",
-      "at": "2026-11-22T15:43:55Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "Begarudev/domino",
-      "summary": "pushed commits",
-      "at": "2026-11-22T15:38:33Z"
-    },
-    {
-      "type": "PublicEvent",
-      "repo": "Begarudev/domino",
-      "summary": "made public",
-      "at": "2026-11-22T06:45:59Z"
     }
   ],
   "currently": [
