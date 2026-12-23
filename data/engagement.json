@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-22T20:09:23.886Z",
-  "count": 13,
+  "updatedAt": "2026-12-23T09:36:45.868Z",
+  "count": 10,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6773,
-      "title": "freedom call",
-      "url": "https://github.com/browser-use/browser-use/issues/6773",
-      "author": "Davidmarc22",
-      "at": "2026-12-22T19:02:21Z"
+      "kind": "pr",
+      "number": 6776,
+      "title": "build(deps): bump pydantic-ai-slim 2.66.0 -> 2.80.0 for CVE-2026-148142 and CVE-2026-148247",
+      "url": "https://github.com/browser-use/browser-use/pull/6776",
+      "author": "Kylinny",
+      "at": "2026-12-23T07:45:02Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6771,
-      "title": "Fix LocalBrowser startup racing with stop during port discovery",
-      "url": "https://github.com/browser-use/browser-use/pull/6771",
-      "author": "lxingy3",
-      "at": "2026-12-22T09:26:14Z"
+      "kind": "issue",
+      "number": 6775,
+      "title": "Bug: exact pin on pydantic-ai-slim==2.66.0 blocks security fixes (CVE-2026-148142, CVE-2026-148247)",
+      "url": "https://github.com/browser-use/browser-use/issues/6775",
+      "author": "arvinwiyono",
+      "at": "2026-12-23T07:00:42Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5938,
-      "title": "refactor(sdk): compile strict null omission into a projection plan",
-      "url": "https://github.com/ComposioHQ/composio/pull/5938",
-      "author": "jkomyno",
-      "at": "2026-12-22T18:30:49Z"
+      "kind": "issue",
+      "number": 5943,
+      "title": "Allow disabling automatic offload of large and error tool responses to the sandbox (/mnt/files) for Composio Connect, and document retention",
+      "url": "https://github.com/ComposioHQ/composio/issues/5943",
+      "author": "mamoroom",
+      "at": "2026-12-23T05:36:03Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5937,
-      "title": "fix(ci): run the CLI release upgrade check apart from the build",
-      "url": "https://github.com/ComposioHQ/composio/pull/5937",
-      "author": "jkomyno",
-      "at": "2026-12-22T18:18:18Z"
+      "kind": "issue",
+      "number": 5942,
+      "title": "[Tool Improvement] Enhance description and parameter docs for SNAPCHAT_UPLOAD_MEDIA_MULTIPART",
+      "url": "https://github.com/ComposioHQ/composio/issues/5942",
+      "author": "ittao",
+      "at": "2026-12-23T03:50:25Z"
     },
     {
       "founder": "Jason Liu",
@@ -58,81 +58,48 @@
       "at": "2026-12-22T17:00:25Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3275,
-      "title": "fix(decisions): reject empty instructions after template rendering",
-      "url": "https://github.com/567-labs/instructor/pull/3275",
-      "author": "leo-chen-ai",
-      "at": "2026-12-22T16:58:47Z"
-    },
-    {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42602,
-      "title": "feat(core): make a model run's span current during provider calls",
-      "url": "https://github.com/langchain-ai/langchain/pull/42602",
-      "author": "emil-lc",
-      "at": "2026-12-22T18:25:09Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42597,
-      "title": "feat(core): `AIMessage.normalized_finish_reason` derived by block translators",
-      "url": "https://github.com/langchain-ai/langchain/pull/42597",
-      "author": "sera-wi",
-      "at": "2026-12-22T07:18:29Z"
+      "kind": "issue",
+      "number": 42606,
+      "title": "Async callback handler's rejection in `on_tool_start` is swallowed for sync tools, so the rejected tool still runs",
+      "url": "https://github.com/langchain-ai/langchain/issues/42606",
+      "author": "Vancir",
+      "at": "2026-12-23T04:45:31Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103754,
-      "title": "Add .verify/environment.json for code review verification",
-      "url": "https://github.com/vercel/next.js/pull/103754",
-      "author": "timneutkens",
-      "at": "2026-12-22T20:09:04Z"
+      "number": 103782,
+      "title": "fix(client): scope the default error page colors to its container",
+      "url": "https://github.com/vercel/next.js/pull/103782",
+      "author": "aphasiadev",
+      "at": "2026-12-23T09:31:25Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103753,
-      "title": "Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer",
-      "url": "https://github.com/vercel/next.js/pull/103753",
-      "author": "andrewimm",
-      "at": "2026-12-22T20:00:26Z"
+      "kind": "issue",
+      "number": 103781,
+      "title": "next build output is not reproducible with cacheComponents: random fallback param ID in _full.segment.rsc",
+      "url": "https://github.com/vercel/next.js/issues/103781",
+      "author": "joelklint",
+      "at": "2026-12-23T09:07:13Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55747,
-      "title": "docs: add note on automatic collation drift remediation",
-      "url": "https://github.com/supabase/supabase/pull/55747",
-      "author": "divyasharma95",
-      "at": "2026-12-22T19:44:01Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55742,
-      "title": "fix(studio): show the published db port on local cli stacks",
-      "url": "https://github.com/supabase/supabase/pull/55742",
-      "author": "7ttp",
-      "at": "2026-12-22T18:55:02Z"
+      "number": 55778,
+      "title": "docs(database): update the Prisma guide for Prisma ORM 8",
+      "url": "https://github.com/supabase/supabase/pull/55778",
+      "author": "wmadden",
+      "at": "2026-12-23T08:54:12Z"
     },
     {
       "founder": "Theo Browne",
