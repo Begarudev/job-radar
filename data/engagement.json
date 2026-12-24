@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:45:46.647Z",
+  "updatedAt": "2026-12-24T09:52:53.112Z",
   "count": 9,
   "signals": [
     {
@@ -7,99 +7,99 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6779,
-      "title": "docs: correct GitHub security advisory capitalization",
-      "url": "https://github.com/browser-use/browser-use/pull/6779",
-      "author": "GhaziTrueAlpha",
-      "at": "2026-12-23T11:49:27Z"
+      "number": 6787,
+      "title": "fix(agent): skip the judge when cancelled during browser shutdown",
+      "url": "https://github.com/browser-use/browser-use/pull/6787",
+      "author": "po-et",
+      "at": "2026-12-24T09:40:54Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6776,
-      "title": "build(deps): bump pydantic-ai-slim 2.66.0 -> 2.80.0 for CVE-2026-148142 and CVE-2026-148247",
-      "url": "https://github.com/browser-use/browser-use/pull/6776",
-      "author": "Kylinny",
-      "at": "2026-12-23T07:45:02Z"
+      "number": 6786,
+      "title": "fix(tokens): remove all matching caches when keep_count=0",
+      "url": "https://github.com/browser-use/browser-use/pull/6786",
+      "author": "CJstate",
+      "at": "2026-12-24T09:12:39Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5947,
-      "title": "refactor(py)!: replace structural Pydantic translation with an opaque carrier",
-      "url": "https://github.com/ComposioHQ/composio/pull/5947",
-      "author": "jkomyno",
-      "at": "2026-12-23T15:37:12Z"
+      "kind": "issue",
+      "number": 5949,
+      "title": "Docs, SDK docs and examples name tool slugs that are not in the catalog",
+      "url": "https://github.com/ComposioHQ/composio/issues/5949",
+      "author": "zozo123",
+      "at": "2026-12-24T03:46:07Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3272,
-      "title": "fix(openai): omit unset max_tokens from Responses requests",
-      "url": "https://github.com/567-labs/instructor/pull/3272",
-      "author": "myx-99",
-      "at": "2026-12-21T19:06:22Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42617,
-      "title": "fix(langchain): stop MCP tools when the client disconnects",
-      "url": "https://github.com/langchain-ai/langchain/pull/42617",
-      "author": "darieldatoon",
-      "at": "2026-12-23T18:56:06Z"
+      "number": 3278,
+      "title": "fix(schema): analyze dictionary values under patternProperties",
+      "url": "https://github.com/567-labs/instructor/pull/3278",
+      "author": "wll4188",
+      "at": "2026-12-24T06:36:46Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42616,
-      "title": "`langchain.mcp`: MCP tool keeps running on the server after the client disconnects",
-      "url": "https://github.com/langchain-ai/langchain/issues/42616",
-      "author": "ojusave",
-      "at": "2026-12-23T18:23:45Z"
+      "number": 42626,
+      "title": "BM25ToolRetriever: KeyError 'properties' when one tool has no parameters",
+      "url": "https://github.com/langchain-ai/langchain/issues/42626",
+      "author": "AbderrhmanAbdellatif",
+      "at": "2026-12-24T06:45:47Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103806,
-      "title": "switchyard: separate picking a handler from forwarding to route.go workers",
-      "url": "https://github.com/vercel/next.js/pull/103806",
-      "author": "jamiboym",
-      "at": "2026-12-23T19:25:24Z"
+      "kind": "issue",
+      "number": 103847,
+      "title": "Turbopack web workers break behind service worker that serves the worker's script from Cache Storage.",
+      "url": "https://github.com/vercel/next.js/issues/103847",
+      "author": "0xc22b",
+      "at": "2026-12-24T09:21:52Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103805,
-      "title": "switchyard: give each part of the Go code its own folder",
-      "url": "https://github.com/vercel/next.js/pull/103805",
-      "author": "jamiboym",
-      "at": "2026-12-23T19:24:28Z"
+      "kind": "issue",
+      "number": 103846,
+      "title": "Endless prefetch loop for <Link> to a URL rewritten onto the same dynamic route (optimisticRouting, 16.5)",
+      "url": "https://github.com/vercel/next.js/issues/103846",
+      "author": "vzkiss",
+      "at": "2026-12-24T09:04:03Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55801,
-      "title": "docs(auth): add password hash limits reference page",
-      "url": "https://github.com/supabase/supabase/pull/55801",
-      "author": "nrichers",
-      "at": "2026-12-23T15:30:56Z"
+      "number": 55823,
+      "title": "fix(self-hosted): keep .env.old when run.sh updates COMPOSE_FILE",
+      "url": "https://github.com/supabase/supabase/pull/55823",
+      "author": "OUTATlME",
+      "at": "2026-12-24T09:50:40Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55822,
+      "title": "docs(auth): Password hashes",
+      "url": "https://github.com/supabase/supabase/pull/55822",
+      "author": "hinatamasaki-supabase",
+      "at": "2026-12-24T09:11:07Z"
     }
   ]
 }
