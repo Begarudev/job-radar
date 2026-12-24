@@ -1,50 +1,83 @@
 {
-  "updatedAt": "2026-12-24T09:52:53.112Z",
-  "count": 9,
+  "updatedAt": "2026-12-24T19:45:03.425Z",
+  "count": 12,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6787,
-      "title": "fix(agent): skip the judge when cancelled during browser shutdown",
-      "url": "https://github.com/browser-use/browser-use/pull/6787",
-      "author": "po-et",
-      "at": "2026-12-24T09:40:54Z"
+      "number": 6789,
+      "title": "fix(highlight): keep action notifications independent of overlay I/O",
+      "url": "https://github.com/browser-use/browser-use/pull/6789",
+      "author": "lowlevelbtw",
+      "at": "2026-12-24T13:08:36Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6786,
-      "title": "fix(tokens): remove all matching caches when keep_count=0",
-      "url": "https://github.com/browser-use/browser-use/pull/6786",
-      "author": "CJstate",
-      "at": "2026-12-24T09:12:39Z"
+      "number": 6788,
+      "title": "fix(browser): preserve lifecycle synchronization across event loops",
+      "url": "https://github.com/browser-use/browser-use/pull/6788",
+      "author": "lowlevelbtw",
+      "at": "2026-12-24T12:59:12Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "issue",
-      "number": 5949,
-      "title": "Docs, SDK docs and examples name tool slugs that are not in the catalog",
-      "url": "https://github.com/ComposioHQ/composio/issues/5949",
-      "author": "zozo123",
-      "at": "2026-12-24T03:46:07Z"
+      "number": 5951,
+      "title": "[Feature]: Add Turkish (tr) locale support for Connect Link",
+      "url": "https://github.com/ComposioHQ/composio/issues/5951",
+      "author": "forionne-admin",
+      "at": "2026-12-24T12:38:48Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5950,
+      "title": "Hosted MCP endpoint (mcp.composio.dev/mcp) search tool missing title, annotations, and strict schemas",
+      "url": "https://github.com/ComposioHQ/composio/issues/5950",
+      "author": "epistemedeus",
+      "at": "2026-12-24T10:11:25Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3278,
-      "title": "fix(schema): analyze dictionary values under patternProperties",
-      "url": "https://github.com/567-labs/instructor/pull/3278",
-      "author": "wll4188",
-      "at": "2026-12-24T06:36:46Z"
+      "number": 3281,
+      "title": "fix(openai): skip unrelated tool calls in Responses retries",
+      "url": "https://github.com/567-labs/instructor/pull/3281",
+      "author": "no-name-touse",
+      "at": "2026-12-24T14:59:42Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3280,
+      "title": "fix(batch): paginate OpenAI batch listings up to the requested limit",
+      "url": "https://github.com/567-labs/instructor/pull/3280",
+      "author": "collapsingsea",
+      "at": "2026-12-24T13:41:43Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42635,
+      "title": "`claude-haiku-5-5` profile says `structured_output: False`",
+      "url": "https://github.com/langchain-ai/langchain/issues/42635",
+      "author": "vuth-dogo",
+      "at": "2026-12-24T16:53:16Z"
     },
     {
       "founder": "Harrison Chase",
@@ -61,45 +94,45 @@
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
-      "kind": "issue",
-      "number": 103847,
-      "title": "Turbopack web workers break behind service worker that serves the worker's script from Cache Storage.",
-      "url": "https://github.com/vercel/next.js/issues/103847",
-      "author": "0xc22b",
-      "at": "2026-12-24T09:21:52Z"
+      "kind": "pr",
+      "number": 103865,
+      "title": "switchyard: log where each request went with DEBUG=next:switchyard",
+      "url": "https://github.com/vercel/next.js/pull/103865",
+      "author": "jamiboym",
+      "at": "2026-12-24T18:37:56Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103864,
+      "title": "switchyard: announce every route of a worker when it starts",
+      "url": "https://github.com/vercel/next.js/pull/103864",
+      "author": "jamiboym",
+      "at": "2026-12-24T18:37:15Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55840,
+      "title": "fix: double-quote script globs so they match on Windows",
+      "url": "https://github.com/supabase/supabase/pull/55840",
+      "author": "themaheshrm",
+      "at": "2026-12-24T18:00:56Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 103846,
-      "title": "Endless prefetch loop for <Link> to a URL rewritten onto the same dynamic route (optimisticRouting, 16.5)",
-      "url": "https://github.com/vercel/next.js/issues/103846",
-      "author": "vzkiss",
-      "at": "2026-12-24T09:04:03Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55823,
-      "title": "fix(self-hosted): keep .env.old when run.sh updates COMPOSE_FILE",
-      "url": "https://github.com/supabase/supabase/pull/55823",
-      "author": "OUTATlME",
-      "at": "2026-12-24T09:50:40Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55822,
-      "title": "docs(auth): Password hashes",
-      "url": "https://github.com/supabase/supabase/pull/55822",
-      "author": "hinatamasaki-supabase",
-      "at": "2026-12-24T09:11:07Z"
+      "number": 55839,
+      "title": "Windows clones fail `format:check` on ~10,790 files: CRLF checkout vs `endOfLine: \"lf\"`",
+      "url": "https://github.com/supabase/supabase/issues/55839",
+      "author": "themaheshrm",
+      "at": "2026-12-24T17:45:34Z"
     }
   ]
 }
