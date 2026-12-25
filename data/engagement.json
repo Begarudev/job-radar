@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:55:19.099Z",
+  "updatedAt": "2026-12-25T19:31:49.516Z",
   "count": 10,
   "signals": [
     {
@@ -7,33 +7,33 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6803,
-      "title": "Avoid rescanning earlier download suffixes for JSON page copies",
-      "url": "https://github.com/browser-use/browser-use/pull/6803",
+      "number": 6824,
+      "title": "Stop asking a failing compaction summarizer again before every step",
+      "url": "https://github.com/browser-use/browser-use/pull/6824",
       "author": "gregpr07",
-      "at": "2026-12-25T08:00:06Z"
+      "at": "2026-12-25T19:16:26Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6802,
-      "title": "Speed up visible text matching in Ultrafast state",
-      "url": "https://github.com/browser-use/browser-use/pull/6802",
+      "number": 6823,
+      "title": "CLI and --cli-mcp: a click that opens a dialog says so in 0.3 s, not after 20 s",
+      "url": "https://github.com/browser-use/browser-use/pull/6823",
       "author": "gregpr07",
-      "at": "2026-12-25T08:00:04Z"
+      "at": "2026-12-25T18:49:37Z"
     },
     {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5951,
-      "title": "[Feature]: Add Turkish (tr) locale support for Connect Link",
-      "url": "https://github.com/ComposioHQ/composio/issues/5951",
-      "author": "forionne-admin",
-      "at": "2026-12-24T12:38:48Z"
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3287,
+      "title": "docs(integrations): add Sidehop to the OpenAI-compatible gateways",
+      "url": "https://github.com/567-labs/instructor/pull/3287",
+      "author": "hotairbag",
+      "at": "2026-12-25T16:15:31Z"
     },
     {
       "founder": "Jason Liu",
@@ -47,70 +47,70 @@
       "at": "2026-12-25T06:05:09Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3285,
-      "title": "fix(core): preserve context value indentation in templates",
-      "url": "https://github.com/567-labs/instructor/pull/3285",
-      "author": "Manishkumarsingh41",
-      "at": "2026-12-25T05:21:33Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42651,
+      "title": "CommaSeparatedListOutputParser streaming drops a trailing empty CSV field",
+      "url": "https://github.com/langchain-ai/langchain/issues/42651",
+      "author": "raghav103",
+      "at": "2026-12-25T17:40:58Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42640,
-      "title": "UsageMetadataCallbackHandler records change when the original AIMessage is modified",
-      "url": "https://github.com/langchain-ai/langchain/issues/42640",
-      "author": "rahulreddy7",
-      "at": "2026-12-25T02:48:16Z"
+      "number": 42648,
+      "title": "ExperimentalMarkdownSyntaxTextSplitter drops text after a one-line triple-backtick code span",
+      "url": "https://github.com/langchain-ai/langchain/issues/42648",
+      "author": "arfin-parween",
+      "at": "2026-12-25T17:00:39Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103881,
-      "title": "docs: explain file-based social image origins",
-      "url": "https://github.com/vercel/next.js/pull/103881",
-      "author": "aurorascharff",
-      "at": "2026-12-25T09:16:43Z"
+      "number": 103903,
+      "title": "Turbopack: don't leave non-deferred entries in the building set when ensurePage exits early",
+      "url": "https://github.com/vercel/next.js/pull/103903",
+      "author": "Sami-Juhani",
+      "at": "2026-12-25T19:04:58Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103877,
-      "title": "docs: say that pushState and replaceState don't request server content",
-      "url": "https://github.com/vercel/next.js/pull/103877",
+      "number": 103902,
+      "title": "Fix document reload when refreshing after a native history query change",
+      "url": "https://github.com/vercel/next.js/pull/103902",
       "author": "aurorascharff",
-      "at": "2026-12-25T08:58:51Z"
+      "at": "2026-12-25T17:09:44Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55850,
-      "title": "chore: add root .gitattributes to enforce LF line endings",
-      "url": "https://github.com/supabase/supabase/pull/55850",
-      "author": "adityajai119",
-      "at": "2026-12-25T09:45:55Z"
+      "number": 55874,
+      "title": "fix(studio): read pasted .env text the way the CLI does",
+      "url": "https://github.com/supabase/supabase/pull/55874",
+      "author": "Barack-zero-to-one",
+      "at": "2026-12-25T18:44:57Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55845,
-      "title": "fix(studio): keep non-ASCII webhook headers and parameters when editing",
-      "url": "https://github.com/supabase/supabase/pull/55845",
-      "author": "MichalSalek",
-      "at": "2026-12-25T01:04:15Z"
+      "kind": "issue",
+      "number": 55873,
+      "title": "Studio: pasting a .env file into Edge Function secrets gives different secrets than the CLI",
+      "url": "https://github.com/supabase/supabase/issues/55873",
+      "author": "Barack-zero-to-one",
+      "at": "2026-12-25T18:44:47Z"
     }
   ]
 }
