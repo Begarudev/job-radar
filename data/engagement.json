@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25T19:31:49.516Z",
+  "updatedAt": "2026-12-26T09:27:48.224Z",
   "count": 10,
   "signals": [
+    {
+      "founder": "Magnus Müller",
+      "company": "Browser Use",
+      "repo": "browser-use/browser-use",
+      "kind": "pr",
+      "number": 6825,
+      "title": "fix(domains): validate DomainRules.from_json via DomainRules.of",
+      "url": "https://github.com/browser-use/browser-use/pull/6825",
+      "author": "EZfan",
+      "at": "2026-12-26T09:19:27Z"
+    },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
@@ -14,103 +25,92 @@
       "at": "2026-12-25T19:16:26Z"
     },
     {
-      "founder": "Magnus Müller",
-      "company": "Browser Use",
-      "repo": "browser-use/browser-use",
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 6823,
-      "title": "CLI and --cli-mcp: a click that opens a dialog says so in 0.3 s, not after 20 s",
-      "url": "https://github.com/browser-use/browser-use/pull/6823",
-      "author": "gregpr07",
-      "at": "2026-12-25T18:49:37Z"
+      "number": 3293,
+      "title": "fix(retry): treat missing OpenAI token totals as unavailable",
+      "url": "https://github.com/567-labs/instructor/pull/3293",
+      "author": "xieliii",
+      "at": "2026-12-26T04:50:45Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3287,
-      "title": "docs(integrations): add Sidehop to the OpenAI-compatible gateways",
-      "url": "https://github.com/567-labs/instructor/pull/3287",
-      "author": "hotairbag",
-      "at": "2026-12-25T16:15:31Z"
-    },
-    {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3286,
-      "title": "fix(anthropic): raise on token limit in parallel tools mode",
-      "url": "https://github.com/567-labs/instructor/pull/3286",
-      "author": "gvdnikhil",
-      "at": "2026-12-25T06:05:09Z"
+      "number": 3292,
+      "title": "fix(batch): validate structured results in JSON mode",
+      "url": "https://github.com/567-labs/instructor/pull/3292",
+      "author": "hyofeng",
+      "at": "2026-12-26T04:43:03Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42651,
-      "title": "CommaSeparatedListOutputParser streaming drops a trailing empty CSV field",
-      "url": "https://github.com/langchain-ai/langchain/issues/42651",
-      "author": "raghav103",
-      "at": "2026-12-25T17:40:58Z"
+      "number": 42658,
+      "title": "Self-query string translators (MyScale, Vectara, Dashvector, TencentVectorDB) interpolate filter values unescaped",
+      "url": "https://github.com/langchain-ai/langchain/issues/42658",
+      "author": "YancyLii",
+      "at": "2026-12-26T06:18:03Z"
     },
     {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
       "kind": "issue",
-      "number": 42648,
-      "title": "ExperimentalMarkdownSyntaxTextSplitter drops text after a one-line triple-backtick code span",
-      "url": "https://github.com/langchain-ai/langchain/issues/42648",
-      "author": "arfin-parween",
-      "at": "2026-12-25T17:00:39Z"
+      "number": 103907,
+      "title": "Turbopack: default import of a CommonJS module from .mjs gives exports.default, not module.exports",
+      "url": "https://github.com/vercel/next.js/issues/103907",
+      "author": "ceolinwill",
+      "at": "2026-12-26T08:37:11Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103903,
-      "title": "Turbopack: don't leave non-deferred entries in the building set when ensurePage exits early",
-      "url": "https://github.com/vercel/next.js/pull/103903",
-      "author": "Sami-Juhani",
-      "at": "2026-12-25T19:04:58Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103902,
-      "title": "Fix document reload when refreshing after a native history query change",
-      "url": "https://github.com/vercel/next.js/pull/103902",
-      "author": "aurorascharff",
-      "at": "2026-12-25T17:09:44Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55874,
-      "title": "fix(studio): read pasted .env text the way the CLI does",
-      "url": "https://github.com/supabase/supabase/pull/55874",
-      "author": "Barack-zero-to-one",
-      "at": "2026-12-25T18:44:57Z"
+      "number": 103905,
+      "title": "perf(client): reduce Turbopack client bundle via ESM resolution, defines, polyfill pruning, and capability-gated runtime",
+      "url": "https://github.com/vercel/next.js/pull/103905",
+      "author": "timneutkens",
+      "at": "2026-12-25T23:29:46Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 55873,
-      "title": "Studio: pasting a .env file into Edge Function secrets gives different secrets than the CLI",
-      "url": "https://github.com/supabase/supabase/issues/55873",
-      "author": "Barack-zero-to-one",
-      "at": "2026-12-25T18:44:47Z"
+      "number": 55882,
+      "title": "Fc morsang",
+      "url": "https://github.com/supabase/supabase/issues/55882",
+      "author": "galayou253-hue",
+      "at": "2026-12-26T07:30:38Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55881,
+      "title": "fix(studio): don't flag INSERT INTO after a CTE as creating a table",
+      "url": "https://github.com/supabase/supabase/pull/55881",
+      "author": "uzair187C",
+      "at": "2026-12-26T07:09:26Z"
+    },
+    {
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4126,
+      "title": "\"Deployment skipped: no changes detected\" doesn't work in some circumstances",
+      "url": "https://github.com/modal-labs/modal-client/issues/4126",
+      "author": "hn-bfai",
+      "at": "2026-08-01T00:46:06Z"
     }
   ]
 }
