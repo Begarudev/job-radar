@@ -1,127 +1,149 @@
 {
-  "updatedAt": "2026-12-26T18:36:32.118Z",
-  "count": 11,
+  "updatedAt": "2026-12-27T09:51:00.222Z",
+  "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6827,
-      "title": "test(local): check Network/Cookies when verifying Chrome profile copy on Windows",
-      "url": "https://github.com/browser-use/browser-use/pull/6827",
-      "author": "KirbyHui",
-      "at": "2026-12-26T10:37:47Z"
+      "number": 6843,
+      "title": "fix(agent): handle non-dict browser_use metadata in cost reporting",
+      "url": "https://github.com/browser-use/browser-use/pull/6843",
+      "author": "HENGXINMAO",
+      "at": "2026-12-27T06:53:08Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6826,
-      "title": "fix(repl): keep the worker alive when finish_from_repl cannot encode a result",
-      "url": "https://github.com/browser-use/browser-use/pull/6826",
-      "author": "yqc1",
-      "at": "2026-12-26T09:39:56Z"
+      "number": 6842,
+      "title": "fix(skills): skill install keeps going when stdout cannot encode the path",
+      "url": "https://github.com/browser-use/browser-use/pull/6842",
+      "author": "codingfeng-fufu",
+      "at": "2026-12-27T06:41:07Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5956,
+      "title": "[Bug]: SERPAPI_SHOPPING_SEARCH always searches the US and silently ignores gl/hl",
+      "url": "https://github.com/ComposioHQ/composio/issues/5956",
+      "author": "wim-to",
+      "at": "2026-12-26T23:11:52Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "pr",
+      "number": 5935,
+      "title": "docs: give additional Connect accounts an unused name (DEVREL-396)",
+      "url": "https://github.com/ComposioHQ/composio/pull/5935",
+      "author": "olearycrew",
+      "at": "2026-12-22T16:21:28Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3296,
-      "title": "fix(partial): keep missing fields unset in streamed snapshots",
-      "url": "https://github.com/567-labs/instructor/pull/3296",
-      "author": "Qianhao-Li",
-      "at": "2026-12-26T17:43:12Z"
+      "number": 3302,
+      "title": "fix(gemini): preserve iterable message parts when building prompts",
+      "url": "https://github.com/567-labs/instructor/pull/3302",
+      "author": "mohamadkheiry",
+      "at": "2026-12-27T09:48:29Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3295,
-      "title": "fix(dsl): handle unhashable Annotated response metadata",
-      "url": "https://github.com/567-labs/instructor/pull/3295",
-      "author": "xuhaoliyoh",
-      "at": "2026-12-26T17:17:47Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42665,
-      "title": "BM25ToolRetriever finds nothing for Arabic, Chinese and Japanese queries",
-      "url": "https://github.com/langchain-ai/langchain/issues/42665",
-      "author": "AbderrhmanAbdellatif",
-      "at": "2026-12-26T17:54:48Z"
+      "number": 3301,
+      "title": "fix: handle non-object RootModel items in create_iterable streaming",
+      "url": "https://github.com/567-labs/instructor/pull/3301",
+      "author": "TimurRakhmatullin86",
+      "at": "2026-12-27T03:04:02Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "pr",
-      "number": 42663,
-      "title": "release(core): 1.9.7",
-      "url": "https://github.com/langchain-ai/langchain/pull/42663",
-      "author": "hntrl",
-      "at": "2026-12-26T15:44:14Z"
+      "number": 42670,
+      "title": "feat(core): expose a cache token rollup",
+      "url": "https://github.com/langchain-ai/langchain/pull/42670",
+      "author": "mdrxy",
+      "at": "2026-12-27T09:36:18Z"
     },
     {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103914,
-      "title": "docs: cross-reference turbopack.root and outputFileTracingRoot",
-      "url": "https://github.com/vercel/next.js/pull/103914",
-      "author": "aurorascharff",
-      "at": "2026-12-26T18:20:09Z"
-    },
-    {
-      "founder": "Guillermo Rauch",
-      "company": "Vercel",
-      "repo": "vercel/next.js",
-      "kind": "pr",
-      "number": 103913,
-      "title": "Update gt-next link and order i18n libraries alphabetically",
-      "url": "https://github.com/vercel/next.js/pull/103913",
-      "author": "archie-mckenzie",
-      "at": "2026-12-26T17:46:08Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55898,
-      "title": "fix(studio): keep line breaks in self-hosted migration statements",
-      "url": "https://github.com/supabase/supabase/pull/55898",
-      "author": "konaito",
-      "at": "2026-12-26T17:52:14Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 55897,
-      "title": "Self-hosted Studio records a multi-line migration on one line in `schema_migrations.statements`",
-      "url": "https://github.com/supabase/supabase/issues/55897",
-      "author": "konaito",
-      "at": "2026-12-26T17:52:08Z"
+      "number": 42667,
+      "title": "Add standard tests for agent middleware to langchain-tests",
+      "url": "https://github.com/langchain-ai/langchain/issues/42667",
+      "author": "vinilpasupuleti",
+      "at": "2026-12-27T03:43:56Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103934,
+      "title": "CI: scale Ubuntu Chromium Vercel CI shards to 32 vCPUs and enable LPT sorting",
+      "url": "https://github.com/vercel/next.js/pull/103934",
+      "author": "timneutkens",
+      "at": "2026-12-27T09:28:04Z"
+    },
+    {
+      "founder": "Guillermo Rauch",
+      "company": "Vercel",
+      "repo": "vercel/next.js",
+      "kind": "pr",
+      "number": 103933,
+      "title": "Keep the standalone config out of the environment",
+      "url": "https://github.com/vercel/next.js/pull/103933",
+      "author": "gabrielchangamire-arch",
+      "at": "2026-12-27T09:24:35Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55926,
+      "title": "fix(studio): save Table Editor schema changes atomically",
+      "url": "https://github.com/supabase/supabase/pull/55926",
+      "author": "felipewatter",
+      "at": "2026-12-27T09:20:19Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "pr",
+      "number": 55925,
+      "title": "fix(studio): recover Storage rows after a failed rename",
+      "url": "https://github.com/supabase/supabase/pull/55925",
+      "author": "felipewatter",
+      "at": "2026-12-27T09:09:21Z"
     },
     {
       "founder": "Erik Bernhardsson",
       "company": "Modal",
       "repo": "modal-labs/modal-client",
       "kind": "issue",
-      "number": 4126,
-      "title": "\"Deployment skipped: no changes detected\" doesn't work in some circumstances",
-      "url": "https://github.com/modal-labs/modal-client/issues/4126",
-      "author": "hn-bfai",
-      "at": "2026-08-01T00:46:06Z"
+      "number": 4165,
+      "title": "Local log windows lose an hour when daylight saving time ends",
+      "url": "https://github.com/modal-labs/modal-client/issues/4165",
+      "author": "yevmarusenko",
+      "at": "2026-12-26T19:27:52Z"
     }
   ]
 }
