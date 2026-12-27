@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-27T09:51:00.222Z",
+  "updatedAt": "2026-12-27T18:40:55.367Z",
   "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6843,
-      "title": "fix(agent): handle non-dict browser_use metadata in cost reporting",
-      "url": "https://github.com/browser-use/browser-use/pull/6843",
-      "author": "HENGXINMAO",
-      "at": "2026-12-27T06:53:08Z"
+      "kind": "issue",
+      "number": 6854,
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation (README.zh-CN.md) — $60 USDC",
+      "url": "https://github.com/browser-use/browser-use/issues/6854",
+      "author": "kunkun249",
+      "at": "2026-12-27T17:56:13Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6842,
-      "title": "fix(skills): skill install keeps going when stdout cannot encode the path",
-      "url": "https://github.com/browser-use/browser-use/pull/6842",
+      "number": 6853,
+      "title": "tests: read the workflow files and the CLI's pipes as UTF-8, not with the locale's codec",
+      "url": "https://github.com/browser-use/browser-use/pull/6853",
       "author": "codingfeng-fufu",
-      "at": "2026-12-27T06:41:07Z"
+      "at": "2026-12-27T15:24:21Z"
     },
     {
       "founder": "Soham Ganatra",
@@ -51,22 +51,22 @@
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3302,
-      "title": "fix(gemini): preserve iterable message parts when building prompts",
-      "url": "https://github.com/567-labs/instructor/pull/3302",
+      "number": 3305,
+      "title": "fix(validation): preserve named tuples during async validation",
+      "url": "https://github.com/567-labs/instructor/pull/3305",
       "author": "mohamadkheiry",
-      "at": "2026-12-27T09:48:29Z"
+      "at": "2026-12-27T15:26:22Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3301,
-      "title": "fix: handle non-object RootModel items in create_iterable streaming",
-      "url": "https://github.com/567-labs/instructor/pull/3301",
-      "author": "TimurRakhmatullin86",
-      "at": "2026-12-27T03:04:02Z"
+      "number": 3304,
+      "title": "fix(decisions): validate the scalar answer for RootModel",
+      "url": "https://github.com/567-labs/instructor/pull/3304",
+      "author": "mohamadkheiry",
+      "at": "2026-12-27T15:21:50Z"
     },
     {
       "founder": "Harrison Chase",
@@ -95,44 +95,44 @@
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103934,
-      "title": "CI: scale Ubuntu Chromium Vercel CI shards to 32 vCPUs and enable LPT sorting",
-      "url": "https://github.com/vercel/next.js/pull/103934",
-      "author": "timneutkens",
-      "at": "2026-12-27T09:28:04Z"
+      "number": 103946,
+      "title": "Keep Pages Router hash links from exposing rewritten paths (#77394)",
+      "url": "https://github.com/vercel/next.js/pull/103946",
+      "author": "Haoming9527",
+      "at": "2026-12-27T17:53:05Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103933,
-      "title": "Keep the standalone config out of the environment",
-      "url": "https://github.com/vercel/next.js/pull/103933",
-      "author": "gabrielchangamire-arch",
-      "at": "2026-12-27T09:24:35Z"
+      "number": 103945,
+      "title": "fix(no-html-link-for-pages): respect custom pageExtensions",
+      "url": "https://github.com/vercel/next.js/pull/103945",
+      "author": "khilesh321",
+      "at": "2026-12-27T17:12:04Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55926,
-      "title": "fix(studio): save Table Editor schema changes atomically",
-      "url": "https://github.com/supabase/supabase/pull/55926",
-      "author": "felipewatter",
-      "at": "2026-12-27T09:20:19Z"
+      "number": 55948,
+      "title": "fix(studio): preserve columns from later rows in Unified Logs CSV exports",
+      "url": "https://github.com/supabase/supabase/pull/55948",
+      "author": "wycoding",
+      "at": "2026-12-27T17:32:52Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55925,
-      "title": "fix(studio): recover Storage rows after a failed rename",
-      "url": "https://github.com/supabase/supabase/pull/55925",
-      "author": "felipewatter",
-      "at": "2026-12-27T09:09:21Z"
+      "kind": "issue",
+      "number": 55947,
+      "title": "Unified Logs CSV export drops pipeline fields when a Postgres event comes first",
+      "url": "https://github.com/supabase/supabase/issues/55947",
+      "author": "wycoding",
+      "at": "2026-12-27T17:27:36Z"
     },
     {
       "founder": "Erik Bernhardsson",
