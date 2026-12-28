@@ -1,28 +1,50 @@
 {
-  "updatedAt": "2026-12-28T10:53:36.852Z",
-  "count": 9,
+  "updatedAt": "2026-12-28T23:37:03.202Z",
+  "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6864,
-      "title": "feat: add resumable batch extraction example",
-      "url": "https://github.com/browser-use/browser-use/pull/6864",
-      "author": "gracelei1001-beep",
-      "at": "2026-12-28T09:09:09Z"
+      "number": 6873,
+      "title": "MCP: identify local Chrome and explain when to retry the connection",
+      "url": "https://github.com/browser-use/browser-use/pull/6873",
+      "author": "gregpr07",
+      "at": "2026-12-28T19:22:51Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6863,
-      "title": "fix(ax): prevent iframe clicks from landing on a covering button",
-      "url": "https://github.com/browser-use/browser-use/pull/6863",
-      "author": "ramizwebti",
-      "at": "2026-12-28T09:04:31Z"
+      "number": 6872,
+      "title": "Preserve kept Chrome cookies when Python is killed",
+      "url": "https://github.com/browser-use/browser-use/pull/6872",
+      "author": "gregpr07",
+      "at": "2026-12-28T19:10:19Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5957,
+      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $50 USDC fixed",
+      "url": "https://github.com/ComposioHQ/composio/issues/5957",
+      "author": "5himq",
+      "at": "2026-12-28T19:26:59Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5956,
+      "title": "[Bug]: SERPAPI_SHOPPING_SEARCH always searches the US and silently ignores gl/hl",
+      "url": "https://github.com/ComposioHQ/composio/issues/5956",
+      "author": "wim-to",
+      "at": "2026-12-26T23:11:52Z"
     },
     {
       "founder": "Jason Liu",
@@ -51,55 +73,77 @@
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42689,
-      "title": "bug(core): avoid ValueError in _retrieve_ref for Unicode superscript digits",
-      "url": "https://github.com/langchain-ai/langchain/issues/42689",
-      "author": "zivenger",
-      "at": "2026-12-28T10:05:26Z"
+      "number": 42698,
+      "title": "perf(langchain-classic): compact combine_prompt_template few-shots",
+      "url": "https://github.com/langchain-ai/langchain/issues/42698",
+      "author": "smichalove",
+      "at": "2026-12-28T22:12:16Z"
+    },
+    {
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "pr",
+      "number": 42696,
+      "title": "fix(core): keep declared message fields when converting message dicts",
+      "url": "https://github.com/langchain-ai/langchain/pull/42696",
+      "author": "aolsenjazz",
+      "at": "2026-12-28T19:36:51Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103960,
-      "title": "docs: clarify 404 status codes with ISR upgrades and ensureStatic",
-      "url": "https://github.com/vercel/next.js/pull/103960",
-      "author": "aurorascharff",
-      "at": "2026-12-28T10:40:24Z"
+      "number": 103976,
+      "title": "Avoid refetch when a rewrite only reorders query keys",
+      "url": "https://github.com/vercel/next.js/pull/103976",
+      "author": "twatahiki",
+      "at": "2026-12-28T23:28:54Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103958,
-      "title": "test: pause Playwright clock in segment-cache-revalidation and settle router-act",
-      "url": "https://github.com/vercel/next.js/pull/103958",
-      "author": "timneutkens",
-      "at": "2026-12-28T09:50:16Z"
+      "number": 103975,
+      "title": "Run TypeScript 7's native compiler without its Node.js wrapper",
+      "url": "https://github.com/vercel/next.js/pull/103975",
+      "author": "lukesandberg",
+      "at": "2026-12-28T23:23:02Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
+      "kind": "issue",
+      "number": 56013,
+      "title": "Dont send email confirmation in a new account",
+      "url": "https://github.com/supabase/supabase/issues/56013",
+      "author": "macimacigamer",
+      "at": "2026-12-28T23:29:19Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55977,
-      "title": "Joshenlim/fe 5432 improve consistency across all database",
-      "url": "https://github.com/supabase/supabase/pull/55977",
-      "author": "joshenlim",
-      "at": "2026-12-28T09:36:47Z"
+      "number": 56012,
+      "title": "Fix formatting of 'Архитектура' section in README.ru.md",
+      "url": "https://github.com/supabase/supabase/pull/56012",
+      "author": "Tsprnay",
+      "at": "2026-12-28T22:39:22Z"
     },
     {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "pr",
-      "number": 55976,
-      "title": "fix(studio): copy and export full arrays for selected rows",
-      "url": "https://github.com/supabase/supabase/pull/55976",
-      "author": "Amanvijay1105",
-      "at": "2026-12-28T08:27:39Z"
+      "founder": "Erik Bernhardsson",
+      "company": "Modal",
+      "repo": "modal-labs/modal-client",
+      "kind": "issue",
+      "number": 4165,
+      "title": "Local log windows lose an hour when daylight saving time ends",
+      "url": "https://github.com/modal-labs/modal-client/issues/4165",
+      "author": "yevmarusenko",
+      "at": "2026-12-26T19:27:52Z"
     }
   ]
 }
