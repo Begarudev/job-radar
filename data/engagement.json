@@ -1,149 +1,105 @@
 {
-  "updatedAt": "2026-12-27T18:40:55.367Z",
-  "count": 13,
+  "updatedAt": "2026-12-28T10:53:36.852Z",
+  "count": 9,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6854,
-      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation (README.zh-CN.md) — $60 USDC",
-      "url": "https://github.com/browser-use/browser-use/issues/6854",
-      "author": "kunkun249",
-      "at": "2026-12-27T17:56:13Z"
+      "kind": "pr",
+      "number": 6864,
+      "title": "feat: add resumable batch extraction example",
+      "url": "https://github.com/browser-use/browser-use/pull/6864",
+      "author": "gracelei1001-beep",
+      "at": "2026-12-28T09:09:09Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6853,
-      "title": "tests: read the workflow files and the CLI's pipes as UTF-8, not with the locale's codec",
-      "url": "https://github.com/browser-use/browser-use/pull/6853",
-      "author": "codingfeng-fufu",
-      "at": "2026-12-27T15:24:21Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "issue",
-      "number": 5956,
-      "title": "[Bug]: SERPAPI_SHOPPING_SEARCH always searches the US and silently ignores gl/hl",
-      "url": "https://github.com/ComposioHQ/composio/issues/5956",
-      "author": "wim-to",
-      "at": "2026-12-26T23:11:52Z"
-    },
-    {
-      "founder": "Soham Ganatra",
-      "company": "Composio",
-      "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5935,
-      "title": "docs: give additional Connect accounts an unused name (DEVREL-396)",
-      "url": "https://github.com/ComposioHQ/composio/pull/5935",
-      "author": "olearycrew",
-      "at": "2026-12-22T16:21:28Z"
+      "number": 6863,
+      "title": "fix(ax): prevent iframe clicks from landing on a covering button",
+      "url": "https://github.com/browser-use/browser-use/pull/6863",
+      "author": "ramizwebti",
+      "at": "2026-12-28T09:04:31Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3305,
-      "title": "fix(validation): preserve named tuples during async validation",
-      "url": "https://github.com/567-labs/instructor/pull/3305",
-      "author": "mohamadkheiry",
-      "at": "2026-12-27T15:26:22Z"
+      "number": 3309,
+      "title": "fix: close unstarted iterable response streams",
+      "url": "https://github.com/567-labs/instructor/pull/3309",
+      "author": "reddygopalkrishna",
+      "at": "2026-12-28T09:03:24Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3304,
-      "title": "fix(decisions): validate the scalar answer for RootModel",
-      "url": "https://github.com/567-labs/instructor/pull/3304",
-      "author": "mohamadkheiry",
-      "at": "2026-12-27T15:21:50Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "pr",
-      "number": 42670,
-      "title": "feat(core): expose a cache token rollup",
-      "url": "https://github.com/langchain-ai/langchain/pull/42670",
-      "author": "mdrxy",
-      "at": "2026-12-27T09:36:18Z"
+      "number": 3308,
+      "title": "perf(batch): parse JSONL result files one line at a time",
+      "url": "https://github.com/567-labs/instructor/pull/3308",
+      "author": "lj1166",
+      "at": "2026-12-28T08:29:33Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42667,
-      "title": "Add standard tests for agent middleware to langchain-tests",
-      "url": "https://github.com/langchain-ai/langchain/issues/42667",
-      "author": "vinilpasupuleti",
-      "at": "2026-12-27T03:43:56Z"
+      "number": 42689,
+      "title": "bug(core): avoid ValueError in _retrieve_ref for Unicode superscript digits",
+      "url": "https://github.com/langchain-ai/langchain/issues/42689",
+      "author": "zivenger",
+      "at": "2026-12-28T10:05:26Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103946,
-      "title": "Keep Pages Router hash links from exposing rewritten paths (#77394)",
-      "url": "https://github.com/vercel/next.js/pull/103946",
-      "author": "Haoming9527",
-      "at": "2026-12-27T17:53:05Z"
+      "number": 103960,
+      "title": "docs: clarify 404 status codes with ISR upgrades and ensureStatic",
+      "url": "https://github.com/vercel/next.js/pull/103960",
+      "author": "aurorascharff",
+      "at": "2026-12-28T10:40:24Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 103945,
-      "title": "fix(no-html-link-for-pages): respect custom pageExtensions",
-      "url": "https://github.com/vercel/next.js/pull/103945",
-      "author": "khilesh321",
-      "at": "2026-12-27T17:12:04Z"
+      "number": 103958,
+      "title": "test: pause Playwright clock in segment-cache-revalidation and settle router-act",
+      "url": "https://github.com/vercel/next.js/pull/103958",
+      "author": "timneutkens",
+      "at": "2026-12-28T09:50:16Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 55948,
-      "title": "fix(studio): preserve columns from later rows in Unified Logs CSV exports",
-      "url": "https://github.com/supabase/supabase/pull/55948",
-      "author": "wycoding",
-      "at": "2026-12-27T17:32:52Z"
+      "number": 55977,
+      "title": "Joshenlim/fe 5432 improve consistency across all database",
+      "url": "https://github.com/supabase/supabase/pull/55977",
+      "author": "joshenlim",
+      "at": "2026-12-28T09:36:47Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 55947,
-      "title": "Unified Logs CSV export drops pipeline fields when a Postgres event comes first",
-      "url": "https://github.com/supabase/supabase/issues/55947",
-      "author": "wycoding",
-      "at": "2026-12-27T17:27:36Z"
-    },
-    {
-      "founder": "Erik Bernhardsson",
-      "company": "Modal",
-      "repo": "modal-labs/modal-client",
-      "kind": "issue",
-      "number": 4165,
-      "title": "Local log windows lose an hour when daylight saving time ends",
-      "url": "https://github.com/modal-labs/modal-client/issues/4165",
-      "author": "yevmarusenko",
-      "at": "2026-12-26T19:27:52Z"
+      "kind": "pr",
+      "number": 55976,
+      "title": "fix(studio): copy and export full arrays for selected rows",
+      "url": "https://github.com/supabase/supabase/pull/55976",
+      "author": "Amanvijay1105",
+      "at": "2026-12-28T08:27:39Z"
     }
   ]
 }
