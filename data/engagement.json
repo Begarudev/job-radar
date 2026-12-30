@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:01:25.145Z",
+  "updatedAt": "2026-12-30T10:21:02.669Z",
   "count": 17,
   "signals": [
     {
@@ -7,132 +7,132 @@
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6890,
-      "title": "fix(agent): price each response at its reported service tier",
-      "url": "https://github.com/browser-use/browser-use/pull/6890",
-      "author": "Vicissitude112",
-      "at": "2026-12-29T19:05:17Z"
+      "number": 6895,
+      "title": "fix(ax): expose aria-pressed states for toggle buttons in bu.state()",
+      "url": "https://github.com/browser-use/browser-use/pull/6895",
+      "author": "0xSHSH",
+      "at": "2026-12-30T04:34:49Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "issue",
-      "number": 6889,
-      "title": "Feature Request: Split oversized skills/x402/SKILL.md (2,399 words) and deduplicate/compact skills/browser-use/SKILL.md (1,692 words)",
-      "url": "https://github.com/browser-use/browser-use/issues/6889",
-      "author": "smichalove",
-      "at": "2026-12-29T18:28:00Z"
+      "kind": "pr",
+      "number": 6894,
+      "title": "fix(mcp): enforce CALL_SECONDS reply deadline on browser_screenshot",
+      "url": "https://github.com/browser-use/browser-use/pull/6894",
+      "author": "Echolonius",
+      "at": "2026-12-30T00:40:56Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "pr",
-      "number": 5969,
-      "title": "chore(cli): let repository admins promote a release in one step",
-      "url": "https://github.com/ComposioHQ/composio/pull/5969",
-      "author": "jkomyno",
-      "at": "2026-12-29T20:35:13Z"
+      "number": 5974,
+      "title": "docs(connect-link): document Arabic and its right-to-left layout",
+      "url": "https://github.com/ComposioHQ/composio/pull/5974",
+      "author": "shubham22",
+      "at": "2026-12-30T06:21:56Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
-      "kind": "pr",
-      "number": 5967,
-      "title": "fix(sdk): stop session tools pagination when a cursor repeats",
-      "url": "https://github.com/ComposioHQ/composio/pull/5967",
-      "author": "jkomyno",
-      "at": "2026-12-29T20:06:38Z"
+      "kind": "issue",
+      "number": 5973,
+      "title": "[Bug]: @composio/vercel does not declare zod in peerDependencies, failing under strict pnpm linker",
+      "url": "https://github.com/ComposioHQ/composio/issues/5973",
+      "author": "smorimoto",
+      "at": "2026-12-30T02:32:03Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3320,
-      "title": "fix(cache): include response-shaping request options in make_cache_key",
-      "url": "https://github.com/567-labs/instructor/pull/3320",
-      "author": "TR2335",
-      "at": "2026-12-29T20:52:37Z"
+      "number": 3325,
+      "title": "fix(schema): handle RootModel and custom schemas without properties or title",
+      "url": "https://github.com/567-labs/instructor/pull/3325",
+      "author": "Jake-Jiahao-Pan",
+      "at": "2026-12-30T02:40:48Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3319,
-      "title": "fix(partial): build nested models inside Annotated and Sequence fields",
-      "url": "https://github.com/567-labs/instructor/pull/3319",
-      "author": "TR2335",
-      "at": "2026-12-29T20:50:13Z"
+      "number": 3324,
+      "title": "fix(dsl): treat stdlib scalar types as simple response types",
+      "url": "https://github.com/567-labs/instructor/pull/3324",
+      "author": "jbailey5511",
+      "at": "2026-12-30T01:12:26Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42715,
-      "title": "fix(core): filter_messages(exclude_tool_calls=...) leaves standard tool_call blocks in history",
-      "url": "https://github.com/langchain-ai/langchain/issues/42715",
-      "author": "TR2335",
-      "at": "2026-12-29T17:44:08Z"
+      "number": 42731,
+      "title": "langchain-openai: stateless Responses replay inserts a blank assistant message between a function call and its output",
+      "url": "https://github.com/langchain-ai/langchain/issues/42731",
+      "author": "YuZeZhang",
+      "at": "2026-12-30T09:49:41Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42714,
-      "title": "langchain-mistralai: MistralAIEmbeddings fails with tokenizers 1.0 — 'Tokenizer' object has no attribute 'encode_batch'",
-      "url": "https://github.com/langchain-ai/langchain/issues/42714",
-      "author": "hkimoum",
-      "at": "2026-12-29T17:22:49Z"
+      "number": 42730,
+      "title": "core: `parse_partial_json` is quadratic in trailing whitespace",
+      "url": "https://github.com/langchain-ai/langchain/issues/42730",
+      "author": "m7mdhka",
+      "at": "2026-12-30T09:09:13Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 104003,
-      "title": "fix(use-cache): regenerate stale cross-request entries for server-cached consumers",
-      "url": "https://github.com/vercel/next.js/pull/104003",
-      "author": "follow-prince",
-      "at": "2026-12-29T19:45:05Z"
+      "number": 104019,
+      "title": "fix(cache): do not round updateTags expiration timestamp",
+      "url": "https://github.com/vercel/next.js/pull/104019",
+      "author": "Nacl-HCl",
+      "at": "2026-12-30T07:37:58Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
+      "kind": "issue",
+      "number": 104016,
+      "title": "Vercel showing 200 error instead of 404 error",
+      "url": "https://github.com/vercel/next.js/issues/104016",
+      "author": "bfeely01",
+      "at": "2026-12-30T06:58:58Z"
+    },
+    {
+      "founder": "Paul Copplestone",
+      "company": "Supabase",
+      "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 104002,
-      "title": "docs: add fork-PR probe marker",
-      "url": "https://github.com/vercel/next.js/pull/104002",
-      "author": "vcteamk7a1a",
-      "at": "2026-12-29T19:41:02Z"
+      "number": 56107,
+      "title": "docs(self-hosted): recreate Auth to apply SMTP settings",
+      "url": "https://github.com/supabase/supabase/pull/56107",
+      "author": "sudhi76",
+      "at": "2026-12-30T09:29:01Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "issue",
-      "number": 56080,
-      "title": "BYO MCP guide: `config push` resets a live project's Auth settings",
-      "url": "https://github.com/supabase/supabase/issues/56080",
-      "author": "chainwright",
-      "at": "2026-12-29T20:44:54Z"
-    },
-    {
-      "founder": "Paul Copplestone",
-      "company": "Supabase",
-      "repo": "supabase/supabase",
-      "kind": "issue",
-      "number": 56079,
-      "title": "Edge Functions docs disagree on whether HTML can be served",
-      "url": "https://github.com/supabase/supabase/issues/56079",
-      "author": "kashaff-codes",
-      "at": "2026-12-29T20:39:14Z"
+      "number": 56106,
+      "title": "Self-hosting with Docker guide: SMTP section says \"Restart all services\", but a restart does not apply the new SMTP settings",
+      "url": "https://github.com/supabase/supabase/issues/56106",
+      "author": "sudhi76",
+      "at": "2026-12-30T09:28:32Z"
     },
     {
       "founder": "Erik Bernhardsson",
