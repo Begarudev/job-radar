@@ -1,149 +1,127 @@
 {
-  "updatedAt": "2026-12-30T20:30:50.350Z",
-  "count": 13,
+  "updatedAt": "2026-12-31T10:14:29.465Z",
+  "count": 11,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6904,
-      "title": "feat(repl): show only the changed area since a previous screenshot",
-      "url": "https://github.com/browser-use/browser-use/pull/6904",
-      "author": "kristoff-ZZH",
-      "at": "2026-12-30T16:20:18Z"
+      "number": 6909,
+      "title": "fix(browser): clear old session state after a cancelled stop",
+      "url": "https://github.com/browser-use/browser-use/pull/6909",
+      "author": "Kpaul-create",
+      "at": "2026-12-31T09:54:47Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
-      "kind": "pr",
-      "number": 6903,
-      "title": "fix(ax): recheck page stability before the settle deadline",
-      "url": "https://github.com/browser-use/browser-use/pull/6903",
-      "author": "kristoff-ZZH",
-      "at": "2026-12-30T16:20:12Z"
+      "kind": "issue",
+      "number": 6908,
+      "title": "Documentation: Proposal to add Spanish documentation (README.es.md) — $60",
+      "url": "https://github.com/browser-use/browser-use/issues/6908",
+      "author": "lq-qingshao-office",
+      "at": "2026-12-31T07:49:44Z"
     },
     {
       "founder": "Soham Ganatra",
       "company": "Composio",
       "repo": "ComposioHQ/composio",
       "kind": "issue",
-      "number": 5975,
-      "title": "[Bug]: examples call OpenAI models that shut down on 14 January 2027, and local invoke_llm drops reasoning_effort",
-      "url": "https://github.com/ComposioHQ/composio/issues/5975",
-      "author": "Podwarden",
-      "at": "2026-12-30T10:29:36Z"
+      "number": 5979,
+      "title": "Proposal: Add Spanish translation of the README / documentation ($50, negotiable)",
+      "url": "https://github.com/ComposioHQ/composio/issues/5979",
+      "author": "lq-qingshao-office",
+      "at": "2026-12-31T08:10:44Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "pr",
-      "number": 3339,
-      "title": "fix(dsl): route list of scalar aliases through content adapter",
-      "url": "https://github.com/567-labs/instructor/pull/3339",
-      "author": "sreeramvajjhala-arch",
-      "at": "2026-12-30T15:55:01Z"
+      "number": 3348,
+      "title": "docs(integrations): add SUPERTOKEN to OpenAI-compatible gateways",
+      "url": "https://github.com/567-labs/instructor/pull/3348",
+      "author": "yanstd888",
+      "at": "2026-12-31T10:08:47Z"
     },
     {
       "founder": "Jason Liu",
       "company": "instructor (OSS) + consultancy",
       "repo": "567-labs/instructor",
       "kind": "issue",
-      "number": 3337,
-      "title": "fix(dsl): list[TypeAliasType] and list[NewType] misrouted as iterable objects",
-      "url": "https://github.com/567-labs/instructor/issues/3337",
-      "author": "sreeramvajjhala-arch",
-      "at": "2026-12-30T15:18:57Z"
+      "number": 3347,
+      "title": "bug(citation): CitationMixin duplicates quotes that appear in multiple context chunks",
+      "url": "https://github.com/567-labs/instructor/issues/3347",
+      "author": "anirudhtandon172005-ai",
+      "at": "2026-12-31T09:09:11Z"
     },
     {
       "founder": "Harrison Chase",
       "company": "LangChain",
       "repo": "langchain-ai/langchain",
       "kind": "issue",
-      "number": 42736,
-      "title": "core: `convert_to_messages` changes empty list content to an empty string after `model_dump()`",
-      "url": "https://github.com/langchain-ai/langchain/issues/42736",
-      "author": "growth-ux",
-      "at": "2026-12-30T14:49:49Z"
-    },
-    {
-      "founder": "Harrison Chase",
-      "company": "LangChain",
-      "repo": "langchain-ai/langchain",
-      "kind": "issue",
-      "number": 42731,
-      "title": "langchain-openai: stateless Responses replay inserts a blank assistant message between a function call and its output",
-      "url": "https://github.com/langchain-ai/langchain/issues/42731",
-      "author": "YuZeZhang",
-      "at": "2026-12-30T09:49:41Z"
+      "number": 42743,
+      "title": "core: batch_as_completed skips retries configured with with_retry",
+      "url": "https://github.com/langchain-ai/langchain/issues/42743",
+      "author": "07Umesh",
+      "at": "2026-12-31T03:17:28Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 104029,
-      "title": "Turbopack: don't block the module graph on Google font file downloads",
-      "url": "https://github.com/vercel/next.js/pull/104029",
-      "author": "lukesandberg",
-      "at": "2026-12-30T19:07:54Z"
+      "number": 104045,
+      "title": "fix(router): Avoid stale refresh retries after history navigation",
+      "url": "https://github.com/vercel/next.js/pull/104045",
+      "author": "iamramchandrakarki",
+      "at": "2026-12-31T10:03:47Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 104024,
-      "title": "Avoid retaining source map copies for React's fake functions in dev",
-      "url": "https://github.com/vercel/next.js/pull/104024",
-      "author": "masihmoloodian",
-      "at": "2026-12-30T13:21:59Z"
+      "number": 104043,
+      "title": "test: resolve symlinked temp directory on macOS",
+      "url": "https://github.com/vercel/next.js/pull/104043",
+      "author": "luigircruz",
+      "at": "2026-12-31T08:54:24Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 56169,
-      "title": "fix(studio): let users retry failed SQL Editor searches",
-      "url": "https://github.com/supabase/supabase/pull/56169",
-      "author": "brightner",
-      "at": "2026-12-30T19:49:45Z"
+      "number": 56186,
+      "title": "fix(studio): don't page row exports by a partial or expression unique index",
+      "url": "https://github.com/supabase/supabase/pull/56186",
+      "author": "kamalbuilds",
+      "at": "2026-12-31T09:19:21Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 56168,
-      "title": "fix(studio): offer to reset Table Editor type filters when nothing matches",
-      "url": "https://github.com/supabase/supabase/pull/56168",
-      "author": "brightner",
-      "at": "2026-12-30T19:36:47Z"
+      "number": 56185,
+      "title": "fix(studio): skip unorderable column types in the default row sort",
+      "url": "https://github.com/supabase/supabase/pull/56185",
+      "author": "kamalbuilds",
+      "at": "2026-12-31T09:05:42Z"
     },
     {
       "founder": "Erik Bernhardsson",
       "company": "Modal",
       "repo": "modal-labs/modal-client",
       "kind": "issue",
-      "number": 4165,
-      "title": "Local log windows lose an hour when daylight saving time ends",
-      "url": "https://github.com/modal-labs/modal-client/issues/4165",
-      "author": "yevmarusenko",
-      "at": "2026-12-26T19:27:52Z"
-    },
-    {
-      "founder": "Diwank Tomer",
-      "company": "Julep AI",
-      "repo": "julep-ai/julep",
-      "kind": "pr",
-      "number": 1642,
-      "title": "docs: make the first offline CLI trace reproducible",
-      "url": "https://github.com/julep-ai/julep/pull/1642",
-      "author": "shi1720",
-      "at": "2026-12-29T12:17:35Z"
+      "number": 4166,
+      "title": "CraftCode: collaboration request – open-source AI coding desktop app using Modal",
+      "url": "https://github.com/modal-labs/modal-client/issues/4166",
+      "author": "MEMECRAFT12126",
+      "at": "2026-12-31T05:23:43Z"
     }
   ]
 }
