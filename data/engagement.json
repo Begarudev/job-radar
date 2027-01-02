@@ -1,28 +1,50 @@
 {
-  "updatedAt": "2027-01-01T21:07:40.344Z",
-  "count": 11,
+  "updatedAt": "2027-01-02T09:55:53.376Z",
+  "count": 13,
   "signals": [
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6924,
-      "title": "upload_file: take a backendNodeId, as the skill says",
-      "url": "https://github.com/browser-use/browser-use/pull/6924",
-      "author": "AleChief",
-      "at": "2027-01-01T18:39:34Z"
+      "number": 6933,
+      "title": "fix(agent): redact summary and user prompts in compaction checkpoints",
+      "url": "https://github.com/browser-use/browser-use/pull/6933",
+      "author": "oummx666-sketch",
+      "at": "2027-01-02T09:49:20Z"
     },
     {
       "founder": "Magnus Müller",
       "company": "Browser Use",
       "repo": "browser-use/browser-use",
       "kind": "pr",
-      "number": 6923,
-      "title": "fix(repl): handle tuples and backslash secret names in redact_forms",
-      "url": "https://github.com/browser-use/browser-use/pull/6923",
-      "author": "kevin9327",
-      "at": "2027-01-01T17:14:15Z"
+      "number": 6931,
+      "title": "docs: keep credentials out of remote-browser commands",
+      "url": "https://github.com/browser-use/browser-use/pull/6931",
+      "author": "Ronisnotasianfr",
+      "at": "2027-01-02T01:37:06Z"
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "repo": "ComposioHQ/composio",
+      "kind": "issue",
+      "number": 5987,
+      "title": "[Bug]: sync session.tools() re-points composio.provider, pinned toolkit_versions become \"latest\" afterwards",
+      "url": "https://github.com/ComposioHQ/composio/issues/5987",
+      "author": "Lakshaykhatri231",
+      "at": "2027-01-02T05:34:14Z"
+    },
+    {
+      "founder": "Jason Liu",
+      "company": "instructor (OSS) + consultancy",
+      "repo": "567-labs/instructor",
+      "kind": "pr",
+      "number": 3360,
+      "title": "fix(bedrock): emit toolResult for every toolUse and guard missing output messages on reask",
+      "url": "https://github.com/567-labs/instructor/pull/3360",
+      "author": "woojinlim530",
+      "at": "2027-01-02T03:17:27Z"
     },
     {
       "founder": "Jason Liu",
@@ -36,15 +58,15 @@
       "at": "2027-01-01T14:53:35Z"
     },
     {
-      "founder": "Jason Liu",
-      "company": "instructor (OSS) + consultancy",
-      "repo": "567-labs/instructor",
-      "kind": "pr",
-      "number": 3357,
-      "title": "fix(openai): report filtered chat completions as incomplete",
-      "url": "https://github.com/567-labs/instructor/pull/3357",
-      "author": "corner-01",
-      "at": "2027-01-01T09:21:31Z"
+      "founder": "Harrison Chase",
+      "company": "LangChain",
+      "repo": "langchain-ai/langchain",
+      "kind": "issue",
+      "number": 42782,
+      "title": "anthropic: Claude memory middleware returns \"File not found\" when Claude views the `/memories` directory",
+      "url": "https://github.com/langchain-ai/langchain/issues/42782",
+      "author": "Rudra-Tiwari-codes",
+      "at": "2027-01-02T05:05:53Z"
     },
     {
       "founder": "Harrison Chase",
@@ -62,44 +84,44 @@
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 104074,
-      "title": "Turbopack: move codegen-only work out of compute_binding_usage_info",
-      "url": "https://github.com/vercel/next.js/pull/104074",
-      "author": "lukesandberg",
-      "at": "2027-01-01T18:13:59Z"
+      "number": 104088,
+      "title": "build(next-swc): default release profile to opt-level s with opt-level 3 hot allowlist",
+      "url": "https://github.com/vercel/next.js/pull/104088",
+      "author": "timneutkens",
+      "at": "2027-01-02T08:50:53Z"
     },
     {
       "founder": "Guillermo Rauch",
       "company": "Vercel",
       "repo": "vercel/next.js",
       "kind": "pr",
-      "number": 104073,
-      "title": "turbo-tasks-backend: connect children in parallel from 500 children",
-      "url": "https://github.com/vercel/next.js/pull/104073",
-      "author": "lukesandberg",
-      "at": "2027-01-01T18:13:56Z"
+      "number": 104087,
+      "title": "build(next-swc): pin idna_adapter to 1.0.0 to drop duplicate ICU 1.5 crates",
+      "url": "https://github.com/vercel/next.js/pull/104087",
+      "author": "timneutkens",
+      "at": "2027-01-02T08:50:50Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 56271,
-      "title": "fix(pg-meta): reject empty and null-byte SQL identifiers in pg-format ident()",
-      "url": "https://github.com/supabase/supabase/pull/56271",
-      "author": "Shahidkhan-0708",
-      "at": "2027-01-01T19:00:45Z"
+      "number": 56284,
+      "title": "fix(self-hosted): make dev mode start again with Postgres 17",
+      "url": "https://github.com/supabase/supabase/pull/56284",
+      "author": "RishabhRana37",
+      "at": "2027-01-02T08:14:01Z"
     },
     {
       "founder": "Paul Copplestone",
       "company": "Supabase",
       "repo": "supabase/supabase",
       "kind": "pr",
-      "number": 56269,
-      "title": "fix(studio): keep GET method for cron jobs when url is not the first …",
-      "url": "https://github.com/supabase/supabase/pull/56269",
-      "author": "lingyicute",
-      "at": "2027-01-01T16:37:42Z"
+      "number": 56283,
+      "title": "docs(storage): fix the argument names in the list_objects RPC example",
+      "url": "https://github.com/supabase/supabase/pull/56283",
+      "author": "anh-nguyenn",
+      "at": "2027-01-02T08:02:37Z"
     },
     {
       "founder": "Diwank Tomer",
